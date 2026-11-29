@@ -46,6 +46,30 @@ const NOTAS = [
     ]
   },
   {
+    id: "gorillaz-trueno-bizarrap-primavera-sound-buenos-aires-2026",
+    categoria: "Noticias",
+    fecha: "2026-11-29",
+    titulo: "Gorillaz en el Primavera Sound: Trueno y Bizarrap subieron como invitados",
+    placa: "Gorillaz",
+    placaDetalle: "Primavera Sound Buenos Aires\nSábado 28 de noviembre\nClub Ciudad, Núñez\nInvitados: Trueno y Bizarrap",
+    bajada: "Gorillaz cerró el sábado 28 el primer día del Primavera Sound en el Club Ciudad, con Trueno y Bizarrap como invitados.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Gorillaz cerró el sábado 28 de noviembre la primera jornada del Primavera Sound Buenos Aires, en el Club Ciudad de Buenos Aires, en Núñez. La banda de Damon Albarn salió a las 21:25 al escenario principal y tuvo como invitados a Bizarrap y a Trueno.",
+      "Bizarrap se sumó en los teclados para «Orange County», en una versión breve en clave de cumbia, según Ámbito y La Gaceta. Trueno, que participa de «The Manifesto» en The Mountain, el disco más reciente de Gorillaz, también subió al escenario. «Este es el país del pogo», dijo, y Albarn respondió: «Amo a este tipo», según la crónica de Ámbito.",
+      "También participaron la cantante estadounidense Kara Jackson y la mexicana Luisa Almaguer. Fue la primera vez que la banda presentó en el país canciones de The Mountain, según Billboard Argentina.",
+      "El show arrancó con «The Happy Dictator» y tuvo un bloque de Demon Days, el disco que cumplió 20 años, con «DARE», «Dirty Harry» y «Feel Good Inc.». Cerró con «Clint Eastwood».",
+      "La relación de Trueno con Gorillaz viene de antes: fue telonero de la banda en fechas de su gira por Reino Unido e Irlanda en 2026 y en el Quilmes Rock 2022 subió a improvisar durante «Clint Eastwood». El 11 de abril de 2027 presenta el TURR4ZO World Tour en el Movistar Arena.",
+      "En la misma jornada tocaron, entre otros, El Nota, Juliana Gattas, Marilina Bertoldi, Jaime Sin Tierra, CMAT y Yung Lean. Gattas fue invitada en el show de Bertoldi. El domingo 29 cierra The Strokes, con Santiago Motorizado a las 16:55 en el escenario Heineken."
+    ],
+    fuentes: [
+      { nombre: "Billboard Argentina", url: "https://billboard.ar/shows/gorillaz-bizarrap-y-trueno-protagonistas-de-la-primera-jornada-de-primavera-sound-buenos-aires/" },
+      { nombre: "Ámbito", url: "https://www.ambito.com/espectaculos/primavera-sound-buenos-aires-una-primera-jornada-lujo-grandes-shows-y-el-universo-gorillaz-n6350472" },
+      { nombre: "La Gaceta", url: "https://www.lagaceta.com.ar/nota/1164827/espectaculos/gorillaz-sorprendio-primavera-sound-mezcla-inesperada-junto-bizarrap-trueno.html" }
+    ]
+  },
+  {
     id: "incubus-light-grenades-20-anos",
     categoria: "Descubrir",
     fecha: "2026-11-28",
