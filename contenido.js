@@ -46,6 +46,30 @@ const NOTAS = [
     ]
   },
   {
+    id: "santiago-motorizado-the-strokes-primavera-sound-buenos-aires-2026",
+    categoria: "Noticias",
+    fecha: "2026-11-30",
+    titulo: "Santiago Motorizado y The Strokes en el Primavera Sound: Fabián Casas de invitado y el cierre del festival",
+    placa: "Santiago Motorizado",
+    placaDetalle: "Primavera Sound Buenos Aires\nDomingo 29 de noviembre\nClub Ciudad, Núñez\nInvitado: Fabián Casas\nCierre: The Strokes",
+    bajada: "El domingo 29 en el Club Ciudad, Santiago Motorizado tocó con Fabián Casas de invitado y The Strokes cerró el Primavera Sound.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Santiago Motorizado tocó el domingo 29 de noviembre en la segunda jornada del Primavera Sound Buenos Aires, en el Club Ciudad de Buenos Aires, en Núñez. Salió al escenario Heineken poco antes de las 17 y tuvo como invitado al escritor Fabián Casas, que tocó la guitarra eléctrica en «Mil derrotas». The Strokes cerró el festival a la noche en el escenario Primavera.",
+      "Santiago abrió con «Soy rebelde», el clásico de Jeanette, y en casi una hora de show mezcló canciones de El Retorno, su disco solista, con «Polvo de estrellas» y temas de Él Mató a un Policía Motorizado como «El tesoro» y «La noche eterna», según La Nación, Rolling Stone y 89 A Rádio Rock. «Gracias por venir tan temprano, deberían estar viéndolo por Disney+», bromeó, según La Nación.",
+      "The Strokes, en su gira Reality Awaits, tocó entre otras «Last Nite», «Someday», «Hard to Explain», «Reptilia», «Automatic Stop» y «Under Control», según La Gaceta y el setlist publicado por 89 A Rádio Rock.",
+      "En la misma jornada tocaron Juana Molina, en el escenario Heineken (Rolling Stone la destacó como uno de los mejores shows del día), Courtney Barnett en trío, con canciones de Creature of Habit como «Stay in Your Lane», «Mantis» y «Same», además de FKA twigs, Lily Allen, underscores, Fin del Mundo, Babeblade y Sunlid.",
+      "Santiago Motorizado cierra la gira de El Retorno el viernes 4 de diciembre en Deseo (Av. Chorroarín 1040). Él Mató a un Policía Motorizado toca el 15 y el 16 de diciembre en C Art Media y el 19 en las Noches Capitales del Hipódromo de La Plata."
+    ],
+    fuentes: [
+      { nombre: "La Nación", url: "https://www.lanacion.com.ar/espectaculos/personajes/primavera-sound-2026-una-tarde-de-calor-protagonismo-femenino-y-la-expectativa-por-the-strokes-nid29112026/" },
+      { nombre: "Rolling Stone en Español", url: "https://es.rollingstone.com/arg-primavera-sound-buenos-aires-dia-ii-algo-nuevo-bajo-el-sol-esperando-a-the-strokes/" },
+      { nombre: "La Gaceta", url: "https://www.lagaceta.com.ar/nota/1164901/espectaculos/festival-buenos-aires-the-strokes-cerro-primavera-sound.html" },
+      { nombre: "89 A Rádio Rock", url: "https://radiorock.com.br/es/noticias/primavera-sound-buenos-aires-dia-2-strokes-setlist-cronica" }
+    ]
+  },
+  {
     id: "gorillaz-trueno-bizarrap-primavera-sound-buenos-aires-2026",
     categoria: "Noticias",
     fecha: "2026-11-29",
