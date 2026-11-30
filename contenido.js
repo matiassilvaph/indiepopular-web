@@ -46,6 +46,85 @@ const NOTAS = [
     ]
   },
   {
+    id: "lanzamientos-de-la-semana-30-noviembre-2026",
+    categoria: "Noticias",
+    fecha: "2026-11-30",
+    titulo: "Lanzamientos de la semana: Pomatski, Rey Mapache, Sunlid, Factory Floor y más",
+    placa: "Lanzamientos",
+    placaDetalle: "Pomatski · Rey Mapache\nLos Hermanos Reid · Sunlid · Indios\nFactory Floor · Star's Revenge\nNinajirachi",
+    bajada: "Ocho discos y canciones que salieron esta semana, con cinco proyectos argentinos: de Zárate y Villa La Angostura a Rosario.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Estos son los discos y canciones de la escena indie y alternativa que salieron entre el lunes 23 y el domingo 29 de noviembre. Esta semana no encontramos lanzamientos de San Miguel ni de la zona noroeste: si tocás por acá y sacaste algo, escribinos.",
+      "Pomatski, ¿A qué te referís con cambiar?: el power trio de Zárate (Ramo en guitarra, Alejo en bajo y Mateo en batería) publicó su tercer disco, en el que corre su sonido del rock progresivo hacia un garage con aire noventoso, según Indie Hoy.",
+      "Rey Mapache, Supercanciones'26: el trío de Villa La Angostura (Guillermo Meier, Joaquín Brito y Juanse Campos) editó su primer disco de estudio después de tres EP. Son nueve canciones producidas por Juampi Di Cesare y Nicolás Brito junto a la banda, con Facu Rudu y Pilar Gough como invitados en «Canto (a los que vendrán)» y Úrsula Pomelo en «Mi casa se prende fuego».",
+      "Los Hermanos Reid, Los Hermanos Reid: debut de la banda hispano-argentina que integran David Rodríguez, Natalia Drago, Charro Bárcena y Gato 107. Garage y noise pop, con un nombre que homenajea a los hermanos Reid de The Jesus and Mary Chain.",
+      "Sunlid, «Soy yo!»: la banda porteña que tocó el domingo en el Primavera Sound adelanta su segundo disco, el sucesor de No mires atrás. La canción la coprodujeron con Fernando Matt y el video lo dirigió Rabioso.",
+      "Indios, «Será mejor»: el grupo rosarino estrenó un single producido y mezclado por Mateo Rodo.",
+      "Factory Floor, One Trip: el grupo británico que lideran Nik Colk Void y Gabriel Gurnsey vuelve con su tercer disco, diez años después de 25 25. Llega tras el show de reencuentro que dieron en 2024 en Mutek Montreal.",
+      "Star's Revenge, Star's Revenge II: segundo disco del grupo neoyorquino que forman Olive Faber (Sunflower Bean), Emily Green (Geese), Christian Billard (Turnip King) y Jonny Ceballos (Outremont, The Paranoyds).",
+      "Ninajirachi, I Love My Computer, All My Friends Are Inside It: la productora australiana reversiona en 20 temas su debut de 2025. Participan Wet Leg, Madeon, Dylan Brady (100 gecs), Frost Children, Mallrat y underscores, que toca este martes 1 de diciembre en Deseo."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: 9 discos nuevos para escuchar hoy (27/11/2026)", url: "https://indiehoy.com/noticias/9-discos-nuevos-para-escuchar-hoy-factory-floor-hana-mas/" },
+      { nombre: "Indie Hoy: 10 lanzamientos para escuchar esta semana (30/11/2026)", url: "https://indiehoy.com/noticias/10-lanzamientos-para-escuchar-esta-semana-2026-11-30/" },
+      { nombre: "Indie Club Argentina: Rey Mapache", url: "https://indieclubargentina.com/rey-mapache-presenta-supercanciones26-rock-con-raices-propias/" },
+      { nombre: "2loud2oldmusic: Friday New Releases (27/11/2026)", url: "https://2loud2oldmusic.com/2026/11/27/friday-new-releases-november-27-2026/" }
+    ]
+  },
+  {
+    id: "a-perfect-circle-puscifer-malvinas-argentinas-2026",
+    categoria: "Noticias",
+    fecha: "2026-11-30",
+    titulo: "A Perfect Circle y Puscifer en el Malvinas Argentinas: sin celulares y con Thirteenth Step como eje",
+    placa: "A Perfect Circle",
+    placaDetalle: "Sábado 28 de noviembre\nMicroestadio Malvinas Argentinas\nCon Puscifer\nShow sin celulares\n15 canciones",
+    bajada: "Maynard James Keenan tocó dos veces la misma noche, con Puscifer y con A Perfect Circle, en un show sin celulares en el Malvinas Argentinas.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "A Perfect Circle y Puscifer, las dos bandas de Maynard James Keenan, tocaron el sábado 28 de noviembre en el Microestadio Malvinas Argentinas, en la ciudad de Buenos Aires. Abrieron el grupo argentino RAMEN y el humorista y guitarrista estadounidense Dave Hill. A Perfect Circle volvía al país trece años después de su primera visita, en 2013, según Metal-Daze.",
+      "Antes de cada show se pidió al público que no usara el celular. En el caso de Puscifer, el pedido llegó en pantalla, con versiones animadas de Keenan y Carina Round. La crónica de Metal-Daze también remarcó el calor dentro del estadio, que se volvió muy difícil de soportar antes de A Perfect Circle.",
+      "Puscifer presentó canciones de Normal Isn't, como «Self Evident», que abrió el set, «Normal Isn't», «Bad Wolf» y «The Algorithm», y sumó «Momma Sed», «Grand Canyon» y «The Remedy». Cerró con «A Public Stoning», con Dave Hill en guitarra. En esta banda, Keenan estuvo casi todo el tiempo al frente del escenario.",
+      "A Perfect Circle tocó unos 90 minutos, de 21:50 a 23:20, con un intervalo de diez minutos, según setlist.fm. Thirteenth Step (2003) aportó cinco de las 15 canciones. Después de la intro grabada de «War Pigs», de Black Sabbath, el set fue: «The Package», «Weak and Powerless», «Disillusioned», «The Doomed», «Rose», «Gravity», «To Whom It May Concern», «TalkTalk», «3 Libras», «The Outsider», «Counting Bodies Like Sheep to the Rhythm of the War Drums», «The Noose», «Starless» y «Judith».",
+      "A diferencia de lo que hizo con Puscifer, Keenan cantó desde el fondo del escenario y dejó el frente a Billy Howerdel, fundador del grupo. Completaron la formación Matt McJunkins, Greg Edwards y Josh Freese."
+    ],
+    fuentes: [
+      { nombre: "setlist.fm (setlist de A Perfect Circle)", url: "https://www.setlist.fm/setlist/a-perfect-circle/2026/estadio-cubierto-malvinas-argentinas-buenos-aires-argentina-b7711aa.html" },
+      { nombre: "Metal-Daze: crónica del show", url: "https://metaldazeweb.com/a-perfect-circle-puscifer-en-vivo-en-argentina-desconectarse-para-volver-a-encontrarse/" },
+      { nombre: "Metal-Daze: previa del show", url: "https://metaldazeweb.com/a-perfect-circle-y-puscifer-en-argentina-maynard-en-dos-dimensiones/" }
+    ]
+  },
+  {
+    id: "american-football-casa-tapa-cosas-que-no-sabias",
+    categoria: "Descubrir",
+    fecha: "2026-11-30",
+    titulo: "American Football: 7 cosas que no sabías de la casa de la tapa",
+    placa: "7 datos",
+    placaDetalle: "American Football\nLa casa de la tapa\n704 W. High Street\nUrbana, Illinois",
+    bajada: "La casa del primer disco de American Football está en Urbana, la banda la compró en 2023 y hoy se alquila. Siete datos sobre la tapa más famosa del emo.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "La casa que aparece en la tapa del primer disco de American Football, de 1999, se convirtió en un lugar de peregrinación para los fans del emo del Medio Oeste de Estados Unidos. La banda, que tiene fecha en nuestra agenda para este miércoles 2 de diciembre en C Art Media, terminó comprándola. Estos son siete datos sobre ella.",
+      "1. Está en el 704 de West High Street, en Urbana, Illinois, frente al campus de la Universidad de Illinois. Es una casa de madera blanca de tres dormitorios construida en 1893.",
+      "2. La foto de la tapa la sacó en 1999 Chris Strong, un artista de la zona. Hay una X tallada en la vereda que marca el lugar exacto desde donde la tomó.",
+      "3. Ninguno de los integrantes vivió ahí. Mike Kinsella lo contó en una entrevista de 2014 con The Line of Best Fit.",
+      "4. Cuando la banda volvió, la casa siguió en escena: la tapa del disco de 2016 se hizo ahí, se filmó el video de «Never Meant» y fue la imagen de fondo de la gira de regreso.",
+      "5. En 2020, durante la pandemia, fue el escenario de «Nether Meant», uno de los primeros recitales virtuales hechos dentro del videojuego Minecraft.",
+      "6. En mayo de 2023, ante la posibilidad de que la demolieran para construir departamentos, la compraron entre la banda, su sello Polyvinyl, el fotógrafo Chris Strong, Atiba Jefferson y el colectivo Open House Contemporary.",
+      "7. Desde agosto de 2024, renovada, funciona como espacio creativo y se puede alquilar por Airbnb para dormir, hacer retiros de escritura o eventos chicos. En Google Maps figura como «lugar de culto»."
+    ],
+    fuentes: [
+      { nombre: "Stereogum: American Football compró la casa (2023)", url: "https://stereogum.com/2222775/american-football-bought-the-iconic-american-football-house/news" },
+      { nombre: "Stereogum: la casa en Airbnb (2024)", url: "https://stereogum.com/2277307/the-american-football-house-is-on-airbnb-now/news" },
+      { nombre: "Loudwire", url: "https://loudwire.com/what-happened-house-american-football-self-titled-debut-album/" },
+      { nombre: "Polyvinyl Records", url: "https://polyvinylrecords.com/news/5931" },
+      { nombre: "Uproxx", url: "https://uproxx.com/indie/american-football-buy-house-album-cover" }
+    ]
+  },
+  {
     id: "santiago-motorizado-the-strokes-primavera-sound-buenos-aires-2026",
     categoria: "Noticias",
     fecha: "2026-11-30",
