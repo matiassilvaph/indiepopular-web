@@ -650,11 +650,13 @@ const AGENDA = [
   { dia: "11/04", artista: "Trueno (TURR4ZO World Tour)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "16/04", artista: "Quilmes Rock 2027 (16, 17 y 18 de abril)", lugar: "A confirmar", hora: "A confirmar" },
   { dia: "18/04/2027", artista: "Till Lindemann", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
+  { dia: "19/04/2027", artista: "Deep Purple (nueva fecha, reprogramada del 10/12/2026)", lugar: "Movistar Arena, Villa Crespo", hora: "20 h" },
   { dia: "23/04", artista: "Attaque 77 (40 años)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · $77.000" },
   { dia: "10/05", artista: "Dave Matthews Band", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "11/05", artista: "Simple Plan + All Time Low", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "22/05", artista: "El Cuarteto de Nos", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
   { dia: "27/05", artista: "Beth Gibbons", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "08/09/2027", artista: "Slipknot + Marilyn Manson + Hatebreed", lugar: "Estadio Huracán, Parque Patricios", hora: "A confirmar" },
   { dia: "07/11/2027", artista: "Faith No More + Alice In Chains + Mastodon", lugar: "Estadio Ferro, Caballito", hora: "A confirmar" }
 ];
 
