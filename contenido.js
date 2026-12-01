@@ -16,6 +16,26 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "el-mato-a-un-policia-motorizado-teatro-caupolican-santiago-2027",
+    categoria: "Noticias",
+    fecha: "2026-12-01",
+    titulo: "Él Mató a un Policía Motorizado vuelve a Chile: Teatro Caupolicán, 24 de abril de 2027",
+    placa: "Él Mató · Santiago de Chile",
+    placaDetalle: "Sábado 24 de abril de 2027\nTeatro Caupolicán, Santiago\n\nEntradas: Puntoticket\nVenta: miércoles 2/12, 12 h",
+    bajada: "La banda toca el sábado 24 de abril de 2027 en el Teatro Caupolicán de Santiago. Venta por Puntoticket desde el 2 de diciembre.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Él Mató a un Policía Motorizado confirmó un show en Chile: tocará el sábado 24 de abril de 2027 en el Teatro Caupolicán de Santiago. Según La Rata, las entradas salen a la venta el miércoles 2 de diciembre a las 12 por Puntoticket. Los precios y el horario del show todavía no se informaron.",
+      "La relación de la banda platense con el público chileno viene de lejos: sus primeros shows en Santiago fueron en 2012, en 2024 pasó por Lollapalooza Chile y el festival REC, y en 2025 tocó en Fauna Primavera, según repasa La Hora.",
+      "Antes, Él Mató cierra el año en Argentina: el martes 15 y el miércoles 16 de diciembre toca en C Art Media (Chacarita) y el sábado 19 despide 2026 en el Hipódromo de La Plata, dentro del ciclo Noches Capitales."
+    ],
+    fuentes: [
+      { nombre: "La Rata", url: "https://www.larata.cl/noticias/2026/11/30/el-mato-a-un-policia-motorizado-vuelve-al-teatro-caupolican/110165/" },
+      { nombre: "La Hora", url: "https://lahora.cl/cultura/2026/11/30/el-mato-a-un-policia-motorizado-agenda-concierto-en-el-teatro-caupolican/" }
+    ]
+  },
+  {
     id: "primavera-sound-2026-grilla-por-dia",
     categoria: "Noticias",
     fecha: "2026-11-24",
