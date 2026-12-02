@@ -16,6 +16,27 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "hojas-por-el-barrio-niceto-humboldt-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-02",
+    titulo: "Hojas por el Barrio presenta Aún que sea en Niceto Humboldt el 19 de diciembre",
+    placa: "Hojas por el Barrio · Niceto",
+    placaDetalle: "Sábado 19 de diciembre\nNiceto Humboldt, Palermo\nPresenta Aún que sea\nEntradas: Venti · +18",
+    bajada: "La banda presenta su disco Aún que sea el sábado 19 de diciembre en Niceto Humboldt, Palermo. Entradas por Venti, para mayores de 18.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Hojas por el Barrio presentará su disco Aún que sea el sábado 19 de diciembre en Niceto Humboldt (Humboldt 1358, Palermo). El show lo anunció el sello Laptra en su newsletter del 1 de diciembre. Las entradas se venden por Venti y el evento es para mayores de 18 años. El horario y los precios todavía no se informaron.",
+      "Aún que sea llegó siete años después de Zodíaco y Político, según la reseña que Laptra publicó en junio. La banda cumple 20 años de trayectoria y la integran Lucas Jaubet (voz), Franco Jaubet, Lautaro Pugliese, Fermín Huergo y Juan Francisco Obregoso, «Canki»; Huergo y Canki son la nueva dupla de guitarras. Entre las canciones del disco están «Sintonizar», «Vieja», «Banana», «Souvenir» y «Hojas secas», que lo cierra.",
+      "La fecha cae el mismo sábado en que Él Mató a un Policía Motorizado despide el año en el Hipódromo de La Plata, y un día antes de que Bestia Bebé presente Yendo Rápido a Ningún Lugar en C Art Media."
+    ],
+    fuentes: [
+      { nombre: "Laptra: Hojas por el Barrio presenta Aún que sea en Niceto Humboldt", url: "https://laptra.substack.com/p/hojas-por-el-barrio-presenta-aun" },
+      { nombre: "Laptra: Aún que sea, el nuevo disco de Hojas por el Barrio", url: "https://laptra.substack.com/p/aun-que-sea-el-nuevo-disco-de-hojas" },
+      { nombre: "Venti (entradas)", url: "https://venti.live/evento/hojas-por-el-barrio-presenta-a-n-que-sea-en-humboldt-niceto-club-18-a-os" }
+    ]
+  },
+  {
     id: "peter-hook-the-light-c-art-media-buenos-aires-2027",
     categoria: "Noticias",
     fecha: "2026-12-02",
@@ -747,6 +768,7 @@ const AGENDA = [
   { dia: "08/12", artista: "Shintaro Sakamoto", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "15/12", artista: "Él Mató a un Policía Motorizado (también 16 de diciembre)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "A confirmar" },
+  { dia: "19/12", artista: "Hojas por el Barrio (presenta Aún que sea)", lugar: "Niceto Humboldt, Palermo", hora: "A confirmar · +18" },
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "07/01/2027", artista: "Camping Bariloche 2027: Dillom, Juana Rozas, Broke Carrey, Las Hermanas Trucco, Zuker y más", lugar: "Sociedad Rural de Bariloche, Bariloche", hora: "A confirmar" },
   { dia: "14/01/2027", artista: "Camping Bariloche 2027: Virus + Mesa Midi", lugar: "Cirse Club de Lago, Bariloche", hora: "A confirmar" },
