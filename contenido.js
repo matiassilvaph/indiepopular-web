@@ -23,14 +23,15 @@ const NOTAS = [
     placa: "Viva Elástico · Hoy",
     placaDetalle: "Miércoles 2 de diciembre, 22 h\nBiri Biri Social Club\nMalabia 1175, CABA\n\nEntradas: Sumo Ticket",
     bajada: "Viva Elástico toca hoy, miércoles 2 de diciembre, a las 22 en Biri Biri Social Club (Malabia 1175). Es su último show del año.",
-    imagen: "",
+    imagen: "img/noticias/viva-elastico.jpg",
+    credito: "Viva Elástico. Foto: Instagram oficial de la banda.",
     autor: "Indie Popular",
     cuerpo: [
       "Viva Elástico toca hoy, miércoles 2 de diciembre, a las 22 en Biri Biri Social Club (Malabia 1175, Ciudad de Buenos Aires). La banda presenta la fecha como \"La gran final\": un repaso por los temas más cantados y elegidos por el público, y el festejo de cierre de su año en vivo.",
-      "Según el flyer oficial, el show empieza puntual a las 22. Quedan las últimas entradas, que se venden por Sumo Ticket."
+      "La banda llega a esta fecha después de agotar dos shows en Versus, según anunció en su cuenta oficial. Según el flyer oficial, el show empieza puntual a las 22. Quedan las últimas entradas, que se venden por Sumo Ticket."
     ],
     fuentes: [
-      { nombre: "Flyer oficial difundido en Instagram por integrantes de la banda (2/12/2026)", url: "https://www.instagram.com/vivaelastico/" }
+      { nombre: "Instagram oficial de Viva Elástico", url: "https://www.instagram.com/vivaelastico/" }
     ]
   },
   {
