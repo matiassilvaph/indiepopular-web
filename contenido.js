@@ -16,6 +16,81 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "peter-hook-the-light-c-art-media-buenos-aires-2027",
+    categoria: "Noticias",
+    fecha: "2026-12-02",
+    titulo: "Peter Hook & The Light toca Unknown Pleasures y Closer de Joy Division en C Art Media",
+    placa: "Peter Hook · C Art Media",
+    placaDetalle: "Sábado 13 de marzo de 2027\nC Art Media, Chacarita\nUnknown Pleasures + Closer\nEntradas: Passline",
+    bajada: "El ex bajista de Joy Division y New Order toca el sábado 13 de marzo de 2027 en C Art Media. Venta por Passline desde el 2 de diciembre.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Peter Hook & The Light, el grupo que lidera el ex bajista de Joy Division y New Order, tocará el sábado 13 de marzo de 2027 en C Art Media (Av. Corrientes 6271, Chacarita). Las entradas salieron a la venta hoy, miércoles 2 de diciembre, a las 12, por Passline. El horario del show y los precios todavía no se informaron.",
+      "El repertorio está dedicado a los dos discos de estudio de Joy Division, que la banda tocará completos: Unknown Pleasures, de 1979, y Closer, de 1980.",
+      "La fecha porteña cierra una gira latinoamericana que, según Consequence, pasa antes por el Pabellón Oeste de Ciudad de México (5 de marzo), Audio de São Paulo (9 de marzo, con entradas agotadas) y el Teatro Coliseo de Santiago de Chile (11 de marzo).",
+      "Hook ya presentó este mismo formato en Buenos Aires: en octubre de 2014 tocó Unknown Pleasures y Closer completos en Niceto Club, según anunció Indie Hoy en ese momento. La noticia llega un día después de que New Order, su ex banda, tocara en Mandarine Park."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: Peter Hook & The Light en Argentina", url: "https://indiehoy.com/agenda/peter-hook-the-light-argentina-2027-entradas/" },
+      { nombre: "No Son Horas", url: "https://nosonhoras.com.ar/peter-hook-the-light-buenos-aires-130327/" },
+      { nombre: "Consequence (gira latinoamericana)", url: "https://consequence.net/2026/11/peter-hook-latin-america-tour-chile-argentina/" },
+      { nombre: "Indie Hoy: Peter Hook en Niceto (2014)", url: "https://indiehoy.com/recitales/peter-hook-and-the-light-regresa-a-argentina/" }
+    ]
+  },
+  {
+    id: "new-order-mandarine-park-buenos-aires-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-02",
+    titulo: "New Order en Mandarine Park: 17 canciones y cierre con cinco temas de Joy Division",
+    placa: "New Order",
+    placaDetalle: "Martes 1 de diciembre\nMandarine Park, Costanera Norte\n17 canciones · 1 h 40 min\nCierre: «Love Will Tear Us Apart»",
+    bajada: "New Order tocó el martes 1 de diciembre en Mandarine Park: una hora y 40 minutos, 17 canciones y cinco temas de Joy Division.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "New Order tocó el martes 1 de diciembre en Mandarine Park, en la Costanera Norte de Buenos Aires, como parte de su gira sudamericana de 2026. La fecha tenía a Tricky como invitado. Días antes, la banda había pasado por São Paulo y había cerrado el festival Fauna Primavera en Santiago de Chile.",
+      "Según setlist.fm, el show empezó a las 22:30 y terminó a las 00:10: una hora y 40 minutos, con 17 canciones. Cinco fueron de Joy Division, la banda de la que salieron Bernard Sumner, Peter Hook y Stephen Morris tras la muerte de Ian Curtis en 1980.",
+      "Abrió con «Transmission», de Joy Division, y siguió con «Ceremony», «Regret», «Age of Consent», «Isolation», «Your Silent Face», «State of the Nation», «Be a Rebel», «Sub-Culture», «Bizarre Love Triangle», «Plastic», «True Faith», «Blue Monday» y «Temptation».",
+      "Los bises fueron íntegramente de Joy Division: «Atmosphere», «Shadowplay» y «Love Will Tear Us Apart», la misma canción con la que la banda había cerrado su show en Fauna Primavera, según The Clinic. setlist.fm no registra invitados ni estrenos.",
+      "El día anterior, la banda había saludado al público argentino desde su cuenta oficial de X, según Pura Ciudad."
+    ],
+    fuentes: [
+      { nombre: "setlist.fm (setlist de New Order en Mandarine Park)", url: "https://www.setlist.fm/setlist/new-order/2026/mandarine-park-buenos-aires-argentina-13700939.html" },
+      { nombre: "Pura Ciudad", url: "https://www.puraciudad.com.ar/new-order-llego-a-buenos-aires-y-expreso-su-entusiasmo-por-tocar-en-la-ciudad/" },
+      { nombre: "Billboard Argentina: anuncio del show con Tricky", url: "https://billboard.ar/shows/new-order-vuelve-a-la-argentina-tocara-en-mandarine-park-con-tricky/" },
+      { nombre: "The Clinic: balance de Fauna Primavera 2026", url: "https://www.theclinic.cl/2026/11/29/con-the-strokes-en-gran-forma-debuts-largamente-esperados-y-el-cierre-de-new-order-con-love-will-tear-us-apart-el-balance-de-fauna-primavera" }
+    ]
+  },
+  {
+    id: "pitchfork-mejores-discos-2026-top-10",
+    categoria: "Descubrir",
+    fecha: "2026-12-02",
+    titulo: "Pitchfork eligió los mejores discos de 2026: Tinashe primero y underscores segunda",
+    placa: "Top 10 · Pitchfork",
+    placaDetalle: "1. Tinashe · 2. underscores\n3. Cameron Winter\n4. Wendy Eisenberg\n5. Aldous Harding",
+    bajada: "Pitchfork publicó su lista de los 50 mejores discos de 2026. Popstar, de Tinashe, quedó primero. Este es el top 10.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Pitchfork publicó su lista anual de los 50 mejores discos de 2026. Según informó Indie Hoy el 1 de diciembre, el sitio tomó lanzamientos editados entre el 2 de diciembre de 2025 y el 30 de noviembre de 2026, con un solo disco por artista. No hay discos argentinos en el top 10. Estos son los diez primeros puestos.",
+      "1. Tinashe, Popstar: un disco de 16 canciones que cruza pop, producción electrónica y R&B.",
+      "2. underscores, U: el proyecto de April Harper Grey, productora y cantante estadounidense, que tocó este martes 1 de diciembre en Deseo, en Buenos Aires.",
+      "3. Cameron Winter, Live at Carnegie Hall: el cantante de Geese registra 12 canciones en vivo, con piano y voz. Es su segundo trabajo solista de larga duración y tiene una parte audiovisual dirigida por Paul Thomas Anderson.",
+      "4. Wendy Eisenberg, Wendy Eisenberg: diez canciones de la guitarrista y compositora estadounidense, entre el folk y el country.",
+      "5. Aldous Harding, Train on the Island: quinto disco de estudio de la cantautora neozelandesa.",
+      "6. Slayyyter, Wor$t Girl In America: su tercer disco, que mezcla electrónica, electroclash y guitarras pesadas.",
+      "7. Fine, Jazz Dreams: el disco de la danesa Fine Glindvad Jensen, entre el jazz, el pop y la música lounge.",
+      "8. Nirosta Steel, My Skyscraper: armado con grabaciones que Steven Hall acumuló durante décadas, que incluye grabaciones de Arthur Russell.",
+      "9. Sideshow, Tigray Funk: 32 canciones del rapero estadounidense.",
+      "10. Ana Roxanne, Poem 1: la cantante y compositora estadounidense deja atrás el ambient de sus discos anteriores y pone la voz en primer plano."
+    ],
+    fuentes: [
+      { nombre: "Pitchfork: The 50 Best Albums of 2026", url: "https://pitchfork.com/story/best-albums-2026/" },
+      { nombre: "Indie Hoy: Los 10 mejores discos del 2026 según Pitchfork (01/12/2026)", url: "https://indiehoy.com/noticias/los-10-mejores-discos-del-2026-segun-pitchfork/" }
+    ]
+  },
+  {
     id: "viva-elastico-biri-biri-social-club-2-diciembre-2026",
     categoria: "Agenda",
     fecha: "2026-12-02",
@@ -686,6 +761,7 @@ const AGENDA = [
   { dia: "26/02", artista: "LP (All Is Not Lost Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "03/03", artista: "Placebo", lugar: "Estadio Malvinas Argentinas, Paternal", hora: "A confirmar" },
   { dia: "12/03", artista: "Lollapalooza Argentina 2027 (12, 13 y 14 de marzo)", lugar: "Hipódromo de San Isidro", hora: "A confirmar" },
+  { dia: "13/03/2027", artista: "Peter Hook & The Light (Unknown Pleasures y Closer de Joy Division)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "23/03", artista: "Kasabian", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "23/03", artista: "U2 (también 25, 27 y 29 de marzo)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "01/04", artista: "Jungle", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
