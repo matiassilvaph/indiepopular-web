@@ -658,7 +658,7 @@ const AGENDA = [
   { dia: "01/12", artista: "New Order", lugar: "Mandarine Park, Costanera Norte", hora: "A confirmar" },
   { dia: "01/12", artista: "Giant Rooks", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "01/12", artista: "underscores", lugar: "Deseo, Buenos Aires", hora: "A confirmar" },
-  { dia: "02/12", artista: "Viva Elástico", lugar: "Biri Biri Social Club, Palermo", hora: "22 h" },
+  { dia: "02/12", artista: "Viva Elástico", lugar: "Biri Biri Social Club, Malabia 1175, CABA", hora: "22 h" },
   { dia: "02/12", artista: "American Football", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "03/12", artista: "Of Monsters and Men", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "03/12", artista: "Jaime Sin Tierra", lugar: "Deseo, Buenos Aires", hora: "A confirmar" },
