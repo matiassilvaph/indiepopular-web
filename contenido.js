@@ -16,6 +16,54 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "quilmes-rock-2027-grilla-por-dia",
+    categoria: "Noticias",
+    fecha: "2026-12-02",
+    titulo: "Quilmes Rock 2027 publicó la grilla por día: Él Mató toca el sábado 17 de abril",
+    placa: "Quilmes Rock 2027",
+    placaDetalle: "Vie 16: Divididos · Catupecu Machu\nSáb 17: Babasónicos · Él Mató\nDom 18: Los Fabulosos Cadillacs · Fito Páez\nPreventa: jueves 3/12, 10 h",
+    bajada: "Él Mató a un Policía Motorizado toca el sábado 17 de abril, con Babasónicos. Entradas por día desde el jueves 3 de diciembre a las 10 por EnigmaTickets.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "El Quilmes Rock 2027 dio a conocer el miércoles 2 de diciembre qué artistas tocan cada día. Él Mató a un Policía Motorizado estará el sábado 17 de abril, en la misma jornada que Babasónicos, Jet, Las Pelotas, Marilina Bertoldi, Mi Amigo Invencible y Virus. El festival se hace el 16, 17 y 18 de abril de 2027; el predio todavía no se anunció.",
+      "Viernes 16: Divididos, Cordera de la Cabeza, Ratones Paranoicos, Catupecu Machu, 2 Minutos, Cruzando el Charco, Kapanga, La Mississippi y Turf, entre otros. Catupecu Machu es la novedad del anuncio.",
+      "Sábado 17: Babasónicos, Jet, Las Pelotas, Él Mató a un Policía Motorizado, Camionero, Fricción, Marilina Bertoldi, Mi Amigo Invencible, Virus y El Último Rockero, entre otros.",
+      "Domingo 18: Los Fabulosos Cadillacs, Fito Páez, Jorge Drexler, Los Auténticos Caligaris, Alejandro Lerner, Ángela Torres, Bandalos Chinos, Dante Spinetta, Kevin Johansen + The Nada, La Delio Valdez, Los Cafres y Los Tipitos, entre otros. Massacre y Celeste Carballo están confirmados, pero todavía sin día asignado, según La Nación.",
+      "La tercera fase de preventa empieza el jueves 3 de diciembre a las 10 por EnigmaTickets y es la primera que incluye entradas por día. La entrada individual de campo cuesta $120.000, el abono de dos días $220.000 y el de tres días $315.000, más cargo por servicio. En el sector VIP con tribuna, los valores son $320.000, $600.000 y $810.000.",
+      "Antes del Quilmes Rock, Él Mató cierra el año con dos noches en C Art Media, el 15 y el 16 de diciembre, y el sábado 19 en el Hipódromo de La Plata, dentro de Noches Capitales."
+    ],
+    fuentes: [
+      { nombre: "La Nación", url: "https://www.lanacion.com.ar/espectaculos/personajes/quilmes-rock-2027-la-grilla-dia-por-dia-los-regresos-mas-esperados-y-cuanto-cuestan-las-entradas-nid02122026/" },
+      { nombre: "MDZ", url: "https://www.mdzol.com/mdz-show/2026/12/2/quilmes-rock-2027-revelo-su-grilla-dia-por-dia-cuando-tocan-divididos-jet-y-catupecu-machu-1999460.html" },
+      { nombre: "Data Diario", url: "https://www.datadiario.com/datamusica/quilmes-rock-2027-anuncio-sus-bandas-y-artistas-por-dia-entradas-precios-y-las-fechas-del-festival-202612214300" }
+    ]
+  },
+  {
+    id: "lollapalooza-argentina-2027-sideshows",
+    categoria: "Noticias",
+    fecha: "2026-12-02",
+    titulo: "Lollapalooza Argentina 2027 anunció sus sideshows: Geese, The Avalanches, Boy Harsher y más",
+    placa: "Sideshows Lolla 2027",
+    placaDetalle: "Geese · Vorterix · 11/3\nThe Avalanches · Vorterix · 15/3\nLola Young · C Art Media · 15/3\nBoy Harsher · Niceto · 16/3\nEntradas: All Access",
+    bajada: "Siete shows del 10 al 16 de marzo de 2027 en Vorterix, Niceto y C Art Media. Venta general: jueves 3 de diciembre a las 13 por All Access.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Lollapalooza Argentina 2027 anunció el miércoles 2 de diciembre su primer volumen de sideshows: siete shows en Buenos Aires entre el 10 y el 16 de marzo, alrededor del festival, que se hace el 12, 13 y 14 de marzo en el Hipódromo de San Isidro. Las entradas se venden solo por All Access.",
+      "Miércoles 10 de marzo: Mind Enterprises en Niceto Club y Midnight Generation en el Teatro Vorterix.",
+      "Jueves 11 de marzo: Geese en el Teatro Vorterix.",
+      "Lunes 15 de marzo: The Avalanches en el Teatro Vorterix y Lola Young en C Art Media.",
+      "Martes 16 de marzo: Boy Harsher en Niceto Club y Leon Bridges en el Teatro Vorterix.",
+      "La preventa para Lolla Fam y clientes de Santander Visa empezó el miércoles 2 de diciembre a las 13; la venta general abre el jueves 3 de diciembre a las 13, con todos los medios de pago. El festival adelantó que habrá más sideshows. En la grilla del Lollapalooza, Geese toca el sábado 13 y The Avalanches, Lola Young, Boy Harsher y Leon Bridges, el domingo 14."
+    ],
+    fuentes: [
+      { nombre: "Billboard Argentina", url: "https://billboard.ar/shows/lollapalooza-argentina-2027-el-festival-anuncia-sus-primeros-sideshows/" },
+      { nombre: "Filo.news", url: "https://www.filo.news/noticia/2026/12/02/una-fiesta-que-dura-mas-de-tres-dias-lollapalooza-argentina-anuncia-sus-primeros-sideshows-de-2027" },
+      { nombre: "Indie Club", url: "https://indieclubargentina.com/lollapalooza-argentina-2027-confirmo-todos-sus-sideshows/" }
+    ]
+  },
+  {
     id: "hojas-por-el-barrio-niceto-humboldt-2026",
     categoria: "Noticias",
     fecha: "2026-12-02",
@@ -782,14 +830,24 @@ const AGENDA = [
   { dia: "25/02", artista: "Foo Fighters", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "26/02", artista: "LP (All Is Not Lost Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "03/03", artista: "Placebo", lugar: "Estadio Malvinas Argentinas, Paternal", hora: "A confirmar" },
+  { dia: "10/03/2027", artista: "Mind Enterprises (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
+  { dia: "10/03/2027", artista: "Midnight Generation (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
+  { dia: "11/03/2027", artista: "Geese (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "12/03", artista: "Lollapalooza Argentina 2027 (12, 13 y 14 de marzo)", lugar: "Hipódromo de San Isidro", hora: "A confirmar" },
   { dia: "13/03/2027", artista: "Peter Hook & The Light (Unknown Pleasures y Closer de Joy Division)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "15/03/2027", artista: "The Avalanches (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
+  { dia: "15/03/2027", artista: "Lola Young (sideshow de Lollapalooza)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "16/03/2027", artista: "Boy Harsher (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
+  { dia: "16/03/2027", artista: "Leon Bridges (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "23/03", artista: "Kasabian", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "23/03", artista: "U2 (también 25, 27 y 29 de marzo)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "01/04", artista: "Jungle", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "04/04", artista: "Pixies", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · desde $75.000" },
-  { dia: "11/04", artista: "Trueno (TURR4ZO World Tour)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
-  { dia: "16/04", artista: "Quilmes Rock 2027 (16, 17 y 18 de abril)", lugar: "A confirmar", hora: "A confirmar" },
+  { dia: "06/04/2027", artista: "Trueno (TURR4ZO World Tour, segunda fecha)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
+  { dia: "11/04", artista: "Trueno (TURR4ZO World Tour) · agotado", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
+  { dia: "16/04/2027", artista: "Quilmes Rock 2027 · día 1 (Divididos, Catupecu Machu, Ratones Paranoicos)", lugar: "A confirmar", hora: "A confirmar" },
+  { dia: "17/04/2027", artista: "Quilmes Rock 2027 · día 2 (Babasónicos, Él Mató a un Policía Motorizado, Jet)", lugar: "A confirmar", hora: "A confirmar" },
+  { dia: "18/04/2027", artista: "Quilmes Rock 2027 · día 3 (Los Fabulosos Cadillacs, Fito Páez, Jorge Drexler)", lugar: "A confirmar", hora: "A confirmar" },
   { dia: "18/04/2027", artista: "Till Lindemann", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "19/04/2027", artista: "Deep Purple (nueva fecha, reprogramada del 10/12/2026)", lugar: "Movistar Arena, Villa Crespo", hora: "20 h" },
   { dia: "23/04", artista: "Attaque 77 (40 años)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · $77.000" },
