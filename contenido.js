@@ -16,6 +16,24 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "viva-elastico-biri-biri-social-club-2-diciembre-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-02",
+    titulo: "Viva Elástico cierra el año hoy en Biri Biri Social Club",
+    placa: "Viva Elástico · Hoy",
+    placaDetalle: "Miércoles 2 de diciembre, 22 h\nBiri Biri Social Club\nMalabia 1175, CABA\n\nEntradas: Sumo Ticket",
+    bajada: "Viva Elástico toca hoy, miércoles 2 de diciembre, a las 22 en Biri Biri Social Club (Malabia 1175). Es su último show del año.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Viva Elástico toca hoy, miércoles 2 de diciembre, a las 22 en Biri Biri Social Club (Malabia 1175, Ciudad de Buenos Aires). La banda presenta la fecha como \"La gran final\": un repaso por los temas más cantados y elegidos por el público, y el festejo de cierre de su año en vivo.",
+      "Según el flyer oficial, el show empieza puntual a las 22. Quedan las últimas entradas, que se venden por Sumo Ticket."
+    ],
+    fuentes: [
+      { nombre: "Flyer oficial difundido en Instagram por integrantes de la banda (2/12/2026)", url: "https://www.instagram.com/vivaelastico/" }
+    ]
+  },
+  {
     id: "el-mato-a-un-policia-motorizado-teatro-caupolican-santiago-2027",
     categoria: "Noticias",
     fecha: "2026-12-01",
@@ -42,11 +60,11 @@ const NOTAS = [
     titulo: "Lanzamientos de la semana: Pomatski, Rey Mapache, Sunlid, Factory Floor y más",
     placa: "Lanzamientos",
     placaDetalle: "Pomatski · Rey Mapache\nLos Hermanos Reid · Sunlid · Indios\nFactory Floor · Star's Revenge\nNinajirachi",
-    bajada: "Ocho discos y canciones que salieron esta semana, con cinco proyectos argentinos: de Zárate y Villa La Angostura a Rosario.",
+    bajada: "Discos y canciones de la última semana de noviembre, con cinco proyectos argentinos: de Zárate y Villa La Angostura a Rosario.",
     imagen: "",
     autor: "Indie Popular",
     cuerpo: [
-      "Estos son los discos y canciones de la escena indie y alternativa que salieron entre el lunes 23 y el domingo 29 de noviembre. Esta semana no encontramos lanzamientos de San Miguel ni de la zona noroeste: si tocás por acá y sacaste algo, escribinos.",
+      "Estos son los discos y canciones de la escena indie y alternativa que salieron entre el lunes 23 y el domingo 29 de noviembre, más dos lanzamientos argentinos de las semanas anteriores (Rey Mapache, del 11 de noviembre, e Indios, del 19). Esta semana no encontramos lanzamientos de San Miguel ni de la zona noroeste: si tocás por acá y sacaste algo, escribinos.",
       "Pomatski, ¿A qué te referís con cambiar?: el power trio de Zárate (Ramo en guitarra, Alejo en bajo y Mateo en batería) publicó su tercer disco, en el que corre su sonido del rock progresivo hacia un garage con aire noventoso, según Indie Hoy.",
       "Rey Mapache, Supercanciones'26: el trío de Villa La Angostura (Guillermo Meier, Joaquín Brito y Juanse Campos) editó su primer disco de estudio después de tres EP. Son nueve canciones producidas por Juampi Di Cesare y Nicolás Brito junto a la banda, con Facu Rudu y Pilar Gough como invitados en «Canto (a los que vendrán)» y Úrsula Pomelo en «Mi casa se prende fuego».",
       "Los Hermanos Reid, Los Hermanos Reid: debut de la banda hispano-argentina que integran David Rodríguez, Natalia Drago, Charro Bárcena y Gato 107. Garage y noise pop, con un nombre que homenajea a los hermanos Reid de The Jesus and Mary Chain.",
@@ -640,6 +658,7 @@ const AGENDA = [
   { dia: "01/12", artista: "New Order", lugar: "Mandarine Park, Costanera Norte", hora: "A confirmar" },
   { dia: "01/12", artista: "Giant Rooks", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "01/12", artista: "underscores", lugar: "Deseo, Buenos Aires", hora: "A confirmar" },
+  { dia: "02/12", artista: "Viva Elástico", lugar: "Biri Biri Social Club, Palermo", hora: "22 h" },
   { dia: "02/12", artista: "American Football", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "03/12", artista: "Of Monsters and Men", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "03/12", artista: "Jaime Sin Tierra", lugar: "Deseo, Buenos Aires", hora: "A confirmar" },
