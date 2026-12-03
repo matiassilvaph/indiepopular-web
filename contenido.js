@@ -23,17 +23,20 @@ const NOTAS = [
     placa: "Quilmes Rock 2027",
     placaDetalle: "Vie 16: Divididos · Catupecu Machu\nSáb 17: Babasónicos · Él Mató\nDom 18: Los Fabulosos Cadillacs · Fito Páez\nPreventa: jueves 3/12, 10 h",
     bajada: "Él Mató a un Policía Motorizado toca el sábado 17 de abril, con Babasónicos. Entradas por día desde el jueves 3 de diciembre a las 10 por EnigmaTickets.",
-    imagen: "",
+    imagen: "img/noticias/quilmes-rock-2027-dia-2.jpg",
+    credito: "Grilla oficial del sábado 17 de abril: Quilmes Rock / Popart Music.",
     autor: "Indie Popular",
     cuerpo: [
       "El Quilmes Rock 2027 dio a conocer el miércoles 2 de diciembre qué artistas tocan cada día. Él Mató a un Policía Motorizado estará el sábado 17 de abril, en la misma jornada que Babasónicos, Jet, Las Pelotas, Marilina Bertoldi, Mi Amigo Invencible y Virus. El festival se hace el 16, 17 y 18 de abril de 2027; el predio todavía no se anunció.",
       "Viernes 16: Divididos, Cordera de la Cabeza, Ratones Paranoicos, Catupecu Machu, 2 Minutos, Cruzando el Charco, Kapanga, La Mississippi y Turf, entre otros. Catupecu Machu es la novedad del anuncio.",
       "Sábado 17: Babasónicos, Jet, Las Pelotas, Él Mató a un Policía Motorizado, Camionero, Fricción, Marilina Bertoldi, Mi Amigo Invencible, Virus y El Último Rockero, entre otros.",
+      "En la parte chica del cartel también hay nombres de la escena: Viva Elástico toca el viernes 16, y el sábado 17 están Alex Anwandter, Benito Cerati, Chechi de Marcos, Indios, Rey Mapache y Sunlid, según la grilla oficial.",
       "Domingo 18: Los Fabulosos Cadillacs, Fito Páez, Jorge Drexler, Los Auténticos Caligaris, Alejandro Lerner, Ángela Torres, Bandalos Chinos, Dante Spinetta, Kevin Johansen + The Nada, La Delio Valdez, Los Cafres y Los Tipitos, entre otros. Massacre y Celeste Carballo están confirmados, pero todavía sin día asignado, según La Nación.",
       "La tercera fase de preventa empieza el jueves 3 de diciembre a las 10 por EnigmaTickets y es la primera que incluye entradas por día. La entrada individual de campo cuesta $120.000, el abono de dos días $220.000 y el de tres días $315.000, más cargo por servicio. En el sector VIP con tribuna, los valores son $320.000, $600.000 y $810.000.",
       "Antes del Quilmes Rock, Él Mató cierra el año con dos noches en C Art Media, el 15 y el 16 de diciembre, y el sábado 19 en el Hipódromo de La Plata, dentro de Noches Capitales."
     ],
     fuentes: [
+      { nombre: "Grilla oficial (Instagram de Quilmes Rock)", url: "https://www.instagram.com/quilmesrock/" },
       { nombre: "La Nación", url: "https://www.lanacion.com.ar/espectaculos/personajes/quilmes-rock-2027-la-grilla-dia-por-dia-los-regresos-mas-esperados-y-cuanto-cuestan-las-entradas-nid02122026/" },
       { nombre: "MDZ", url: "https://www.mdzol.com/mdz-show/2026/12/2/quilmes-rock-2027-revelo-su-grilla-dia-por-dia-cuando-tocan-divididos-jet-y-catupecu-machu-1999460.html" },
       { nombre: "Data Diario", url: "https://www.datadiario.com/datamusica/quilmes-rock-2027-anuncio-sus-bandas-y-artistas-por-dia-entradas-precios-y-las-fechas-del-festival-202612214300" }
