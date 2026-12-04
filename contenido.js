@@ -95,7 +95,8 @@ const NOTAS = [
     placa: "De peor a mejor",
     placaDetalle: "Bestia Bebé\n6 discos de estudio\n2013 a 2026\nSegún Indie Popular",
     bajada: "Antes de su show del 20 de diciembre en C Art Media, ordenamos los seis discos de estudio de Bestia Bebé, de 2013 a 2026.",
-    imagen: "",
+    imagen: "img/noticias/bestia-bebe-debut.jpg",
+    credito: "Tapa de Bestia Bebé (2013), el primer disco de la banda.",
     autor: "Indie Popular",
     cuerpo: [
       "Bestia Bebé presenta Yendo rápido a ningún lugar el domingo 20 de diciembre en C Art Media. La banda de Tom Quintans empezó en 2009 como Tom y la Bestia Bebé, un proyecto paralelo a Go-Neko!, donde él tocaba la batería, y se convirtió en banda en 2011. Estos son sus seis discos de estudio, ordenados de peor a mejor según Indie Popular. Los datos de cada uno salen de las fuentes citadas al pie.",
