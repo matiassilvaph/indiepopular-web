@@ -82,13 +82,19 @@ a{color:inherit}
 .fecha{font-size:14px;opacity:.7;font-weight:600}
 
 /* Agenda */
-.agenda{background:var(--mostaza);color:var(--tinta);padding:40px;margin-top:0}
-.agenda .seccion__titulo{border-color:var(--tinta)}
-.agenda__fila{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:20px;padding:18px 0;border-bottom:3px solid var(--tinta);align-items:center}
+.agenda{background:var(--crema);color:var(--tinta);padding:56px 40px 40px;margin-top:0;position:relative}
+.agenda::before{content:"";position:absolute;top:0;left:0;right:0;height:14px;background:linear-gradient(90deg,var(--mostaza) 0 33.33%,var(--teja) 33.33% 66.66%,var(--celeste) 66.66% 100%)}
+.agenda .seccion__titulo{border-bottom:0;margin-bottom:12px}
+.agenda .seccion__titulo h2{font-size:clamp(64px,9vw,120px);line-height:.9}
+.agenda .seccion__titulo strong{font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:16px;color:var(--teja-oscuro)}
+.agenda a{color:var(--teja-oscuro)}
+.agenda__fila{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:20px;padding:16px 0;border-bottom:2px solid rgba(18,18,18,.12);align-items:center}
 .agenda__fila:last-child{border-bottom:0}
-.agenda__dia{font-family:var(--display);font-size:32px}
+.agenda__dia{justify-self:start;background:var(--teja-oscuro);color:#fff;font-family:var(--texto);font-weight:800;font-size:17px;letter-spacing:3px;padding:8px 16px;border-radius:999px;line-height:1.2}
 .agenda__artista{font-weight:800;font-size:22px}
-.agenda__hora{font-weight:800}
+.agenda__fila>div:nth-child(2)>div:last-child{color:#555}
+.agenda__hora{font-weight:800;color:var(--teja-oscuro)}
+.agenda+.agenda,.rec__lista{margin-top:0}
 
 /* Nosotros */
 .nosotros{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
@@ -116,9 +122,9 @@ a{color:inherit}
 @media (max-width:800px){
   .portada,.nosotros{grid-template-columns:1fr}
   .portada__texto{padding:24px}
-  .agenda{padding:24px}
+  .agenda{padding:40px 20px 24px}
   .agenda__fila{grid-template-columns:minmax(0,1fr);gap:4px}
-  .agenda__dia{font-size:26px}
+  .agenda__dia{font-size:15px}
   .agenda__hora{grid-column:1}
   .marca__nombre{font-size:24px}
 }
@@ -154,5 +160,5 @@ a{color:inherit}
   .tarjeta__img{aspect-ratio:4/3}
 }
 
-.rec__mes{font-family:var(--display);font-size:40px;text-transform:uppercase;margin:36px 0 12px}
-.rec__lista{padding:8px 28px}
+.rec__mes{font-family:var(--display);font-weight:400;font-size:48px;text-transform:uppercase;margin:44px 0 0;color:var(--mostaza)}
+.rec__lista{padding:30px 28px 12px}

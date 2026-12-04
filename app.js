@@ -66,8 +66,22 @@
 
   const agenda = document.getElementById("agenda-lista");
   if (agenda) {
-    agenda.innerHTML = AGENDA.length
-      ? AGENDA.map((a) => `
+    const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+    const fechaDe = (d) => {
+      const m = String(d).match(/^(\d{1,2})\/(\d{1,2})(?:\/(\d{4}))?/);
+      if (!m) return null;
+      const anio = m[3] ? +m[3] : hoy.getFullYear();
+      let f = new Date(anio, +m[2] - 1, +m[1]);
+      if (!m[3] && f < hoy && hoy - f > 180 * 864e5) f = new Date(anio + 1, +m[2] - 1, +m[1]);
+      return f;
+    };
+    const proximas = AGENDA.map((a) => ({ a, f: fechaDe(a.dia) }))
+      .filter((x) => !x.f || x.f >= hoy)
+      .sort((x, y) => (x.f && y.f ? x.f - y.f : 0))
+      .slice(0, 15)
+      .map((x) => x.a);
+    agenda.innerHTML = proximas.length
+      ? proximas.map((a) => `
         <div class="agenda__fila">
           <div class="agenda__dia">${esc(a.dia)}</div>
           <div><div class="agenda__artista">${esc(a.artista)}</div><div>${esc(a.lugar)}</div></div>
