@@ -16,6 +16,109 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "agenda-fin-de-semana-4-5-6-diciembre-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-04",
+    titulo: "Agenda del finde: Santiago Motorizado, Mi Amigo Invencible, El Kuelgue y Daniel Caesar",
+    placa: "Agenda del finde",
+    placaDetalle: "Vie 4: Santiago Motorizado · Mi Amigo Invencible\nSáb 5: Sonido Konex · Daniel Caesar · El Kuelgue\nDom 6: El Kuelgue · MissLupe\nLun 7: Sónico Libre en San Miguel",
+    bajada: "Los recitales recomendados del viernes 4 al domingo 6 de diciembre en Buenos Aires, y el festival Sónico Libre en San Miguel.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Viernes 4 de diciembre. Santiago Motorizado cierra la gira de El Retorno, su primer disco solista, a las 21 h en Deseo (Av. Chorroarín 1040). A las 20 h, Mi Amigo Invencible toca en Niceto Club (Niceto Vega 5510). A las 21 h, en el Salón Pueyrredón (Av. Santa Fe 4560), hay fecha compartida de Fea, Kumbia Queers y Pequeño Bambi.",
+      "Sábado 5 de diciembre. A las 19 h, el ciclo Sonido Konex reúne a Buenos Vampiros, Nina Suárez y Tomates en Verano en la Ciudad Cultural Konex (Sarmiento 3131). También a las 19 h, Daniel Caesar toca en el Estadio Obras Sanitarias. El Kuelgue hace la primera de sus dos noches en C Art Media (Av. Corrientes 6271) a las 20 h, y en Strummer (Godoy Cruz 1631) está el Festi Arkonte, con Los Totales, Javi Punga y Para No Morir, entre otros. Desde las 14 h, el Popfest de Radio Pop ocupa Parque Norte, con Conociendo Rusia, Turf y Juanes en la grilla. Para la noche: Rata Blanca en el Movistar Arena (21 h) y Militantes del Climax en Deseo (23 h).",
+      "Domingo 6 de diciembre. El Kuelgue repite en C Art Media a las 20 h. A la misma hora, La Patrulla Espacial toca en Niceto Club y Carne, Comevidrio y Avenida Ansiedad comparten fecha en El Portal Teatro (Lavalle 3073). MissLupe cierra el finde en Deseo, a las 23.59.",
+      "En San Miguel y alrededores: el lunes 7 de diciembre, desde las 19 h, el festival Sónico Libre celebra sus 10 años en el Centro Cultural Raíces, con La Acción del Viento, Losa Radiante, Proyecto Siberia, Errática, Christian Vaca, Vicky Ruggiero y Aky Heredia, cofundador de Indie Popular. La anticipada cuesta $7.000 y se consigue por mensaje directo a la cuenta del festival.",
+      "Los horarios y direcciones son los informados por la agenda de Indie Hoy y por los organizadores. Todas las fechas, en nuestra agenda de recitales."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: agenda de recitales del fin de semana (03/12/2026)", url: "https://indiehoy.com/recitales/agenda-recitales-este-fin-de-semana-buenos-aires/" },
+      { nombre: "Indie Hoy: Popfest en Parque Norte", url: "https://indiehoy.com/agenda/popfest-parque-norte/" },
+      { nombre: "Indie Hoy: Santiago Motorizado en Deseo", url: "https://indiehoy.com/?p=876752" },
+      { nombre: "Instagram de Sónico Libre", url: "https://www.instagram.com/sonico.libre/" }
+    ]
+  },
+  {
+    id: "american-football-c-art-media-buenos-aires-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-04",
+    titulo: "American Football en C Art Media: 15 canciones, siete del disco nuevo y «Never Meant»",
+    placa: "American Football",
+    placaDetalle: "Miércoles 2 de diciembre\nC Art Media, Chacarita\n15 canciones · 1 h 20 min\nAbrió con «Man Overboard»",
+    bajada: "American Football tocó el miércoles 2 de diciembre en C Art Media: una hora y 20 minutos, 15 canciones y siete temas de su cuarto disco.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "American Football tocó el miércoles 2 de diciembre en C Art Media (Av. Corrientes 6271, Chacarita), en su segunda visita a la Argentina: había debutado en el país en noviembre de 2023, en el mismo lugar. Esta vez llegó con American Football (LP4), su cuarto disco, editado el 1 de mayo de 2026 por Polyvinyl.",
+      "Según setlist.fm, la banda salió a escena a las 21:10 y terminó a las 22:30: una hora y 20 minutos, con 15 canciones. Abrió con «Man Overboard», el tema que también abre el disco nuevo, y cerró con «Bad Moons», el primer adelanto de LP4.",
+      "Siete de las 15 canciones fueron de LP4: además de las dos del principio y el final, sonaron «Blood On My Blood», «Wake Her Up», «The One With the Piano», «Patron Saint of Pale» y «No Feeling», la canción que en la versión de estudio canta con Brendan Yates, de Turnstile.",
+      "Del primer disco, de 1999, tocaron «Honestly?», «Stay Home», «The One With the Wurlitzer» y «Never Meant», que llegó en el puesto 11 de la lista. Del resto de su catálogo sonaron «I Can't Feel You», «Uncomfortably Numb», «Home Is Where the Haunt Is» y «My Instincts Are the Enemy».",
+      "setlist.fm no registra invitados, estrenos ni covers. Después de Buenos Aires, la gira sigue el sábado 5 de diciembre en Lima, en el Veltrac Music Festival."
+    ],
+    fuentes: [
+      { nombre: "setlist.fm (setlist de American Football en C Art Media, 02/12/2026)", url: "https://www.setlist.fm/setlist/american-football/2026/c-complejo-art-media-buenos-aires-argentina-7b71da14.html" },
+      { nombre: "setlist.fm (debut en C Art Media, 2023)", url: "https://www.setlist.fm/setlist/american-football/2023/c-complejo-art-media-buenos-aires-argentina-43a16b13.html" },
+      { nombre: "Stereogum: anuncio de LP4", url: "https://stereogum.com/2490234/american-football-announce-lp4-hear-bad-moons/music" },
+      { nombre: "Consequence: «No Feeling» con Brendan Yates", url: "https://concerts.consequence.net/articles/american-football-turnstile-brendan-yates-no-feeling" },
+      { nombre: "Indie Hoy (agenda)", url: "https://indiehoy.com/agenda/american-football-argentina-2026/" }
+    ]
+  },
+  {
+    id: "the-black-keys-el-camino-15-anos",
+    categoria: "Descubrir",
+    fecha: "2026-12-04",
+    titulo: "The Black Keys: El Camino cumple 15 años",
+    placa: "15 años",
+    placaDetalle: "The Black Keys · El Camino\n6 de diciembre de 2011\nProducción: Danger Mouse\n3 premios Grammy",
+    bajada: "El disco de «Lonely Boy» y «Gold on the Ceiling» salió el 6 de diciembre de 2011 por Nonesuch. Este domingo cumple 15 años.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "El Camino, el séptimo disco de The Black Keys, salió el 6 de diciembre de 2011 por Nonesuch Records y este domingo cumple 15 años. Fue el primero de la banda que el sello editó en todo el mundo. Lo produjeron Danger Mouse y el propio dúo de Dan Auerbach y Patrick Carney.",
+      "Lo grabaron entre marzo y mayo de 2011 en Easy Eye Sound, el estudio de Auerbach en Nashville. Tiene 11 canciones en menos de 39 minutos. En su primera semana vendió 206.000 copias en Estados Unidos y debutó en el puesto 2 del Billboard 200. En la entrega de 2013 ganó el Grammy al mejor disco de rock, y «Lonely Boy» se llevó los de mejor interpretación y mejor canción de rock.",
+      "Las canciones que lo definen son sus cortes de difusión: «Lonely Boy», que salió el 26 de octubre de 2011 y abre el disco; «Gold on the Ceiling», «Dead and Gone» y «Little Black Submarines», que arranca acústica y termina en una descarga eléctrica.",
+      "Un dato poco conocido: el título homenajea al Chevrolet El Camino, pero el auto de la tapa es otro. La foto muestra una camioneta Plymouth Voyager, parecida a la que la banda usaba para girar en sus comienzos. Para promocionar el disco, el dúo publicó un aviso clasificado que ofrecía su vieja camioneta de gira como si fuera un «El Camino 1994».",
+      "¿Cuál es tu canción favorita de El Camino?"
+    ],
+    fuentes: [
+      { nombre: "Nonesuch Records: anuncio de El Camino", url: "https://nonesuch.com/journal/the-black-keys-el-camino-out-december-6-nonesuch-album-produced-danger-mouse-the-black-keys-2011-10-11" },
+      { nombre: "Wikipedia (El Camino)", url: "https://en.wikipedia.org/wiki/El_Camino_(The_Black_Keys_album)" },
+      { nombre: "Spin (2011)", url: "https://spin.com/2011/11/black-keys-el-camino-nonesuch/" }
+    ]
+  },
+  {
+    id: "bestia-bebe-discos-de-peor-a-mejor",
+    categoria: "Descubrir",
+    fecha: "2026-12-04",
+    titulo: "Bestia Bebé: sus discos de estudio ordenados de peor a mejor, según Indie Popular",
+    placa: "De peor a mejor",
+    placaDetalle: "Bestia Bebé\n6 discos de estudio\n2013 a 2026\nSegún Indie Popular",
+    bajada: "Antes de su show del 20 de diciembre en C Art Media, ordenamos los seis discos de estudio de Bestia Bebé, de 2013 a 2026.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Bestia Bebé presenta Yendo rápido a ningún lugar el domingo 20 de diciembre en C Art Media. La banda de Tom Quintans empezó en 2009 como Tom y la Bestia Bebé, un proyecto paralelo a Go-Neko!, donde él tocaba la batería, y se convirtió en banda en 2011. Estos son sus seis discos de estudio, ordenados de peor a mejor según Indie Popular. Los datos de cada uno salen de las fuentes citadas al pie.",
+      "6. Las pruebas destructivas (2017). Nueve canciones en poco más de 25 minutos, grabadas en Resto del Mundo y Estudios Panda y producidas por Felipe Quintans, hermano de Tom, junto a la banda. Reúne temas inéditos y versiones nuevas de canciones que habían quedado afuera. Funciona más como un puente entre etapas que como un disco de punta a punta.",
+      "5. Vamos a destruir (2023). El más pesado de la banda: guitarras con tono de heavy metal que hilan el disco y algunos pasajes de space rock. Incluye «El humo negro», que parte de una introducción que Tom tenía guardada desde hacía más de diez años. La banda lo presentó en España en enero de 2024.",
+      "4. Jungla de metal 2 (2015). El segundo disco, editado por Laptra, tiene 12 canciones y abre con «Antártida Argentina». Suma pasajes acústicos y guitarras más brumosas, con rastros de post-punk. La tapa la dibujó Santiago Motorizado, de El Mató a un Policía Motorizado.",
+      "3. Yendo rápido a ningún lugar (2026). El sexto, editado por Primavera Labels, tiene diez canciones. Tom grabó las bases con el teléfono durante años y después sumó samples, baterías y teclados con una computadora nueva; Felipe Quintans lo produjo. Diego Ibáñez, de Carolina Durante, canta en una de las canciones.",
+      "2. Gracias por nada (2020). Once canciones grabadas en Resto del Mundo entre octubre de 2019 y enero de 2020, con producción de Felipe Quintans. Iba a salir en mayo de 2020 y la pandemia frenó los planes. Tiene a «Un documental sobre mí» y a «¿Qué clase de ciudad es esta?», con Santiago Motorizado y Mora Sánchez Viamonte, de 107 Faunos. Salió por Laptra, Sonido Muchacho en España y El Brillante en México.",
+      "1. Bestia Bebé (2013). El debut, editado por Discos Laptra, ya salió con el nombre corto: el proyecto había dejado atrás el Tom y la Bestia Bebé. El fútbol es uno de sus ejes, y la tapa muestra un equipo amateur con camisetas amarillas. Es el que fijó el mapa de la banda: canciones sobre los amigos, el barrio de Boedo y el fútbol. ¿Cuál es el tuyo?"
+    ],
+    fuentes: [
+      { nombre: "Rock.com.ar: biografía y discografía", url: "https://rock.com.ar/artistas/bestia-bebe" },
+      { nombre: "Página/12, suplemento No (2013)", url: "https://www.pagina12.com.ar/diario/suplementos/no/12-6678-2013-10-24.html" },
+      { nombre: "Página/12, Radar (2016)", url: "https://www.pagina12.com.ar/diario/suplementos/radar/9-11342-2016-03-13.html" },
+      { nombre: "La Nación / Rolling Stone (2021)", url: "https://www.lanacion.com.ar/revista-rolling-stone/la-revancha-de-los-perdedores-tom-quintans-cuenta-la-creacion-de-su-banda-bestia-bebe-nid27012021/" },
+      { nombre: "Indie Hoy: reseña de Jungla de metal 2 (2015)", url: "https://indiehoy.com/discos/bestia-bebe-jungla-de-metal-2/" },
+      { nombre: "Indie Hoy: Las pruebas destructivas (2017)", url: "https://indiehoy.com/noticias/bestia-bebe-presenta-las-pruebas-destructivas-nuevo-disco-estudio" },
+      { nombre: "Indie Hoy: Gracias por nada (2020)", url: "https://indiehoy.com/noticias/bestia-bebe-abraza-la-melancolia-en-su-nuevo-disco-gracias-por-nada" },
+      { nombre: "La Capital: Vamos a destruir (2024)", url: "https://www.lacapital.com.ar/zoom/bestia-bebe-presenta-rosario-su-nuevo-disco-vamos-destruir-n10124594.html/amp" },
+      { nombre: "DOD Magazine: entrevista (2026)", url: "https://www.dodmagazine.es/entrevista-bestia-bebe-2026/" }
+    ]
+  },
+  {
     id: "quilmes-rock-2027-grilla-por-dia",
     categoria: "Noticias",
     fecha: "2026-12-02",
@@ -810,11 +913,19 @@ const AGENDA = [
   { dia: "02/12", artista: "American Football", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "03/12", artista: "Of Monsters and Men", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "03/12", artista: "Jaime Sin Tierra", lugar: "Deseo, Buenos Aires", hora: "A confirmar" },
-  { dia: "04/12", artista: "Mi Amigo Invencible", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
+  { dia: "04/12", artista: "Mi Amigo Invencible", lugar: "Niceto Club, Palermo", hora: "20 h" },
+  { dia: "04/12", artista: "Fea + Kumbia Queers + Pequeño Bambi", lugar: "Salón Pueyrredón, Av. Santa Fe 4560", hora: "21 h" },
   { dia: "04/12", artista: "Santiago Motorizado (cierre de El Retorno)", lugar: "Deseo, Av. Chorroarín 1040", hora: "21 h" },
   { dia: "05/12", artista: "Sonido Konex: Buenos Vampiros, Nina Suárez, Tomates en Verano", lugar: "Ciudad Cultural Konex, Sarmiento 3131", hora: "19 h" },
-  { dia: "05/12", artista: "Popfest", lugar: "Parque Norte", hora: "A confirmar" },
-  { dia: "05/12", artista: "Daniel Caesar", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
+  { dia: "05/12", artista: "Popfest (Juanes, Conociendo Rusia, Turf, La Delio Valdez y más)", lugar: "Parque Norte", hora: "14 h" },
+  { dia: "05/12", artista: "Daniel Caesar", lugar: "Estadio Obras Sanitarias, Núñez", hora: "19 h" },
+  { dia: "05/12", artista: "El Kuelgue (también 6 de diciembre)", lugar: "C Art Media, Chacarita", hora: "20 h" },
+  { dia: "05/12", artista: "Festi Arkonte: Los Totales, Javi Punga, Para No Morir, Los Bilis y más", lugar: "Strummer, Godoy Cruz 1631", hora: "20 h" },
+  { dia: "05/12", artista: "Rata Blanca", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
+  { dia: "05/12", artista: "Militantes del Climax", lugar: "Deseo, Av. Chorroarín 1040", hora: "23 h" },
+  { dia: "06/12", artista: "La Patrulla Espacial", lugar: "Niceto Club, Palermo", hora: "20 h" },
+  { dia: "06/12", artista: "Carne + Comevidrio + Avenida Ansiedad", lugar: "El Portal Teatro, Lavalle 3073", hora: "20 h" },
+  { dia: "06/12", artista: "MissLupe", lugar: "Deseo, Av. Chorroarín 1040", hora: "23.59 h" },
   { dia: "07/12", artista: "Festival Sónico Libre · 10 años (La Acción del Viento, Losa Radiante, Aky Heredia y más)", lugar: "Centro Cultural Raíces, San Miguel", hora: "19 h" },
   { dia: "08/12", artista: "Shintaro Sakamoto", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "15/12", artista: "Él Mató a un Policía Motorizado (también 16 de diciembre)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
