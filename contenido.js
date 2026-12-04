@@ -930,6 +930,7 @@ const AGENDA = [
   { dia: "07/12", artista: "Festival Sónico Libre · 10 años (La Acción del Viento, Losa Radiante, Aky Heredia y más)", lugar: "Centro Cultural Raíces, San Miguel", hora: "19 h" },
   { dia: "08/12", artista: "Shintaro Sakamoto", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "15/12", artista: "Él Mató a un Policía Motorizado (también 16 de diciembre)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "18/12", artista: "Saramalacara (La ejecución pública, cierre del Mataderos World Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "21 h" },
   { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "A confirmar" },
   { dia: "19/12", artista: "Hojas por el Barrio (presenta Aún que sea)", lugar: "Niceto Humboldt, Palermo", hora: "A confirmar · +18" },
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
