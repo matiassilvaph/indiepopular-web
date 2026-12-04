@@ -16,6 +16,28 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "trueno-turr4zo-rolling-stone-mejores-discos-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-04",
+    titulo: "Trueno: TURR4ZO, en el puesto 60 de los mejores discos de 2026 de Rolling Stone",
+    placa: "Trueno",
+    placaDetalle: "TURR4ZO\nPuesto 60 de 100\nMejores discos de 2026\nRolling Stone (EE. UU.)",
+    bajada: "TURR4ZO, el cuarto disco de Trueno, quedó 60.º entre los 100 mejores álbumes de 2026 de Rolling Stone, publicados el 2 de diciembre.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "TURR4ZO, el cuarto disco de estudio de Trueno, está en el puesto 60 de la lista de los 100 mejores álbumes de 2026 de la revista Rolling Stone de Estados Unidos, publicada el miércoles 2 de diciembre. Según Indie Hoy, es el único disco argentino del ranking.",
+      "El primer puesto quedó para Olivia Rodrigo, y Karol G, sexta, fue el único álbum en español dentro del top 10. TURR4ZO salió en abril de 2026 y tiene participaciones de María Becerra, Milo J y Andrés Calamaro, entre otros.",
+      "Además del disco, en 2026 Trueno colaboró con Gorillaz en «The Manifesto» y subió como invitado a su show del 28 de noviembre en el Primavera Sound Buenos Aires. El 11 de abril de 2027 presenta el TURR4ZO World Tour en el Movistar Arena, con las entradas agotadas, y ya sumó una segunda fecha en el mismo estadio el 6 de abril."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy", url: "https://indiehoy.com/noticias/trueno-fue-el-unico-argentino-en-el-ranking-de-los-mejores-discos-de-2026-de-rolling-stone/" },
+      { nombre: "QConciertos", url: "https://qconciertos.es/trueno-coloca-turr4zo-en-el-ranking-de-los-mejores-discos-de-2026-de-rolling-stone-usa/" },
+      { nombre: "El Informador", url: "https://www.informador.mx/entretenimiento/estos-son-los-mejores-discos-del-2026-segun-rolling-stone-asi-le-fue-a-la-musica-en-espanol-20261202-0057.html" },
+      { nombre: "Rolling Stone: The 100 Best Albums of 2026", url: "https://www.rollingstone.com/music/music-lists/best-albums-of-2026-1235656512/" }
+    ]
+  },
+  {
     id: "agenda-fin-de-semana-4-5-6-diciembre-2026",
     categoria: "Agenda",
     fecha: "2026-12-04",
