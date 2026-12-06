@@ -953,6 +953,7 @@ const AGENDA = [
   { dia: "08/12", artista: "Shintaro Sakamoto", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "09/12", artista: "Felipe Baldomir", lugar: "Niceto Humboldt, Palermo", hora: "20 h" },
   { dia: "11/12", artista: "Richard Coleman & El Trans-Siberian Express", lugar: "Niceto Club, Palermo", hora: "20 h" },
+  { dia: "11/12", artista: "pablopablo (pianopiano tour, piano y voz)", lugar: "Teatro Margarita Xirgu, San Telmo", hora: "20 h" },
   { dia: "12/12", artista: "Dillom (también 13 de diciembre)", lugar: "Microestadio de Ferro, Caballito", hora: "A confirmar" },
   { dia: "13/12", artista: "Bandalos Chinos", lugar: "C Art Media, Chacarita", hora: "21 h" },
   { dia: "15/12", artista: "Feli Colina", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
