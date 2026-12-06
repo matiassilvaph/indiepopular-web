@@ -1008,6 +1008,7 @@ const AGENDA = [
   { dia: "11/05", artista: "Simple Plan + All Time Low", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "22/05", artista: "El Cuarteto de Nos", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
   { dia: "27/05", artista: "Beth Gibbons", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "05/06/2027", artista: "Milo J (La vida era más corta · Vuelta Final)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "08/09/2027", artista: "Slipknot + Marilyn Manson + Hatebreed", lugar: "Estadio Huracán, Parque Patricios", hora: "A confirmar" },
   { dia: "07/11/2027", artista: "Faith No More + Alice In Chains + Mastodon", lugar: "Estadio Ferro, Caballito", hora: "A confirmar" }
 ];
