@@ -1057,7 +1057,7 @@ const AGENDA = [
   { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "A confirmar" },
   { dia: "19/12", artista: "Hojas por el Barrio (presenta Aún que sea)", lugar: "Niceto Humboldt, Palermo", hora: "A confirmar · +18" },
   { dia: "19/12", artista: "Sara Hebe (presenta Negocionismo)", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
-  { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "19 h" },
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
   { dia: "26/12", artista: "Barbi Recanati", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "07/01/2027", artista: "Camping Bariloche 2027: Dillom, Juana Rozas, Broke Carrey, Las Hermanas Trucco, Zuker y más", lugar: "Sociedad Rural de Bariloche, Bariloche", hora: "A confirmar" },
