@@ -1089,6 +1089,7 @@ const AGENDA = [
   { dia: "23/03", artista: "U2 (también 25, 27 y 29 de marzo)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "01/04", artista: "Jungle", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "04/04", artista: "Pixies", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · desde $75.000" },
+  { dia: "06/04/2027", artista: "Patrick Watson", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "06/04/2027", artista: "Trueno (TURR4ZO World Tour, segunda fecha)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "11/04", artista: "Trueno (TURR4ZO World Tour) · agotado", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "16/04/2027", artista: "Quilmes Rock 2027 · día 1 (Divididos, Catupecu Machu, Ratones Paranoicos)", lugar: "A confirmar", hora: "A confirmar" },
