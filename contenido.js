@@ -16,6 +16,99 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "lanzamientos-de-la-semana-7-diciembre-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-07",
+    titulo: "Lanzamientos de la semana: De La Rivera, Indio Solari, Morphine, King Gizzard y Amigovio",
+    placa: "Lanzamientos",
+    placaDetalle: "De La Rivera · Valor interior\nIndio Solari · Tandil 2016\nMorphine · Cocoon\nKing Gizzard · Entropy\nAmigovio · El deseo",
+    bajada: "Los discos de la primera semana de diciembre: lo nuevo de De La Rivera, el vivo del Indio en Tandil y un álbum perdido de Morphine.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Estos son los discos de la escena indie y alternativa que salieron entre el lunes 30 de noviembre y el domingo 6 de diciembre, la mayoría el viernes 4. Esta semana no encontramos lanzamientos de San Miguel ni de la zona noroeste: si tocás por acá y sacaste algo, escribinos.",
+      "De La Rivera, Valor interior: el dúo de Gastón Pérez Rivera y Tommy Rivera publicó su sexto disco. Son ocho canciones, con Rayos Láser, Sasha Nazar, Lula Bertoldi, Raly Barrionuevo y Enrique Aiello como invitados.",
+      "Indio Solari y Los Fundamentalistas del Aire Acondicionado, Tandil 2016: el registro del recital del 12 de marzo de 2016 en el Hipódromo de Tandil salió el 4 de diciembre en vinilo triple, CD y plataformas digitales. Es la primera edición en vinilo de un show en vivo del Indio con su banda. Lo mezcló Axel Lang y lo masterizó Neil Pickles en Londres; el video completo se estrena el 19 de diciembre en su canal de YouTube.",
+      "Morphine, Cocoon: el sello Partisan editó un disco que el trío de Boston había empezado a grabar con Paul Q. Kolderie y Sean Slade a fines de los noventa y dejó de lado antes de hacer The Night. Las cintas las recuperaron años después Kolderie y Sabine Hrechdakian, pareja de Mark Sandman, que murió en 1999. El saxofonista Dana Colley grabó partes nuevas en tres canciones.",
+      "King Gizzard & The Lizard Wizard, Entropy: el disco 29 de los australianos es el compañero de Alien Metal, editado este año. Los dos salieron de las mismas sesiones, improvisadas sobre un sistema de sintetizadores modulares Eurorack, y Entropy va hacia la electrónica bailable.",
+      "Amigovio, El deseo: segundo disco de la banda uruguaya que lidera Flavio Lira. Son nueve canciones de pop con sintetizadores."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: 6 discos nuevos para escuchar hoy (04/12/2026)", url: "https://indiehoy.com/?p=882788" },
+      { nombre: "Opinando San Nicolás: Indio Solari, Tandil 2016 en vinilo", url: "https://www.opinandosannicolas.ar/2026/12/indio-solari-tandil-2016-vinilo-recital-mural-homenaje/" },
+      { nombre: "Stereogum: Morphine anuncia Cocoon", url: "https://stereogum.com/2512392/morphine-announce-new-album-cocoon-featuring-recordings-mark-sandman-made-before-his-1999-death/" },
+      { nombre: "Our Culture: discos del 4 de diciembre", url: "https://ourculturemag.com/4-albums-out-today-to-listen-to-slayyyter-king-gizzard-the-lizard-wizard-nowhere-else-to-be-and-more/" }
+    ]
+  },
+  {
+    id: "santiago-motorizado-deseo-buenos-aires-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-07",
+    titulo: "Santiago Motorizado cerró El Retorno en Deseo: bandoneón, contrabajo e invitados",
+    placa: "Santiago Motorizado",
+    placaDetalle: "Viernes 4 de diciembre\nDeseo, Villa Ortúzar\nCierre de la gira de El Retorno\nCon Juana Rozas y Florian",
+    bajada: "Santiago Motorizado despidió el viernes 4 en Deseo la gira de El Retorno, con Juana Rozas, Florian, Chechi de Marcos y un tango de «El tesoro».",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Santiago Motorizado cerró el viernes 4 de diciembre en Deseo (Av. Chorroarín 1040, Villa Ortúzar) la gira de El Retorno, su primer disco solista, editado en junio de 2025. Fue su último show del año en Buenos Aires como solista.",
+      "Para esta fecha sumó bandoneón y contrabajo: según la crónica de Moviendo Cultura, tocaron Joaquín Benítez en bandoneón, Fede Maiocchi en contrabajo y Juanma Fagnano en piano. Juana Rozas subió para «Ridículo», Chechi de Marcos para «Mar de coral» y también participó Florian. La fotogalería de Nota al Pie confirma la presencia de Juana Rozas y de Florian.",
+      "Además de «Google Maps», «Camino de piedras» y «Amor en el cine», hubo canciones de Él Mató a un Policía Motorizado: «Violencia», «El último sereno» y «El tesoro», que también sonó en versión de tango. Entre las demás estuvieron «Jazmín chino», «La juventud», «Muchacha de los ojos negros» y «Como dos extraños», hubo un pasaje breve de «Last Nite», de The Strokes, y el cierre fue con «You Are So Beautiful», con todos los músicos en el escenario.",
+      "setlist.fm todavía no tiene el orden de las canciones ni la duración del show, y no hay datos oficiales de asistencia. Lo próximo es con Él Mató: el 15 y el 16 de diciembre en C Art Media y el 19 en las Noches Capitales del Hipódromo de La Plata. En enero, Santiago vuelve como solista al Camping Bariloche, el 21, con Javiera Mena."
+    ],
+    fuentes: [
+      { nombre: "Moviendo Cultura: crónica del show en Deseo", url: "https://moviendocultura.com.ar/santiago-motorizado-despidio-el-ano-en-buenos-aires-en-deseo-club/" },
+      { nombre: "Nota al Pie: fotogalería (06/12/2026)", url: "https://www.notaalpie.com.ar/2026/12/06/santiago-motorizado-en-deseo-el-ultimo-capitulo-de-el-retorno/" },
+      { nombre: "Indie Hoy (agenda)", url: "https://indiehoy.com/?p=876752" },
+      { nombre: "setlist.fm", url: "https://www.setlist.fm/setlist/santiago-motorizado/2026/deseo-buenos-aires-argentina-137ce975.html" }
+    ]
+  },
+  {
+    id: "eagles-hotel-california-50-anos",
+    categoria: "Descubrir",
+    fecha: "2026-12-07",
+    titulo: "Eagles: Hotel California cumple 50 años",
+    placa: "50 años",
+    placaDetalle: "Eagles · Hotel California\n8 de diciembre de 1976\nProducción: Bill Szymczyk\nPrimer disco con Joe Walsh",
+    bajada: "El quinto disco de Eagles salió el 8 de diciembre de 1976 por Asylum. Este martes cumple 50 años.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Hotel California, el quinto disco de estudio de Eagles, salió el 8 de diciembre de 1976 por Asylum Records y este martes cumple 50 años. Lo produjo Bill Szymczyk y es el primero con Joe Walsh en guitarra, que llegó en lugar de Bernie Leadon. También fue el último con el bajista Randy Meisner.",
+      "Se grabó entre marzo y octubre de 1976, repartido entre Criteria Studios, en Miami, y Record Plant, en Los Ángeles. Llegó al número 1 del Billboard 200 en enero de 1977 y estuvo ocho semanas en ese puesto, no consecutivas. En la entrega de los Grammy de 1978 ganó grabación del año con «Hotel California».",
+      "Las canciones que lo definen son las tres que salieron como simples: «New Kid in Town», editada el 7 de diciembre de 1976, un día antes que el disco; «Hotel California», en febrero de 1977, y «Life in the Fast Lane», en mayo. Las dos primeras llegaron al número 1 de Estados Unidos.",
+      "Un dato poco conocido: mientras grababan en Criteria, en la sala de al lado estaba Black Sabbath haciendo Technical Ecstasy, y el ruido los obligó a frenar varias veces. La tapa es una foto del Beverly Hills Hotel tomada al atardecer desde una grúa, a unos 18 metros sobre Sunset Boulevard.",
+      "¿Cuál es tu canción favorita de Hotel California?"
+    ],
+    fuentes: [
+      { nombre: "Wikipedia (Hotel California)", url: "https://en.wikipedia.org/wiki/Hotel_California_(album)" },
+      { nombre: "American Songwriter", url: "https://americansongwriter.com/on-this-day-in-1976-the-eagles-released-an-iconic-album-that-ushered-in-a-new-era-for-the-band" }
+    ]
+  },
+  {
+    id: "el-mato-a-un-policia-motorizado-origen-del-nombre-curiosidad",
+    categoria: "Descubrir",
+    fecha: "2026-12-07",
+    titulo: "Él Mató a un Policía Motorizado: de dónde sale el nombre de la banda",
+    placa: "Curiosidad",
+    placaDetalle: "Él Mató a un Policía Motorizado\nLa Plata, 2003\nEl nombre sale de un subtítulo\nde la película R.O.T.O.R.",
+    bajada: "El nombre de la banda de La Plata sale del subtítulo de R.O.T.O.R., una película de ciencia ficción de bajo presupuesto de fines de los ochenta.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "El nombre de Él Mató a un Policía Motorizado sale de un subtítulo en castellano de R.O.T.O.R., una película estadounidense de ciencia ficción de fines de los ochenta sobre un robot policía, que suele describirse como una copia de bajo presupuesto de The Terminator y RoboCop.",
+      "Santiago Motorizado contó en una entrevista con Remezcla que la estaban viendo en una fiesta y que solo prestaron atención a esa línea cuando apareció en pantalla. Les gustó cómo sonaba y se quedaron con ella. Ante la pregunta del entrevistador, aclaró que la frase no sale de Duro de matar.",
+      "La idea, según explicó el propio Santiago, era tener un nombre raro que se burlara de los nombres típicos de las bandas. La banda se formó en 2003 en La Plata y editó su primer disco en 2004. En la Argentina, la película es conocida sobre todo por ser el origen del nombre de la banda.",
+      "Él Mató toca el 15 y el 16 de diciembre en C Art Media y el 19 en las Noches Capitales del Hipódromo de La Plata. En 2027 ya tiene fechas en el Teatro Caupolicán de Santiago de Chile (24 de abril) y en el Quilmes Rock (17 de abril)."
+    ],
+    fuentes: [
+      { nombre: "Remezcla: entrevista a Santiago Motorizado", url: "https://remezcla.com/music/qa-santiago-motorizado-of-el-mato-a-un-policia-motorizado-on-la-plata-landing-a-record-deal-and-die-hard/" },
+      { nombre: "Wikipedia (Él Mató a un Policía Motorizado)", url: "https://wikiwand.com/en/articles/%C3%89l_Mat%C3%B3_a_un_Polic%C3%ADa_Motorizado" },
+      { nombre: "MDZ: los nombres de bandas menos pensados", url: "https://www.mdzol.com/sociedad/2023/4/5/los-nombres-de-bandas-de-rock-menos-pensados-327764.html" },
+      { nombre: "Wikipedia (R.O.T.O.R.)", url: "https://www.wikiwand.com/en/R.O.T.O.R." }
+    ]
+  },
+  {
     id: "trueno-turr4zo-rolling-stone-mejores-discos-2026",
     categoria: "Noticias",
     fecha: "2026-12-04",
