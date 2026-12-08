@@ -1050,6 +1050,7 @@ const AGENDA = [
   { dia: "11/12", artista: "Rave3000: Arca, Patrick Mason, Kessler, Sol Ortega y más", lugar: "Club Ciudad de Buenos Aires, Núñez", hora: "18 a 6 h" },
   { dia: "12/12", artista: "Dillom (también 13 de diciembre)", lugar: "Microestadio de Ferro, Caballito", hora: "A confirmar" },
   { dia: "13/12", artista: "Bandalos Chinos", lugar: "C Art Media, Chacarita", hora: "21 h" },
+  { dia: "14/12", artista: "Slayer + Kreator + Avernal (40 años de Reign in Blood)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "15/12", artista: "Feli Colina", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
   { dia: "15/12", artista: "Él Mató a un Policía Motorizado (también 16 de diciembre)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "17/12", artista: "Octafonic (también 18 de diciembre)", lugar: "Niceto Club, Palermo", hora: "20 h" },
