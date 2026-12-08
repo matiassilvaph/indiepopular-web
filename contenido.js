@@ -1054,7 +1054,7 @@ const AGENDA = [
   { dia: "15/12", artista: "Él Mató a un Policía Motorizado (también 16 de diciembre)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "17/12", artista: "Octafonic (también 18 de diciembre)", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "18/12", artista: "Saramalacara (La ejecución pública, cierre del Mataderos World Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "21 h" },
-  { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "A confirmar" },
+  { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "21 h" },
   { dia: "19/12", artista: "Hojas por el Barrio (presenta Aún que sea)", lugar: "Niceto Humboldt, Palermo", hora: "A confirmar · +18" },
   { dia: "19/12", artista: "Sara Hebe (presenta Negocionismo)", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "19 h" },
