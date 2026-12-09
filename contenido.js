@@ -1184,6 +1184,7 @@ const AGENDA = [
   { dia: "26/05/2027", artista: "Tove Lo (presenta ESTRUS)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "27/05", artista: "Beth Gibbons", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "05/06/2027", artista: "Milo J (La vida era más corta · Vuelta Final)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
+  { dia: "12/06/2027", artista: "Within Temptation (Through Fire & Ashes Tour 2027)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "08/09/2027", artista: "Slipknot + Marilyn Manson + Hatebreed", lugar: "Estadio Huracán, Parque Patricios", hora: "A confirmar" },
   { dia: "07/11/2027", artista: "Faith No More + Alice In Chains + Mastodon", lugar: "Estadio Ferro, Caballito", hora: "A confirmar" }
 ];
