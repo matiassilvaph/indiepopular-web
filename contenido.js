@@ -16,6 +16,84 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "tove-lo-c-art-media-buenos-aires-2027",
+    categoria: "Noticias",
+    fecha: "2026-12-09",
+    titulo: "Tove Lo vuelve a la Argentina: C Art Media, 26 de mayo de 2027",
+    placa: "26 de mayo",
+    placaDetalle: "Tove Lo\nMiércoles 26 de mayo de 2027\nC Art Media, Chacarita\nPresenta ESTRUS",
+    bajada: "Tove Lo presenta ESTRUS, su sexto disco, el miércoles 26 de mayo de 2027 en C Art Media. Las entradas salen hoy a las 12 por Passline.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Tove Lo toca el miércoles 26 de mayo de 2027 en C Art Media (Chacarita). Viene a presentar ESTRUS, su sexto disco de estudio. Las entradas salen a la venta hoy, miércoles 9 de diciembre, a las 12, por Passline; con tarjetas Visa del Banco Galicia hay seis cuotas sin interés.",
+      "ESTRUS salió el 18 de septiembre de 2026. La cantante lo había anunciado en mayo junto con el simple «I'm Your Girl Right?» y una gira mundial con el mismo nombre.",
+      "Todavía no se informaron el horario ni los precios. Al día siguiente, el jueves 27 de mayo, en el mismo lugar toca Beth Gibbons."
+    ],
+    fuentes: [
+      { nombre: "Ámbito: Tove Lo regresa a la Argentina", url: "https://ambito.com/espectaculos/tove-lo-regresa-la-argentina-como-y-donde-comprar-las-entradas-el-show-n6353665" },
+      { nombre: "Exitoína (08/12/2026)", url: "https://exitoina.perfil.com/noticias/musica/tove-lo-concierto-argentina.phtml" },
+      { nombre: "BroadwayWorld: salida de ESTRUS (18/09/2026)", url: "https://www.broadwayworld.com/article/Tove-Lo-Releases-Sixth-Studio-Album-ESTRUS-With-Focus-Track-20260918" },
+      { nombre: "Stereogum: anuncio de ESTRUS", url: "https://stereogum.com/2498891/tove-lo-announces-new-album-estrus-hear-im-your-girl-right/music" }
+    ]
+  },
+  {
+    id: "queen-a-day-at-the-races-50-anos",
+    categoria: "Descubrir",
+    fecha: "2026-12-09",
+    titulo: "Queen: A Day at the Races cumple 50 años",
+    placa: "50 años",
+    placaDetalle: "Queen · A Day at the Races\n10 de diciembre de 1976\nPrimer disco producido por la banda\nCon «Somebody to Love»",
+    bajada: "El quinto disco de Queen salió el 10 de diciembre de 1976 y fue el primero que la banda produjo sola. Este jueves cumple 50 años.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "A Day at the Races, el quinto disco de estudio de Queen, salió el 10 de diciembre de 1976 por EMI en el Reino Unido y por Elektra en Estados Unidos. Este jueves cumple 50 años. Como su antecesor, A Night at the Opera, toma el título de una película de los hermanos Marx.",
+      "Fue el primero que la banda produjo por su cuenta, sin Roy Thomas Baker, que había estado en los cuatro anteriores; el ingeniero principal fue Mike Stone. Se grabó entre julio y noviembre de 1976 en The Manor, en Oxfordshire, y en los estudios Sarm East y Wessex, en Londres. Llegó al número 1 en el Reino Unido, Japón y los Países Bajos, y al 5 del Billboard 200.",
+      "Las canciones que lo definen: «Somebody to Love», el simple que lo adelantó el 12 de noviembre y llegó al puesto 2 en el Reino Unido; «Tie Your Mother Down», que abre el disco y que Brian May empezó a escribir en 1968, antes de que existiera Queen, y «Teo Torriatte (Let Us Cling Together)», con dos estribillos en japonés, un homenaje a sus seguidores de ese país, donde salió como simple.",
+      "Un dato poco conocido: la introducción de «Tie Your Mother Down» usa un tono de Shepard, un efecto que parece subir sin fin, y ese mismo sonido vuelve al final de «Teo Torriatte», que cierra el disco. Además, Groucho Marx les mandó a la banda una nota escrita a mano para felicitarlos.",
+      "¿Cuál es tu canción favorita de A Day at the Races?"
+    ],
+    fuentes: [
+      { nombre: "Wikipedia (A Day at the Races)", url: "https://en.wikipedia.org/wiki/A_Day_at_the_Races_(album)" },
+      { nombre: "uDiscover Music: la historia del disco", url: "https://www.udiscovermusic.com/behind-the-albums/queen-a-day-at-the-races/" }
+    ]
+  },
+  {
+    id: "discos-argentinos-que-cumplieron-30-anos-en-2026",
+    categoria: "Descubrir",
+    fecha: "2026-12-09",
+    titulo: "Soda Stereo, Los Redondos, Charly García, La Renga, Los Piojos y Babasónicos: seis discos argentinos que cumplieron 30 años en 2026",
+    placa: "30 años",
+    placaDetalle: "Luzbelito · 3er arco\nComfort y música para volar\nDopádromo · Say No More\nDespedazado por mil partes\nDiscos de 1996",
+    bajada: "Seis discos argentinos editados en 1996 que cumplieron 30 años este año: de Luzbelito a Say No More, ordenados por fecha de salida.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "1996 fue un año fuerte para el rock argentino. Estos son seis discos de ese año que cumplieron 30 años en 2026, ordenados por fecha de edición. Los datos de cada uno salen de las fuentes citadas al pie.",
+      "Patricio Rey y sus Redonditos de Ricota, Luzbelito (1 de agosto de 1996). Salió por Del Cielito, el sello de la banda. Incluye versiones nuevas de «Blues de la libertad» y «Mariposa Pontiac», dos canciones que ya estaban en su primer demo, de 1982. Abre con «Luzbelito y las sirenas» y tiene a «Juguetes perdidos», uno de sus clásicos.",
+      "Los Piojos, 3er arco (31 de agosto de 1996). El tercer disco de la banda se grabó y mezcló en junio y julio de ese año en Del Cielito Records, con producción de Alfredo Toth, y lo editó DBN. Tiene «Verano del '92», «El farolito» y «Todo pasa». Lo presentaron en el Teatro Arpegios y después en Obras y en el microestadio de Ferro.",
+      "Soda Stereo, Comfort y música para volar (25 de septiembre de 1996). Siete de sus canciones son del MTV Unplugged grabado el 12 de marzo de 1996 en Miami; las otras cuatro son tomas de estudio que habían quedado afuera de Sueño Stereo. Andrea Echeverri canta en «En la ciudad de la furia». En la tapa se desvanece el «Un» de «Unplugged»: casi todo el show se tocó con instrumentos eléctricos.",
+      "Babasónicos, Dopádromo (1996). El tercer disco de la banda salió por Sony Music y lo produjo el estadounidense Andrew Weiss. Se grabó en el invierno de 1996 en los estudios El Pie y se mezcló en Los Ángeles. «¡Viva Satana!» es un homenaje a la actriz Tura Satana; también están «El médium», «Perfume casino» y «Su ciervo».",
+      "Charly García, Say No More (28 de noviembre de 1996). Lo produjo el propio Charly y lo editó Sony Music; se grabó en varias ciudades, entre ellas Buenos Aires, Nueva York y Madrid. Tiene «Cuchillos», dedicada a Mercedes Sosa, que aparece en el video; «Alguien en el mundo piensa en mí», el único simple, y «Necesito un gol», con Andrés Calamaro. El título sale de una frase de Help!, la película de los Beatles.",
+      "La Renga, Despedazado por mil partes (diciembre de 1996). Salió por PolyGram, se grabó en los estudios Ión y fue el primer disco que produjo Ricardo Mollo. Tiene «La balada del diablo y la muerte», «El final es en donde partí» y «Hablando de la libertad», con la que la banda suele cerrar sus shows. CAPIF lo certificó cuatro veces platino.",
+      "¿Cuál es tu favorito de los seis?"
+    ],
+    fuentes: [
+      { nombre: "Tiempo Argentino: Luzbelito, 30 años", url: "https://www.tiempoar.com.ar/ta_article/luzbelito-los-redondos/" },
+      { nombre: "Wikipedia (Luzbelito)", url: "https://en.wikipedia.org/wiki/Luzbelito" },
+      { nombre: "Tiempo Argentino: 3er arco, 25 años", url: "https://www.tiempoar.com.ar/ta_article/a-25-anos-de-3er-arco-la-consagracion-definitiva-de-los-piojos/" },
+      { nombre: "Wikipedia (3er arco)", url: "https://www.wikiwand.com/en/articles/3er_arco" },
+      { nombre: "Wikipedia (Comfort y música para volar)", url: "https://en.wikipedia.org/wiki/Comfort_y_M%C3%BAsica_Para_Volar" },
+      { nombre: "Wikipedia (Dopádromo)", url: "https://en.wikipedia.org/wiki/Dop%C3%A1dromo" },
+      { nombre: "La Capital de Mar del Plata: Dopádromo, 25 años", url: "https://www.lacapitalmdp.com/se-cumplieron-25-anos-de-dopadromo-de-babasonicos/" },
+      { nombre: "Wikipedia (Say No More)", url: "https://en.wikipedia.org/wiki/Say_No_More_(Charly_Garcia_album)" },
+      { nombre: "La Capital de Mar del Plata: Say No More, 25 años", url: "https://www.lacapitalmdp.com/los-25-anos-de-say-no-more/" },
+      { nombre: "La Izquierda Diario: Despedazado por mil partes, 20 años", url: "https://www.laizquierdadiario.com/A-20-anos-de-Despedazado-por-mil-partes-cuando-La-Renga-quiso-ser-libre" },
+      { nombre: "Wikipedia (Despedazado por mil partes)", url: "https://en.wikipedia.org/wiki/Despedazado_por_Mil_Partes" }
+    ]
+  },
+  {
     id: "lanzamientos-de-la-semana-7-diciembre-2026",
     categoria: "Noticias",
     fecha: "2026-12-07",
@@ -1103,6 +1181,7 @@ const AGENDA = [
   { dia: "10/05", artista: "Dave Matthews Band", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "11/05", artista: "Simple Plan + All Time Low", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "22/05", artista: "El Cuarteto de Nos", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
+  { dia: "26/05/2027", artista: "Tove Lo (presenta ESTRUS)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "27/05", artista: "Beth Gibbons", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "05/06/2027", artista: "Milo J (La vida era más corta · Vuelta Final)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "08/09/2027", artista: "Slipknot + Marilyn Manson + Hatebreed", lugar: "Estadio Huracán, Parque Patricios", hora: "A confirmar" },
