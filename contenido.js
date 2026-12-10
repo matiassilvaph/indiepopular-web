@@ -16,6 +16,38 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "primavera-sound-buenos-aires-2026-cobertura",
+    categoria: "Noticias",
+    fecha: "2026-12-10",
+    titulo: "Primavera Sound Buenos Aires 2026: así fueron los dos días en el Club Ciudad",
+    placa: "Primavera Sound",
+    placaDetalle: "Sábado 28 y domingo 29 de noviembre\nClub Ciudad, Núñez\nGorillaz · The Strokes\nJaime Sin Tierra · Fin del Mundo\nFotos: Indie Popular",
+    bajada: "Indie Popular cubrió las dos jornadas del festival: el regreso de Jaime Sin Tierra, Fin del Mundo, Gorillaz con Trueno y Bizarrap, Santiago Motorizado y el cierre de The Strokes, con su lista completa.",
+    imagen: "img/noticias/primavera-2026-fin-del-mundo.jpg",
+    encuadre: "center 40%",
+    credito: "Fin del Mundo en el Primavera Sound, domingo 29 de noviembre. Foto: Matías Silva / Indie Popular.",
+    galeria: ["img/noticias/primavera-2026-fin-del-mundo-2.jpg", "img/noticias/primavera-2026-jaime-sin-tierra.jpg", "img/noticias/primavera-2026-jaime-sin-tierra-2.jpg"],
+    creditoGaleria: "Fin del Mundo y Jaime Sin Tierra en el Primavera Sound Buenos Aires 2026. Fotos: Matías Silva / Indie Popular.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "El Primavera Sound Buenos Aires 2026 se hizo el sábado 28 y el domingo 29 de noviembre en el Club Ciudad de Buenos Aires, en Núñez, con tres escenarios y Gorillaz y The Strokes como cabezas de cartel. Indie Popular estuvo las dos jornadas: estas son las fotos de Matías Silva y lo que pasó en cada día.",
+      "Sábado 28. Jaime Sin Tierra, cuyo regreso fue uno de los anuncios del cartel, tocó a las 19 en el escenario Barcelona. Ese día tocaron, entre otros, El Nota, Marilina Bertoldi (con Juliana Gattas como invitada), CMAT y Yung Lean.",
+      "Gorillaz cerró la jornada: salió a las 21:25 al escenario principal y tuvo como invitados a Bizarrap, que tocó los teclados en una versión breve de «Orange County», y a Trueno, que participa de «The Manifesto» en The Mountain. Fue la primera vez que la banda presentó en el país canciones de ese disco. Hubo un bloque de Demon Days, con «DARE», «Dirty Harry» y «Feel Good Inc.», y el cierre fue con «Clint Eastwood».",
+      "Domingo 29. Fin del Mundo, el cuarteto de post-rock y shoegaze, llegó al festival después de su cuarta gira por Europa. Santiago Motorizado salió al escenario Heineken poco antes de las 17, abrió con «Soy rebelde», de Jeanette, y tuvo como invitado al escritor Fabián Casas en la guitarra eléctrica de «Mil derrotas». Ese día también tocaron Juana Molina y Courtney Barnett.",
+      "The Strokes cerró el festival en el escenario Primavera con 19 canciones. La lista, registrada por Indie Popular en el show: «Last Nite», «The Adults Are Talking», «Juicebox», «Lonely in the Future», «Hard to Explain», «Automatic Stop», «New York City Cops», «Going Shopping», «Reptilia», «Someday», «Under Control», «Dine N' Dash», «Take It or Leave It», «Tyrants of the Mellow Moon», «Heart in a Cage», «Going to Babble On» y «You Only Live Once». En los bises sonaron «Ode to the Mets» y, para cerrar, «Selfless».",
+      "Cinco de esas canciones son de Is This It: «Last Nite», «Hard to Explain», «New York City Cops», «Someday» y «Take It or Leave It». «New York City Cops» es la que quedó afuera de la edición estadounidense del disco.",
+      "Lo próximo de Santiago es con Él Mató a un Policía Motorizado: el 15 y el 16 de diciembre en C Art Media y el 19 en el Hipódromo de La Plata, a las 21."
+    ],
+    fuentes: [
+      { nombre: "Time Out Buenos Aires: guía del festival", url: "https://www.timeout.com/es/buenos-aires/primavera-sound-buenos-aires-2026-musica" },
+      { nombre: "Billboard Argentina", url: "https://billboard.ar/shows/gorillaz-bizarrap-y-trueno-protagonistas-de-la-primera-jornada-de-primavera-sound-buenos-aires/" },
+      { nombre: "Ámbito", url: "https://www.ambito.com/espectaculos/primavera-sound-buenos-aires-una-primera-jornada-lujo-grandes-shows-y-el-universo-gorillaz-n6350472" },
+      { nombre: "La Gaceta", url: "https://www.lagaceta.com.ar/nota/1164827/espectaculos/gorillaz-sorprendio-primavera-sound-mezcla-inesperada-junto-bizarrap-trueno.html" },
+      { nombre: "La Nación", url: "https://www.lanacion.com.ar/espectaculos/personajes/primavera-sound-2026-una-tarde-de-calor-protagonismo-femenino-y-la-expectativa-por-the-strokes-nid29112026/" },
+      { nombre: "Rolling Stone en Español", url: "https://es.rollingstone.com/arg-primavera-sound-buenos-aires-dia-ii-algo-nuevo-bajo-el-sol-esperando-a-the-strokes/" }
+    ]
+  },
+  {
     id: "tove-lo-c-art-media-buenos-aires-2027",
     categoria: "Noticias",
     fecha: "2026-12-09",
@@ -578,54 +610,6 @@ const NOTAS = [
       { nombre: "Loudwire", url: "https://loudwire.com/what-happened-house-american-football-self-titled-debut-album/" },
       { nombre: "Polyvinyl Records", url: "https://polyvinylrecords.com/news/5931" },
       { nombre: "Uproxx", url: "https://uproxx.com/indie/american-football-buy-house-album-cover" }
-    ]
-  },
-  {
-    id: "santiago-motorizado-the-strokes-primavera-sound-buenos-aires-2026",
-    categoria: "Noticias",
-    fecha: "2026-11-30",
-    titulo: "Santiago Motorizado y The Strokes en el Primavera Sound: Fabián Casas de invitado y el cierre del festival",
-    placa: "Santiago Motorizado",
-    placaDetalle: "Primavera Sound Buenos Aires\nDomingo 29 de noviembre\nClub Ciudad, Núñez\nInvitado: Fabián Casas\nCierre: The Strokes",
-    bajada: "El domingo 29 en el Club Ciudad, Santiago Motorizado tocó con Fabián Casas de invitado y The Strokes cerró el Primavera Sound.",
-    imagen: "",
-    autor: "Indie Popular",
-    cuerpo: [
-      "Santiago Motorizado tocó el domingo 29 de noviembre en la segunda jornada del Primavera Sound Buenos Aires, en el Club Ciudad de Buenos Aires, en Núñez. Salió al escenario Heineken poco antes de las 17 y tuvo como invitado al escritor Fabián Casas, que tocó la guitarra eléctrica en «Mil derrotas». The Strokes cerró el festival a la noche en el escenario Primavera.",
-      "Santiago abrió con «Soy rebelde», el clásico de Jeanette, y en casi una hora de show mezcló canciones de El Retorno, su disco solista, con «Polvo de estrellas» y temas de Él Mató a un Policía Motorizado como «El tesoro» y «La noche eterna», según La Nación, Rolling Stone y 89 A Rádio Rock. «Gracias por venir tan temprano, deberían estar viéndolo por Disney+», bromeó, según La Nación.",
-      "The Strokes, en su gira Reality Awaits, tocó entre otras «Last Nite», «Someday», «Hard to Explain», «Reptilia», «Automatic Stop» y «Under Control», según La Gaceta y el setlist publicado por 89 A Rádio Rock.",
-      "En la misma jornada tocaron Juana Molina, en el escenario Heineken (Rolling Stone la destacó como uno de los mejores shows del día), Courtney Barnett en trío, con canciones de Creature of Habit como «Stay in Your Lane», «Mantis» y «Same», además de FKA twigs, Lily Allen, underscores, Fin del Mundo, Babeblade y Sunlid.",
-      "Santiago Motorizado cierra la gira de El Retorno el viernes 4 de diciembre en Deseo (Av. Chorroarín 1040). Él Mató a un Policía Motorizado toca el 15 y el 16 de diciembre en C Art Media y el 19 en las Noches Capitales del Hipódromo de La Plata."
-    ],
-    fuentes: [
-      { nombre: "La Nación", url: "https://www.lanacion.com.ar/espectaculos/personajes/primavera-sound-2026-una-tarde-de-calor-protagonismo-femenino-y-la-expectativa-por-the-strokes-nid29112026/" },
-      { nombre: "Rolling Stone en Español", url: "https://es.rollingstone.com/arg-primavera-sound-buenos-aires-dia-ii-algo-nuevo-bajo-el-sol-esperando-a-the-strokes/" },
-      { nombre: "La Gaceta", url: "https://www.lagaceta.com.ar/nota/1164901/espectaculos/festival-buenos-aires-the-strokes-cerro-primavera-sound.html" },
-      { nombre: "89 A Rádio Rock", url: "https://radiorock.com.br/es/noticias/primavera-sound-buenos-aires-dia-2-strokes-setlist-cronica" }
-    ]
-  },
-  {
-    id: "gorillaz-trueno-bizarrap-primavera-sound-buenos-aires-2026",
-    categoria: "Noticias",
-    fecha: "2026-11-29",
-    titulo: "Gorillaz en el Primavera Sound: Trueno y Bizarrap subieron como invitados",
-    placa: "Gorillaz",
-    placaDetalle: "Primavera Sound Buenos Aires\nSábado 28 de noviembre\nClub Ciudad, Núñez\nInvitados: Trueno y Bizarrap",
-    bajada: "Gorillaz cerró el sábado 28 el primer día del Primavera Sound en el Club Ciudad, con Trueno y Bizarrap como invitados.",
-    imagen: "",
-    autor: "Indie Popular",
-    cuerpo: [
-      "Gorillaz cerró el sábado 28 de noviembre la primera jornada del Primavera Sound Buenos Aires, en el Club Ciudad de Buenos Aires, en Núñez. La banda de Damon Albarn salió a las 21:25 al escenario principal y tuvo como invitados a Bizarrap y a Trueno.",
-      "Bizarrap se sumó en los teclados para «Orange County», en una versión breve en clave de cumbia, según Ámbito y La Gaceta. Trueno, que participa de «The Manifesto» en The Mountain, el disco más reciente de Gorillaz, también subió al escenario. «Este es el país del pogo», dijo, y Albarn respondió: «Amo a este tipo», según la crónica de Ámbito.",
-      "También participaron la cantante estadounidense Kara Jackson y la mexicana Luisa Almaguer. Fue la primera vez que la banda presentó en el país canciones de The Mountain, según Billboard Argentina.",
-      "El show arrancó con «The Happy Dictator» y tuvo un bloque de Demon Days, el disco que cumplió 20 años, con «DARE», «Dirty Harry» y «Feel Good Inc.». Cerró con «Clint Eastwood».",
-      "La relación de Trueno con Gorillaz viene de antes: fue telonero de la banda en fechas de su gira por Reino Unido e Irlanda en 2026 y en el Quilmes Rock 2022 subió a improvisar durante «Clint Eastwood». El 11 de abril de 2027 presenta el TURR4ZO World Tour en el Movistar Arena.",
-      "En la misma jornada tocaron, entre otros, El Nota, Juliana Gattas, Marilina Bertoldi, Jaime Sin Tierra, CMAT y Yung Lean. Gattas fue invitada en el show de Bertoldi. El domingo 29 cierra The Strokes, con Santiago Motorizado a las 16:55 en el escenario Heineken."
-    ],
-    fuentes: [
-      { nombre: "Billboard Argentina", url: "https://billboard.ar/shows/gorillaz-bizarrap-y-trueno-protagonistas-de-la-primera-jornada-de-primavera-sound-buenos-aires/" },
-      { nombre: "Ámbito", url: "https://www.ambito.com/espectaculos/primavera-sound-buenos-aires-una-primera-jornada-lujo-grandes-shows-y-el-universo-gorillaz-n6350472" },
-      { nombre: "La Gaceta", url: "https://www.lagaceta.com.ar/nota/1164827/espectaculos/gorillaz-sorprendio-primavera-sound-mezcla-inesperada-junto-bizarrap-trueno.html" }
     ]
   },
   {

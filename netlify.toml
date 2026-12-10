@@ -10,3 +10,13 @@
   from = "/notas/el-hombre-gris-iriart-chicas-del-te-ila-bar-san-miguel-2026/*"
   to = "/"
   status = 301
+
+[[redirects]]
+  from = "/notas/santiago-motorizado-the-strokes-primavera-sound-buenos-aires-2026/*"
+  to = "/notas/primavera-sound-buenos-aires-2026-cobertura/"
+  status = 301
+
+[[redirects]]
+  from = "/notas/gorillaz-trueno-bizarrap-primavera-sound-buenos-aires-2026/*"
+  to = "/notas/primavera-sound-buenos-aires-2026-cobertura/"
+  status = 301
