@@ -1148,6 +1148,7 @@ const AGENDA = [
   { dia: "05/02", artista: "Jack Johnson", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "06/02", artista: "María Becerra (también 7 de febrero)", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
   { dia: "06/02", artista: "Cosquín Rock 2027 (6 y 7 de febrero)", lugar: "Aeródromo de Santa María de Punilla, Córdoba", hora: "A confirmar" },
+  { dia: "19/02/2027", artista: "Chelsea Wolfe (The Dark - Latin America Tour 2027)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "19/02/2027", artista: "Perras on the Beach", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "25/02", artista: "Foo Fighters", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "26/02", artista: "LP (All Is Not Lost Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
