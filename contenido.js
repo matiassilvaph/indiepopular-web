@@ -48,6 +48,78 @@ const NOTAS = [
     ]
   },
   {
+    id: "agenda-fin-de-semana-11-12-13-diciembre-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-11",
+    titulo: "Agenda del finde: Dillom, Bandalos Chinos, Divididos, Árbol y Fin del Mundo",
+    placa: "Agenda del finde",
+    placaDetalle: "Vie 11: Divididos · Richard Coleman · pablopablo\nSáb 12: Dillom · Árbol · Fin del Mundo\nDom 13: Bandalos Chinos · Dillom · Festival Plasma\nLun 14: Slayer + Kreator",
+    bajada: "Los recitales recomendados del viernes 11 al domingo 13 de diciembre en Buenos Aires. Dillom cambió de sede: toca en el Estadio Malvinas Argentinas.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Viernes 11 de diciembre. Divididos toca a las 20 h en El Teatro Flores (Av. Rivadavia 7800). A la misma hora, Richard Coleman & El Trans-Siberian Express se presentan en Niceto Club (Niceto Vega 5510) y pablopablo hace su show de piano y voz en el Teatro Margarita Xirgu (Chacabuco 875). En el CC Matienzo (Juan B. Justo 2959), desde las 20 h, comparten fecha Tigre Ulli, Rojo Venecia y Polgar 3. Para la noche larga, el Rave3000, con Arca a la cabeza, ocupa el Club Ciudad de Buenos Aires desde las 18 h.",
+      "Sábado 12 de diciembre. Dillom hace la primera de sus dos noches de LNV Club, con las que presenta La Nueva Violencia. Los shows pasaron del predio de Ferro al Estadio Abierto Malvinas Argentinas (Gutenberg 350, La Paternal); las entradas compradas para la sede original siguen valiendo. Árbol toca a las 20 h en la Ciudad Cultural Konex (Sarmiento 3131) y Mimi Maura, a la misma hora, en Niceto Club. En La Tangente (Honduras 5317) hay doble función: Barco a las 20 h y Fin del Mundo a las 23.59.",
+      "Domingo 13 de diciembre. Bandalos Chinos presenta Vándalos a las 21 h en C Art Media (Av. Corrientes 6271). Dillom repite en el Estadio Malvinas Argentinas, y en Niceto Club se hace el Festival Plasma, desde las 19.30.",
+      "El lunes 14, Slayer, Kreator y Avernal tocan en el Movistar Arena, en la fecha que celebra los 40 años de Reign in Blood.",
+      "Los horarios y direcciones son los informados por la agenda de Indie Hoy y por los organizadores; el horario de Dillom no coincide entre las fuentes, así que conviene confirmarlo con la productora. Todas las fechas, en nuestra agenda de recitales."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: agenda de recitales del fin de semana (10/12/2026)", url: "https://indiehoy.com/recitales/agenda-recitales-este-fin-de-semana-buenos-aires/" },
+      { nombre: "El Economista: Dillom cambió de sede (07/12/2026)", url: "https://eleconomista.com.ar/actualidad/dillom-cambio-sede-toca-estadio-abierto-malvinas-argentinas-12-13-diciembre-n100251" },
+      { nombre: "FM La Boca: Dillom traslada sus shows a Malvinas Argentinas", url: "https://fmlaboca.com.ar/dillom-traslada-sus-shows-del-12-y-13-de-diciembre-a-malvinas-argentinas/" },
+      { nombre: "Indie Hoy: Bandalos Chinos en C Art Media", url: "https://indiehoy.com/?p=875502" }
+    ]
+  },
+  {
+    id: "shintaro-sakamoto-niceto-buenos-aires-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-11",
+    titulo: "Shintaro Sakamoto en Niceto: 15 canciones y siete de Yoo-hoo",
+    placa: "Niceto Club",
+    placaDetalle: "Shintaro Sakamoto\nMartes 8 de diciembre\nNiceto Club, Palermo\n15 canciones · abrió con «Yoo-hoo»",
+    bajada: "El músico japonés tocó el martes 8 en Niceto Club: abrió con «Yoo-hoo», sumó siete canciones de su último disco y cerró con «Don't Know What's Normal».",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Shintaro Sakamoto tocó el martes 8 de diciembre en Niceto Club (Niceto Vega 5510, Palermo). El músico japonés, que empezó su carrera al frente de Yura Yura Teikoku y después editó cinco discos solistas, llegó a Buenos Aires con Yoo-hoo, su último álbum, publicado el 23 de enero de 2026.",
+      "Según la lista publicada en setlist.fm, tocó 15 canciones: 14 en el set principal y una en el bis. Abrió con «Yoo-hoo», el tema que da nombre al disco, y siguió con «Protect Your Brain» y «On the Other Side of Time».",
+      "Del disco nuevo sonaron siete de sus diez canciones: además de esas tres, «Is There a Place for You There?», «Dear Grandpa», «Ghost Town» y «Numb». El resto del repertorio incluyó «You Can Be a Robot, Too», «Mask On Mask», «From the Dead» y «Disco Is».",
+      "El set principal terminó con «Let's Dance Raw» y «You Just Decided», y el bis fue «Don't Know What's Normal». La lista no registra invitados ni versiones de otros artistas."
+    ],
+    fuentes: [
+      { nombre: "setlist.fm: Shintaro Sakamoto en Niceto Club (08/12/2026)", url: "https://www.setlist.fm/setlist/shintaro-sakamoto/2026/niceto-club-buenos-aires-argentina-737a42f5.html" },
+      { nombre: "Indie Hoy: Shintaro Sakamoto en Argentina", url: "https://indiehoy.com/agenda/shintaro-sakamoto-en-argentina/" },
+      { nombre: "NiEW: anuncio de Yoo-hoo y lista de canciones", url: "https://niewmedia.com/en/news/2511shintarosakamoto/" },
+      { nombre: "The Skinny: reseña de Yoo-hoo", url: "https://www.theskinny.co.uk/music/reviews/albums/shintaro-sakamoto-yoo-hoo" }
+    ]
+  },
+  {
+    id: "bandalos-chinos-origen-del-nombre-curiosidad",
+    categoria: "Descubrir",
+    fecha: "2026-12-11",
+    titulo: "Bandalos Chinos: el nombre que nació de un error",
+    placa: "Curiosidad",
+    placaDetalle: "Bandalos Chinos\nBeccar, 2009\nUn sonidista dijo «los chicos»\nY quedó «Los Chinos»",
+    bajada: "Un sonidista dijo «los chicos», en la grilla quedó «Banda Los Chinos» y de ahí salió Bandalos Chinos. Este domingo tocan en C Art Media.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Bandalos Chinos se formó en 2009 en Beccar, en la zona norte del Gran Buenos Aires. El nombre no fue una elección: salió de una confusión en una de sus primeras fechas, ese mismo año.",
+      "Un sonidista se refirió a ellos como «los chicos», pero se entendió «los chinos», y así figuraron en la grilla: Banda Los Chinos. Con el tiempo, las palabras se juntaron y quedó Bandalos Chinos, con «b» en lugar de la «v» de vándalos.",
+      "El juego ortográfico volvió en 2025 con Vándalos, su último disco, esta vez escrito correctamente. Goyo Degano, el cantante, contó que el título empezó como una broma, como jugar a ser otra banda, y que en algún momento pensaron en cambiar el nombre del grupo, pero lo descartaron porque hubiera sido «antimarketing».",
+      "El grupo lo integran Goyo Degano, Salvador e Iñaki Colombo, Tomás y Matías Verduga y Nicolás Rodríguez del Pozo. Vándalos se grabó en los estudios COCO de Martínez, con producción de Fermín Ugarte.",
+      "Bandalos Chinos toca este domingo 13 de diciembre a las 21 h en C Art Media (Av. Corrientes 6271), y el domingo 18 de abril de 2027 está en la grilla del Quilmes Rock."
+    ],
+    fuentes: [
+      { nombre: "Rock.com.ar: biografía de Bandalos Chinos", url: "https://rock.com.ar/artistas/bandalos-chinos" },
+      { nombre: "Ámbito: el curioso origen del nombre (19/02/2025)", url: "https://www.ambito.com/espectaculos/bandalos-chinos-el-curioso-origen-del-nombre-la-banda-que-marca-al-festival-buena-vibra-2025-n6114375" },
+      { nombre: "Expreso: entrevista a Goyo Degano", url: "https://www.expreso.ec/entretenimiento/bandalos-chinos-ecuador-goyo-degano-vandalos-conciertos-quito-guayaquil-284108.html" },
+      { nombre: "Crónica: Bandalos Chinos presenta Vándalos (25/07/2025)", url: "https://www.cronica.com.ar/elcanaldelamusica/lanzamientos/bandalos-chinos-presenta-vandalos-su-esperado-cuarto-album-20250725-0017.html" },
+      { nombre: "Indie Hoy: Bandalos Chinos en C Art Media", url: "https://indiehoy.com/?p=875502" }
+    ]
+  },
+  {
     id: "el-mato-hipodromo-la-plata-show-95-2026",
     categoria: "Noticias",
     fecha: "2026-12-10",
@@ -1129,8 +1201,15 @@ const AGENDA = [
   { dia: "09/12", artista: "Felipe Baldomir", lugar: "Niceto Humboldt, Palermo", hora: "20 h" },
   { dia: "11/12", artista: "Richard Coleman & El Trans-Siberian Express", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "11/12", artista: "pablopablo (pianopiano tour, piano y voz)", lugar: "Teatro Margarita Xirgu, San Telmo", hora: "20 h" },
+  { dia: "11/12", artista: "Divididos", lugar: "El Teatro Flores, Av. Rivadavia 7800", hora: "20 h" },
+  { dia: "11/12", artista: "Tigre Ulli + Rojo Venecia + Polgar 3", lugar: "CC Matienzo, Juan B. Justo 2959", hora: "20 h" },
   { dia: "11/12", artista: "Rave3000: Arca, Patrick Mason, Kessler, Sol Ortega y más", lugar: "Club Ciudad de Buenos Aires, Núñez", hora: "18 a 6 h" },
-  { dia: "12/12", artista: "Dillom (también 13 de diciembre)", lugar: "Microestadio de Ferro, Caballito", hora: "A confirmar" },
+  { dia: "12/12", artista: "Dillom (también 13 de diciembre; cambió de sede)", lugar: "Estadio Abierto Malvinas Argentinas, Gutenberg 350, La Paternal", hora: "A confirmar" },
+  { dia: "12/12", artista: "Árbol", lugar: "Ciudad Cultural Konex, Sarmiento 3131", hora: "20 h" },
+  { dia: "12/12", artista: "Mimi Maura", lugar: "Niceto Club, Palermo", hora: "20 h" },
+  { dia: "12/12", artista: "Barco", lugar: "La Tangente, Honduras 5317", hora: "20 h" },
+  { dia: "12/12", artista: "Fin del Mundo", lugar: "La Tangente, Honduras 5317", hora: "23.59 h" },
+  { dia: "13/12", artista: "Festival Plasma", lugar: "Niceto Club, Palermo", hora: "19.30 h" },
   { dia: "13/12", artista: "Bandalos Chinos", lugar: "C Art Media, Chacarita", hora: "21 h" },
   { dia: "14/12", artista: "Slayer + Kreator + Avernal (40 años de Reign in Blood)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "15/12", artista: "Feli Colina", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
