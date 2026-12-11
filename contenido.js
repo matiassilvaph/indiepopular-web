@@ -48,6 +48,27 @@ const NOTAS = [
     ]
   },
   {
+    id: "rock-en-baradero-2027-fechas-preventa",
+    categoria: "Noticias",
+    fecha: "2026-12-11",
+    titulo: "Rock en Baradero 2027: el festival vuelve el 26 y 27 de marzo y ya abrió la preventa",
+    placa: "Rock en Baradero 2027",
+    placaDetalle: "Viernes 26 y sábado 27 de marzo de 2027\nAnfiteatro Municipal de Baradero\nMás de 30 bandas · grilla a confirmar\nPreventa: Passline",
+    bajada: "La 12.ª edición de Rock en Baradero será el 26 y 27 de marzo de 2027 en el Anfiteatro Municipal. La preventa abrió hoy por Passline; la grilla, más adelante.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Rock en Baradero confirmó su 12.ª edición: será el viernes 26 y el sábado 27 de marzo de 2027, el fin de semana largo de Semana Santa, en el Anfiteatro Municipal de Baradero, en la provincia de Buenos Aires. La preventa empezó hoy, viernes 11 de diciembre, a las 12, por Passline, con cupo limitado.",
+      "La organización anticipó más de 30 bandas en dos días, sin escenarios simultáneos, y dijo que la grilla se anunciará más adelante. La preventa se puede pagar con todos los medios de pago y tiene una promoción de 12 cuotas sin interés de $20.000 con Banco Provincia. Todavía no se informó el precio de la entrada general.",
+      "En la edición 2026 tocaron, entre otros, Babasónicos, La Vela Puerca, Rata Blanca, Las Pelotas, Él Mató a un Policía Motorizado, Peces Raros, Catupecu Machu y Marilina Bertoldi. Según Billboard Argentina y MDZ, fueron más de 25.000 personas y las entradas se agotaron."
+    ],
+    fuentes: [
+      { nombre: "Billboard Argentina", url: "https://billboard.ar/shows/rock-en-baradero-confirmo-su-edicion-2027-26-y-27-de-marzo/" },
+      { nombre: "MDZ", url: "https://www.mdzol.com/mdz-show/2026/12/11/rock-en-baradero-confirmo-su-edicion-2027-fechas-precios-y-como-conseguir-las-entradas-2001588.html" },
+      { nombre: "Ámbito", url: "https://www.ambito.com/espectaculos/rock-baradero-anuncia-su-edicion-2027-como-y-donde-comprar-las-entradas-el-festival-n6354902" }
+    ]
+  },
+  {
     id: "agenda-fin-de-semana-11-12-13-diciembre-2026",
     categoria: "Agenda",
     fecha: "2026-12-11",
@@ -1239,6 +1260,8 @@ const AGENDA = [
   { dia: "04/03/2027", artista: "Cabaret Voltaire", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "10/03/2027", artista: "Mind Enterprises (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "10/03/2027", artista: "Midnight Generation (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
+  { dia: "10/03/2027", artista: "Mind Enterprises (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
+  { dia: "10/03/2027", artista: "Midnight Generation (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "11/03/2027", artista: "Geese (sideshow de Lollapalooza) · agotado", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "12/03", artista: "Lollapalooza Argentina 2027 (12, 13 y 14 de marzo)", lugar: "Hipódromo de San Isidro", hora: "A confirmar" },
   { dia: "12/03/2027", artista: "Nick Oliveri + Lujuria", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
@@ -1250,6 +1273,7 @@ const AGENDA = [
   { dia: "16/03/2027", artista: "Gang of Four", lugar: "Uniclub, Almagro", hora: "A confirmar" },
   { dia: "23/03", artista: "Kasabian", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "23/03", artista: "U2 (también 25, 27 y 29 de marzo)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
+  { dia: "26/03/2027", artista: "Rock en Baradero 2027 (26 y 27 de marzo; grilla a confirmar)", lugar: "Anfiteatro Municipal de Baradero, Baradero", hora: "A confirmar" },
   { dia: "01/04", artista: "Jungle", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "04/04", artista: "Pixies", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · desde $75.000" },
   { dia: "06/04/2027", artista: "Patrick Watson", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
