@@ -1260,7 +1260,6 @@ const AGENDA = [
   { dia: "04/03/2027", artista: "Cabaret Voltaire", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "10/03/2027", artista: "Mind Enterprises (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "10/03/2027", artista: "Midnight Generation (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
-  { dia: "10/03/2027", artista: "Mind Enterprises (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "10/03/2027", artista: "Midnight Generation (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "11/03/2027", artista: "Geese (sideshow de Lollapalooza) · agotado", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "12/03", artista: "Lollapalooza Argentina 2027 (12, 13 y 14 de marzo)", lugar: "Hipódromo de San Isidro", hora: "A confirmar" },
