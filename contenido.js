@@ -23,7 +23,8 @@ const NOTAS = [
     placa: "Él Mató en La Plata",
     placaDetalle: "Sábado 19 de diciembre, 21 h\nHipódromo de La Plata\nCiclo Noches Capitales\nSu show 95 en la ciudad",
     bajada: "La banda repasó sus 94 shows en La Plata, desde el CC Estación Provincial en 2003 hasta el cumpleaños de la ciudad, antes de tocar el 19 en el Hipódromo.",
-    imagen: "",
+    imagen: "img/noticias/el-mato.jpg",
+    credito: "Él Mató a un Policía Motorizado. Foto: Instagram oficial de la banda.",
     autor: "Indie Popular",
     cuerpo: [
       "Él Mató a un Policía Motorizado toca el sábado 19 de diciembre a las 21 en el Hipódromo de La Plata, dentro del ciclo Noches Capitales. Según contó la propia banda en sus redes, va a ser su show número 95 en la ciudad.",
