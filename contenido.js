@@ -16,6 +16,26 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
+    id: "el-mato-hipodromo-la-plata-show-95-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-10",
+    titulo: "Él Mató a un Policía Motorizado toca por 95.ª vez en La Plata: el sábado 19 en el Hipódromo",
+    placa: "Él Mató en La Plata",
+    placaDetalle: "Sábado 19 de diciembre, 21 h\nHipódromo de La Plata\nCiclo Noches Capitales\nSu show 95 en la ciudad",
+    bajada: "La banda repasó sus 94 shows en La Plata, desde el CC Estación Provincial en 2003 hasta el cumpleaños de la ciudad, antes de tocar el 19 en el Hipódromo.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Él Mató a un Policía Motorizado toca el sábado 19 de diciembre a las 21 en el Hipódromo de La Plata, dentro del ciclo Noches Capitales. Según contó la propia banda en sus redes, va a ser su show número 95 en la ciudad.",
+      "La primera vez fue el 21 de noviembre de 2003 en el Centro Cultural Estación Provincial. Ocho días después, el 29 de noviembre, tocaron en el playón de la parte de atrás de la Municipalidad, junto a Telephone y Sin Futuro.",
+      "El año pasado volvieron a ese edificio, pero del otro lado: tocaron frente a la Municipalidad en el cumpleaños de La Plata, para más de 100 mil personas, según la banda.",
+      "Antes de La Plata, Él Mató tiene dos fechas en C Art Media, en Chacarita, el martes 15 y el miércoles 16 de diciembre."
+    ],
+    fuentes: [
+      { nombre: "Instagram oficial de Él Mató a un Policía Motorizado", url: "https://www.instagram.com/elmatoaunpoliciamotorizado/" }
+    ]
+  },
+  {
     id: "primavera-sound-buenos-aires-2026-cobertura",
     categoria: "Noticias",
     fecha: "2026-12-10",
@@ -138,26 +158,6 @@ const NOTAS = [
       { nombre: "Expreso: entrevista a Goyo Degano", url: "https://www.expreso.ec/entretenimiento/bandalos-chinos-ecuador-goyo-degano-vandalos-conciertos-quito-guayaquil-284108.html" },
       { nombre: "Crónica: Bandalos Chinos presenta Vándalos (25/07/2025)", url: "https://www.cronica.com.ar/elcanaldelamusica/lanzamientos/bandalos-chinos-presenta-vandalos-su-esperado-cuarto-album-20250725-0017.html" },
       { nombre: "Indie Hoy: Bandalos Chinos en C Art Media", url: "https://indiehoy.com/?p=875502" }
-    ]
-  },
-  {
-    id: "el-mato-hipodromo-la-plata-show-95-2026",
-    categoria: "Noticias",
-    fecha: "2026-12-10",
-    titulo: "Él Mató a un Policía Motorizado toca por 95.ª vez en La Plata: el sábado 19 en el Hipódromo",
-    placa: "Él Mató en La Plata",
-    placaDetalle: "Sábado 19 de diciembre, 21 h\nHipódromo de La Plata\nCiclo Noches Capitales\nSu show 95 en la ciudad",
-    bajada: "La banda repasó sus 94 shows en La Plata, desde el CC Estación Provincial en 2003 hasta el cumpleaños de la ciudad, antes de tocar el 19 en el Hipódromo.",
-    imagen: "",
-    autor: "Indie Popular",
-    cuerpo: [
-      "Él Mató a un Policía Motorizado toca el sábado 19 de diciembre a las 21 en el Hipódromo de La Plata, dentro del ciclo Noches Capitales. Según contó la propia banda en sus redes, va a ser su show número 95 en la ciudad.",
-      "La primera vez fue el 21 de noviembre de 2003 en el Centro Cultural Estación Provincial. Ocho días después, el 29 de noviembre, tocaron en el playón de la parte de atrás de la Municipalidad, junto a Telephone y Sin Futuro.",
-      "El año pasado volvieron a ese edificio, pero del otro lado: tocaron frente a la Municipalidad en el cumpleaños de La Plata, para más de 100 mil personas, según la banda.",
-      "Antes de La Plata, Él Mató tiene dos fechas en C Art Media, en Chacarita, el martes 15 y el miércoles 16 de diciembre."
-    ],
-    fuentes: [
-      { nombre: "Instagram oficial de Él Mató a un Policía Motorizado", url: "https://www.instagram.com/elmatoaunpoliciamotorizado/" }
     ]
   },
   {
