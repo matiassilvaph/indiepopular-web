@@ -70,6 +70,28 @@ const NOTAS = [
     ]
   },
   {
+    id: "el-mato-bestia-bebe-sansan-festival-benicassim-2027",
+    categoria: "Noticias",
+    fecha: "2026-12-14",
+    titulo: "Él Mató y Bestia Bebé, en el SanSan Festival 2027 de Benicàssim",
+    placa: "Él Mató y Bestia Bebé en España",
+    placaDetalle: "SanSan Festival 2027\n25, 26 y 27 de marzo\nBenicàssim, Castellón\nDías por banda: a confirmar",
+    bajada: "Las dos bandas de Laptra están en el cartel del SanSan Festival, del 25 al 27 de marzo de 2027 en Benicàssim, España. El día de cada show no se anunció.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Él Mató a un Policía Motorizado y Bestia Bebé forman parte del cartel del SanSan Festival 2027, que se hace el 25, 26 y 27 de marzo en el Recinto de Festivales de Benicàssim, en Castellón, España. El festival todavía no informó qué día toca cada banda.",
+      "Él Mató figura entre los nombres principales del cartel, junto a Vetusta Morla, Iván Ferreiro, Lori Meyers y Zahara con su formato ZAHARAVE. También están Sidonie, Los Punsetes, Triángulo de Amor Bizarro, Alcalá Norte, Shego y Pipiolas, entre otros.",
+      "Los abonos para los tres días se venden en la web oficial del festival. Según Que.es, parten de 69 euros con gastos incluidos; según Crazyminds, ese primer tramo ya se agotó y el abono general cuesta 79 euros. Las entradas por día saldrán cuando se confirme el reparto por jornadas.",
+      "Antes del viaje, Él Mató toca el 15 y el 16 de diciembre en C Art Media, el 19 en el Hipódromo de La Plata y el 17 de abril de 2027 en el Quilmes Rock. Bestia Bebé presenta Yendo Rápido a Ningún Lugar el domingo 20 de diciembre en C Art Media."
+    ],
+    fuentes: [
+      { nombre: "Jenesaispop", url: "https://jenesaispop.com/2026/12/13/535081/sansan-2027-historia-indie-espanol-cartel/" },
+      { nombre: "Que.es", url: "https://www.que.es/2026/12/13/sansan-festival-2027-cartel-indie/" },
+      { nombre: "Crazyminds", url: "https://crazyminds.es/festivales/sansan-festival" }
+    ]
+  },
+  {
     id: "lanzamientos-de-la-semana-14-diciembre-2026",
     categoria: "Noticias",
     fecha: "2026-12-14",
