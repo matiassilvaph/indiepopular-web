@@ -70,6 +70,86 @@ const NOTAS = [
     ]
   },
   {
+    id: "lanzamientos-de-la-semana-14-diciembre-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-14",
+    titulo: "Lanzamientos de la semana: Justice, Panda Bear, Warpaint, Saramalacara y más",
+    placa: "Lanzamientos",
+    placaDetalle: "Justice · GTA VI: Original Score\nPanda Bear · pb band live 25\nWarpaint · Artifact\nSaramalacara · backstage / nosotros dos\nYesan · Arañado",
+    bajada: "Lo que salió entre el 7 y el 13 de diciembre: la música de Justice para GTA VI, dos discos en vivo y lo nuevo de Saramalacara.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Estos son los discos y canciones de la escena indie y alternativa que salieron entre el lunes 7 y el domingo 13 de diciembre, la mayoría el viernes 11. Fue una semana con más ediciones en vivo que discos de estudio. Tampoco esta vez encontramos lanzamientos de San Miguel ni de la zona noroeste: si tocás por acá y sacaste algo, escribinos.",
+      "Justice, Grand Theft Auto VI: Original Score: el dúo francés de Gaspard Augé y Xavier de Rosnay compuso la música incidental del juego de Rockstar. La edición física reúne 30 temas en CD doble y vinilo triple, y la digital suma pistas extra. Incluye «Pusher», con Gesaffelstein, y «Flower in a Hurricane», la canción del tráiler de lanzamiento.",
+      "Panda Bear, pb band live 25 at power station: Noah Lennox grabó con su banda en vivo, en el estudio Power Station de Nueva York, al final de su gira por Estados Unidos. Son 17 canciones de toda su carrera, con Tim Koh en bajo, Rivka Ravede en sampler, Maria Reis en teclados y percusión y Tomé Silva en batería. Lo editó Domino Documents.",
+      "Warpaint, Artifact: la banda de Los Ángeles publicó por Rough Trade un disco en vivo con 16 canciones registradas en sus giras de 2022 a 2024. Sale en plataformas y en vinilo doble.",
+      "Saramalacara, «backstage» y «nosotros dos»: dos canciones nuevas que se suman al universo de Mataderos, su segundo disco, producidas con Evar y Dayvan. Llegan una semana antes de su show del viernes 18 en el Estadio Obras, con el que cierra la gira del disco.",
+      "Yesan, Arañado: primer disco solista, con once canciones y edición propia. Tiene como invitados a Dano, Bhavi, Andy Vilanova, Juicy Bae y Chita, y en «Pie de plomo» toca el exbaterista de Carajo.",
+      "Bicicletas3000, «Los imanes»: un simple de rock con electrónica, producido por Balam, que adelanta su próximo disco."
+    ],
+    fuentes: [
+      { nombre: "Gamingbolt: Justice y la banda sonora de GTA VI", url: "https://gamingbolt.com/?p=655920" },
+      { nombre: "Music Times: sale la música de Justice para GTA VI (11/12/2026)", url: "https://www.musictimes.com/articles/113537/20261211/justices-gta-vi-score-arrives-weeknd-djo-more-music-original-preview.htm" },
+      { nombre: "Clash: Panda Bear anuncia pb band live 25 at power station", url: "https://www.clashmusic.com/news/panda-bear-announces-pb-band-live-25-at-power-station/" },
+      { nombre: "Pause & Play: lanzamientos del 11 de diciembre de 2026", url: "https://www.pauseandplay.com/new-releases-dec-11-2026/" },
+      { nombre: "Indie Rocks: discos nuevos del 4 al 11 de diciembre", url: "https://www.indierocks.mx/musica/noticias/nuevos-discos-del-4-al-11-de-diciembre/" },
+      { nombre: "MDZ: los lanzamientos destacados de la semana (13/12/2026)", url: "https://www.mdzol.com/mdz-show/2026/12/13/soledad-gauchito-club-saramalacara-y-mas-los-lanzamientos-musicales-destacados-de-la-semana-2001311.html" },
+      { nombre: "El Destape: lanzamientos para escuchar esta semana (11/12/2026)", url: "https://www.eldestapeweb.com/cultura/caligaris-dosis-cruda-lanzamientos-musicales-escuchar-esta-semana-20261211103522" }
+    ]
+  },
+  {
+    id: "dillom-estadio-malvinas-argentinas-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-14",
+    titulo: "Dillom en el Malvinas Argentinas: dos noches, La nueva violencia entera y Miranda! con Lali",
+    placa: "Malvinas Argentinas",
+    placaDetalle: "Dillom\nSábado 12 y domingo 13 de diciembre\nEstadio Abierto Malvinas Argentinas\nInvitados: Lali, Miranda! y Noduermo",
+    bajada: "Dillom tocó el 12 y el 13 en el Malvinas Argentinas: 24 canciones el sábado, Lali y Miranda! como invitados y un tema de Babasónicos el domingo.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Dillom cerró el año con dos shows en el Estadio Abierto Malvinas Argentinas (Gutenberg 350, La Paternal), el sábado 12 y el domingo 13 de diciembre, dentro de La gira violenta. Las dos fechas estaban anunciadas en otra sede y se trasladaron a La Paternal.",
+      "Según setlist.fm, el sábado empezó a las 22.20 y terminó a la medianoche; tocó 24 canciones, dos de ellas en el bis. Abrió con «La nueva violencia», «Vedette», «Superdiversión» y «Mick Jagger», y repasó La nueva violencia, su último disco, junto con temas anteriores como «Piso 13», «Coyote», «Reality» y «Muñecas».",
+      "En la parte central aparecieron los invitados. En «Gente común» subieron Lali y Miranda! (Juliana Gattas y Ale Sergi), y Lali y Juliana se quedaron para «Minas». En «Fashion» participó Noduermo. El bis fue «Rojo profundo» y una versión extendida de «Buenos tiempos».",
+      "El domingo arrancó a las 21.30 y terminó a las 23.20, con un repertorio casi igual. La diferencia principal fue una versión de «Pendejo», de Babasónicos, entre «Nadie coge gratis» y «Ciudad de la paz». Noduermo volvió a cantar en «Fashion».",
+      "La crónica de El Bondi describe una puesta con estética de televisión antigua, con un panel que simulaba un techo y visuales en la pantalla central, y nombra como coristas a Juana Rozas y Babeblade."
+    ],
+    fuentes: [
+      { nombre: "setlist.fm: Dillom en el Estadio Abierto Malvinas Argentinas (12/12/2026)", url: "https://www.setlist.fm/setlist/dillom/2026/estadio-abierto-malvinas-argentinas-buenos-aires-argentina-637f5ad3.html" },
+      { nombre: "setlist.fm: Dillom en el Estadio Abierto Malvinas Argentinas (13/12/2026)", url: "https://www.setlist.fm/setlist/dillom/2026/estadio-abierto-malvinas-argentinas-buenos-aires-argentina-1b7f41b8.html" },
+      { nombre: "El Bondi: Dillom en el Estadio Malvinas Argentinas", url: "https://elbondi.com/dillom-estadio-malvinas-argentinas-la-nueva-violencia-23025" },
+      { nombre: "Diario Época: Dillom con Lali y Miranda! como invitados", url: "https://www.diarioepoca.com/1397602-dillom-hizo-explotar-el-malvinas-con-lali-y-miranda-como-invitados" },
+      { nombre: "El Economista: Dillom cambia de sede", url: "https://eleconomista.com.ar/actualidad/dillom-cambio-sede-toca-estadio-abierto-malvinas-argentinas-12-13-diciembre-n100251" }
+    ]
+  },
+  {
+    id: "metacritic-mejores-discos-2026-ranking",
+    categoria: "Descubrir",
+    fecha: "2026-12-14",
+    titulo: "Metacritic: los ocho discos nuevos de 2026 con 90 puntos o más",
+    placa: "Ranking",
+    placaDetalle: "Metacritic · discos nuevos 2026\n1. Shovel Dance Collective (95)\n2. Richard Thompson (92)\n3. Phoebe Bridgers (91)\n4 a 8. Tinashe, underscores y más (90)",
+    bajada: "El promedio de críticas de Metacritic al 12 de diciembre: Shovel Dance Collective primero, Richard Thompson segundo y Phoebe Bridgers tercera.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Metacritic ordena los discos del año según el promedio ponderado de las reseñas publicadas por medios especializados. Esta lista toma su ranking de 2026 tal como figuraba el 12 de diciembre y deja afuera reediciones, cajas, ediciones especiales y grabaciones en vivo, que ocupan varios de los primeros puestos. También quedó afuera Gravest Gravy, de The Cramps (90), porque es material de archivo: la banda terminó en 2009.",
+      "1. Shovel Dance Collective, Everything in Readiness (95 puntos): el disco de estudio nuevo mejor calificado del año. Salió el 23 de octubre.",
+      "2. Richard Thompson, Hippies, Thugs and Heroes (92): el guitarrista y compositor británico lo publicó el 16 de octubre.",
+      "3. Phoebe Bridgers, Lost Weekend (91): salió el 14 de agosto.",
+      "4. Tinashe, Popstar (90): publicado el 25 de septiembre. Es también el disco que Pitchfork eligió primero en su lista de los mejores de 2026.",
+      "5. Setting, Setting (90): editado el 24 de abril.",
+      "6. Wynonna, The Hard Truth (90): salió el 2 de octubre.",
+      "7. Billy Strings, So Much for Goodbyes (90): publicado el 28 de agosto.",
+      "8. underscores, U (90): editado el 20 de marzo; quedó segundo en la lista de Pitchfork. Los cinco discos con 90 puntos están empatados y aparecen en el orden en que los muestra Metacritic. Justo debajo, con 89, quedaron Tinariwen, Charlie Parr, Wendy Eisenberg, Marisa Anderson y The Olivia Tremor Control, entre otros."
+    ],
+    fuentes: [
+      { nombre: "Metacritic: mejores discos de 2026 por Metascore (consultado el 12/12/2026)", url: "https://www.metacritic.com/browse/music/?releaseYearMin=2026&releaseYearMax=2026" },
+      { nombre: "Indie Popular: el top 10 de Pitchfork 2026", url: "https://indiepopular.com/notas/pitchfork-mejores-discos-2026-top-10/" }
+    ]
+  },
+  {
     id: "rock-en-baradero-2027-fechas-preventa",
     categoria: "Noticias",
     fecha: "2026-12-11",
