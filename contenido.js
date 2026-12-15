@@ -70,6 +70,28 @@ const NOTAS = [
     ]
   },
   {
+    id: "soul-asylum-teatro-vorterix-2027",
+    categoria: "Noticias",
+    fecha: "2026-12-15",
+    titulo: "Soul Asylum vuelve a la Argentina: Teatro Vorterix, 17 de junio de 2027",
+    placa: "Soul Asylum en Vorterix",
+    placaDetalle: "Jueves 17 de junio de 2027\nTeatro Vorterix, Colegiales\nEntradas: All Access",
+    bajada: "La banda de Dave Pirner toca el jueves 17 de junio de 2027 en el Teatro Vorterix. Las entradas se venden por All Access.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Soul Asylum toca el jueves 17 de junio de 2027 en el Teatro Vorterix, en Av. Federico Lacroze 3455, Colegiales. El show lo presenta Rock City y las entradas se venden por All Access. La hora y los precios todavía no se informaron.",
+      "La fecha es parte de una gira por Sudamérica que incluye Santiago de Chile el 15 de junio, en el Metrónomo, y São Paulo el 19 de junio, en el Cine Joia.",
+      "La banda se formó en Minneapolis en 1981 y la lidera Dave Pirner. Su disco más conocido es Grave Dancers Union (1992), con «Runaway Train», que ganó el Grammy a mejor canción de rock en 1994. El último disco de estudio es Slowly But Shirley (2024).",
+      "Según Billboard Argentina, Soul Asylum tocó en el país en 1994, en Vélez como banda soporte de INXS, y en 2018 en el Teatro Gran Rivadavia."
+    ],
+    fuentes: [
+      { nombre: "Billboard Argentina", url: "https://billboard.ar/shows/soul-asylum-confirmo-su-llegada-al-teatro-vorterix/" },
+      { nombre: "Indie Hoy", url: "https://indiehoy.com/recitales/soul-asylum-en-argentina-fecha-lugar-y-entradas/" },
+      { nombre: "All Access (Teatro Vorterix)", url: "https://www.allaccess.com.ar/venue/teatro-vorterix" }
+    ]
+  },
+  {
     id: "el-mato-bestia-bebe-sansan-festival-benicassim-2027",
     categoria: "Noticias",
     fecha: "2026-12-14",
@@ -1395,6 +1417,7 @@ const AGENDA = [
   { dia: "27/05/2027", artista: "Beth Gibbons", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "05/06/2027", artista: "Milo J (La vida era más corta · Vuelta Final)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "12/06/2027", artista: "Within Temptation (Through Fire & Ashes Tour 2027)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "17/06/2027", artista: "Soul Asylum", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "08/09/2027", artista: "Slipknot + Marilyn Manson + Hatebreed", lugar: "Estadio Huracán, Parque Patricios", hora: "A confirmar" },
   { dia: "07/11/2027", artista: "Faith No More + Alice In Chains + Mastodon", lugar: "Estadio Ferro, Caballito", hora: "A confirmar" }
 ];
