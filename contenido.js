@@ -104,7 +104,7 @@ const NOTAS = [
     titulo: "Devanea estrena IVISCERAL, su cuarto disco, el 25 de diciembre en YouTube",
     placa: "Disco nuevo",
     placaDetalle: "Devanea: IVISCERAL\nCuarto disco de estudio\nEstreno: viernes 25 de diciembre, 19 h\nEn su canal de YouTube",
-    bajada: "La banda de San Miguel estrena su cuarto disco de estudio el 25 de diciembre a las 19 en YouTube. Antes, toca este viernes 18 en Raíces.",
+    bajada: "Devanea estrena su cuarto disco de estudio el 25 de diciembre a las 19 en YouTube. Antes, toca este viernes 18 en Raíces, San Miguel.",
     imagen: "img/noticias/devanea-estudio-aguila-magnetica.jpg",
     credito: "Devanea en Estudio Águila Magnética. Foto: Instagram de la banda.",
     encuadre: "center 20%",
@@ -114,7 +114,7 @@ const NOTAS = [
     cuerpo: [
       "Devanea publica IVISCERAL, su cuarto disco de estudio, el viernes 25 de diciembre. El álbum completo se estrena a las 19 en el canal de YouTube de la banda, donde el estreno ya está programado y se puede activar la notificación.",
       "La banda lo presentó como «un nuevo álbum nacido desde nuestras entrañas musicales» y como «el cuarto capítulo de una historia que seguimos escribiendo con la misma pasión de siempre».",
-      "Las fotos que acompañan esta nota son de Devanea en Estudio Águila Magnética, donde la banda viene trabajando.",
+      "Las fotos que acompañan esta nota las publicó la banda durante una de sus sesiones en Estudio Águila Magnética.",
       "Antes del estreno, Devanea toca este viernes 18 de diciembre en el cierre de año del Centro Cultural Raíces (Sarmiento 1810, San Miguel), junto a Undiezenresaca. Empieza a las 21 y hay entradas físicas y en puerta."
     ],
     fuentes: [
