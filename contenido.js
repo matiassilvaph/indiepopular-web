@@ -132,8 +132,8 @@ const NOTAS = [
     imagen: "img/noticias/rodrigo-amarante-deseo-2027-afiche.jpg",
     credito: "Afiche oficial del show. Deseo.",
     encuadre: "center 30%",
-    galeria: ["img/noticias/rodrigo-amarante.jpg"],
-    creditoGaleria: "Rodrigo Amarante. Foto: Instagram del artista.",
+    galeria: ["img/noticias/rodrigo-amarante.jpg", "img/noticias/rodrigo-amarante-b-leza-veramarmelo.jpg"],
+    creditoGaleria: "Rodrigo Amarante. Fotos: Instagram del artista y @veramarmelo (en vivo en B.Leza Clube).",
     autor: "Indie Popular",
     cuerpo: [
       "Rodrigo Amarante toca con banda completa el 8 de abril de 2027 en Deseo (Av. Chorroarín 1040). El show empieza a las 20 y las entradas se venden por Enigma Tickets, con el link en el Instagram de la sala, @deseobsas.",
