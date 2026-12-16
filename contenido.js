@@ -138,7 +138,7 @@ const NOTAS = [
     cuerpo: [
       "Rodrigo Amarante toca con banda completa el 8 de abril de 2027 en Deseo (Av. Chorroarín 1040). El show empieza a las 20 y las entradas se venden por Enigma Tickets, con el link en el Instagram de la sala, @deseobsas.",
       "Deseo lo presenta como «una voz que cruza idiomas, géneros y fronteras»: del rock de Los Hermanos y el proyecto Little Joy a una obra solista con canciones como «Irene», «Maná», «Hourglass» y «Tuyo». Según la sala, es un show que recorre todos sus temas más conocidos.",
-      "El afiche anuncia la gira como Nem sempre."
+      "El afiche oficial presenta el show bajo el título «Nem sempre»."
     ],
     fuentes: [
       { nombre: "Instagram de Deseo: Rodrigo Amarante full band", url: "https://www.instagram.com/deseobsas/" },
