@@ -98,6 +98,29 @@ const NOTAS = [
     ]
   },
   {
+    id: "candombeatles-fernando-suarez-ila-san-miguel-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-16",
+    titulo: "Candombeatles y Fernando Suárez tocan el sábado 19 en ILA, San Miguel",
+    placa: "En San Miguel",
+    placaDetalle: "Candombeatles + Fernando Suárez\nSábado 19 de diciembre · 21 h\nILA, Muñoz 1479, San Miguel\nEntrada libre, a la gorra",
+    bajada: "Candombeatles, con Willy Pérez y Gustavo Suárez, y Fernando Suárez tocan el sábado 19 a las 21 en ILA (Muñoz 1479, San Miguel). Entrada libre.",
+    imagen: "img/noticias/gustavo-suarez-ila.jpg",
+    credito: "Gustavo Suárez. Foto: gentileza.",
+    encuadre: "center 15%",
+    galeria: ["img/noticias/candombeatles-ila-afiche.jpg"],
+    creditoGaleria: "Afiche: ILA (@ilaresto).",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Candombeatles y Fernando Suárez comparten fecha el sábado 19 de diciembre en ILA (Muñoz 1479, San Miguel). La música empieza a las 21 y la entrada es libre, a la gorra.",
+      "Según el anuncio de ILA, Candombeatles se presenta con Willy Pérez y Gustavo Suárez, y la noche se completa con Fernando Suárez.",
+      "Es una de las fechas de la escena de San Miguel que se pueden ver este fin de semana. Si tocás en la zona y tenés una fecha, escribinos y la sumamos a la agenda."
+    ],
+    fuentes: [
+      { nombre: "Instagram de ILA: anuncio del sábado 19 de diciembre", url: "https://www.instagram.com/ilaresto/" }
+    ]
+  },
+  {
     id: "juana-molina-la-trastienda-buenos-aires-2027",
     categoria: "Noticias",
     fecha: "2026-12-16",
@@ -1484,6 +1507,7 @@ const AGENDA = [
   { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "21 h" },
   { dia: "19/12", artista: "Hojas por el Barrio (presenta Aún que sea)", lugar: "Niceto Humboldt, Palermo", hora: "A confirmar · +18" },
   { dia: "19/12", artista: "Sara Hebe (presenta Negocionismo)", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
+  { dia: "19/12", artista: "Candombeatles (Willy Pérez y Gustavo Suárez) + Fernando Suárez", lugar: "ILA, Muñoz 1479, San Miguel", hora: "21 h · gratis, a la gorra" },
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "19 h" },
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
   { dia: "26/12", artista: "Barbi Recanati", lugar: "Niceto Club, Palermo", hora: "20 h" },
