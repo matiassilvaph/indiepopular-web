@@ -101,7 +101,8 @@ const NOTAS = [
     placa: "40 años",
     placaDetalle: "Guns N' Roses\nLive ?!*@ Like a Suicide\n16 de diciembre de 1986\n¿Cuál es tu canción favorita?",
     bajada: "El primer EP de Guns N' Roses salió el 16 de diciembre de 1986. Parecía un disco en vivo, pero se grabó en un estudio de Hollywood.",
-    imagen: "",
+    imagen: "img/noticias/gnr-live-like-a-suicide.jpg",
+    credito: "Tapa de Live ?!*@ Like a Suicide (Uzi Suicide, 1986), el primer disco de Guns N' Roses.",
     autor: "Indie Popular",
     cuerpo: [
       "Live ?!*@ Like a Suicide, el primer disco de Guns N' Roses, salió el 16 de diciembre de 1986, siete meses antes de Appetite for Destruction. Es un EP de cuatro canciones, editado en vinilo y casete con el sello Uzi Suicide, un nombre inventado por la banda: detrás de la edición estaba Geffen, la compañía que ya los había contratado.",
