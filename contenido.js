@@ -122,6 +122,32 @@ const NOTAS = [
     ]
   },
   {
+    id: "ed-maverick-c-art-media-buenos-aires-2027",
+    categoria: "Agenda",
+    fecha: "2026-12-16",
+    titulo: "Ed Maverick toca el 2 de mayo de 2027 en C Art Media con la gira de Sin agua es ruta yerma",
+    placa: "C Art Media",
+    placaDetalle: "Ed Maverick\nDomingo 2 de mayo de 2027\nC Art Media, Buenos Aires\nEntradas en Passline",
+    bajada: "El músico mexicano presenta Sin agua es ruta yerma el domingo 2 de mayo de 2027 en C Art Media. Las entradas ya están a la venta en Passline.",
+    imagen: "img/noticias/ed-maverick-indie-folks.jpg",
+    credito: "Ed Maverick. Foto: Indie Folks.",
+    galeria: ["img/noticias/ed-maverick-c-art-media-2027-afiche.jpg", "img/noticias/ed-maverick-retrato.jpg"],
+    creditoGaleria: "Afiche oficial (Indie Folks). Retrato: Instagram de Ed Maverick.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Ed Maverick vuelve a la Argentina: toca el domingo 2 de mayo de 2027 en C Art Media, en Buenos Aires. La fecha la presenta la productora Indie Folks y es parte de la gira de Sin agua es ruta yerma, su disco nuevo.",
+      "Las entradas salieron a la venta el martes 15 de diciembre a las 12 por Passline. Con tarjetas Visa del Banco Galicia hay seis cuotas sin interés.",
+      "Sin agua es ruta yerma es un disco doble de 20 canciones, dividido en dos volúmenes de diez. Ed Maverick lo produjo y lo grabó en su estudio de Delicias, Chihuahua, y tocó buena parte de los instrumentos. La mezcla es de Jens Jungkurth, el mastering de Dave Kutch y los arreglos de cuerdas de Juan Andrés Vergara. Participan Little Jesus («Sahuaro»), niño viejo («me inundo») y Seb Rodríguez («haciendo tanto»).",
+      "Buenos Aires es una de las paradas latinoamericanas de la gira, que en 2027 recorre México, Sudamérica y Estados Unidos."
+    ],
+    fuentes: [
+      { nombre: "Instagram de Indie Folks: anuncio de Ed Maverick en C Art Media", url: "https://www.instagram.com/indiefolks/" },
+      { nombre: "Indie Hoy: Ed Maverick en Argentina, fecha, lugar y entradas", url: "https://indiehoy.com/recitales/ed-maverick-en-argentina-fecha-lugar-y-entradas/" },
+      { nombre: "Karlobag: el disco doble Sin agua es ruta yerma", url: "https://karlobag.eu/en/music/ed-maverick-and-his-double-album-sin-agua-es-ruta-yerma-20-tracks-blending-psych-3ztbz/" },
+      { nombre: "Crónica: Ed Maverick anuncia el SAERY Tour 2027", url: "https://www.cronica.com.mx/tendencias/2026/12/14/ed-maverick-anuncia-el-saery-tour-2027-fechas-en-mexico-latinoamerica-y-estados-unidos/" }
+    ]
+  },
+  {
     id: "tavella-reset-disco-resena-san-miguel-2026",
     categoria: "Descubrir",
     fecha: "2026-12-16",
@@ -1685,7 +1711,7 @@ const AGENDA = [
   { dia: "19/04/2027", artista: "Deep Purple (nueva fecha, reprogramada del 10/12/2026)", lugar: "Movistar Arena, Villa Crespo", hora: "20 h" },
   { dia: "22/04/2027", artista: "Bratty", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
   { dia: "23/04/2027", artista: "Attaque 77 (40 años)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · $77.000" },
-  { dia: "02/05/2027", artista: "Ed Maverick (SAERY Tour)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
+  { dia: "02/05/2027", artista: "Ed Maverick (SAERY Tour, presenta Sin agua es ruta yerma)", lugar: "C Art Media, Chacarita", hora: "A confirmar · entradas en Passline" },
   { dia: "10/05/2027", artista: "Dave Matthews Band", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "11/05/2027", artista: "Simple Plan + All Time Low", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "22/05/2027", artista: "El Cuarteto de Nos", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
