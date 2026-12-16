@@ -94,28 +94,6 @@ const NOTAS = [
     ]
   },
   {
-    id: "slayer-kreator-movistar-arena-buenos-aires-2026-como-estuvo",
-    categoria: "Noticias",
-    fecha: "2026-12-16",
-    titulo: "Slayer en el Movistar Arena: Reign in Blood completo para cerrar una noche con Kreator y Avernal",
-    placa: "Movistar Arena",
-    placaDetalle: "Slayer + Kreator + Avernal\nLunes 14 de diciembre\nMovistar Arena, Villa Crespo\n40 años de Reign in Blood",
-    bajada: "Slayer tocó el lunes 14 en el Movistar Arena: 14 canciones de su carrera y después las diez de Reign in Blood, en orden. Abrieron Kreator y Avernal.",
-    imagen: "",
-    autor: "Indie Popular",
-    cuerpo: [
-      "Slayer tocó el lunes 14 de diciembre en el Movistar Arena (Villa Crespo), en la fecha de la gira por los 40 años de Reign in Blood, su disco de 1986. La banda había anunciado en 2018 el final de sus giras y volvió a tocar en vivo en 2024, en presentaciones puntuales.",
-      "La noche empezó a las 19 con Avernal, que hizo un set de unos 25 minutos. Después siguió Kreator: según FM Rock & Pop, el grupo de Mille Petrozza tocó cerca de 45 minutos, abrió con «Seven Serpents», de su disco de este año, Krushers of the World, y sumó clásicos como «Pleasure to Kill», «Enemy of God» y «Violent Revolution».",
-      "De acuerdo con setlist.fm, Slayer salió a las 21.15 y terminó a las 22.55. La primera parte repasó toda su carrera, de «South of Heaven» a «213», con «Disciple», «Mandatory Suicide», «War Ensemble», «Seasons in the Abyss», «Dead Skin Mask» y «Hell Awaits» en el medio.",
-      "El cierre fue Reign in Blood completo y en el orden del disco: de «Angel of Death» a «Raining Blood». La crónica de FM Rock & Pop destaca las llamaradas sobre el escenario en «Disciple» y «Mandatory Suicide», los solos compartidos por Kerry King y Gary Holt y la luz roja que cubrió el estadio en el final."
-    ],
-    fuentes: [
-      { nombre: "setlist.fm: Slayer en el Movistar Arena (14/12/2026)", url: "https://www.setlist.fm/setlist/slayer/2026/movistar-arena-buenos-aires-argentina-2b75f456.html" },
-      { nombre: "FM Rock & Pop: Slayer, Kreator y Avernal en el Movistar Arena", url: "https://fmrockandpop.com/on-stage/slayer-kreator-y-avernal-en-el-movistar-arena-202612151703" },
-      { nombre: "No Son Horas: Slayer celebra los 40 años de Reign in Blood en Buenos Aires", url: "https://nosonhoras.com.ar/slayer-kreator-argentina-movistar-arena-2026/" }
-    ]
-  },
-  {
     id: "guns-n-roses-live-like-a-suicide-40-anos",
     categoria: "Descubrir",
     fecha: "2026-12-16",
