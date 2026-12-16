@@ -122,6 +122,30 @@ const NOTAS = [
     ]
   },
   {
+    id: "rodrigo-amarante-full-band-deseo-buenos-aires-2027",
+    categoria: "Agenda",
+    fecha: "2026-12-16",
+    titulo: "Rodrigo Amarante toca con banda completa el 8 de abril en Deseo",
+    placa: "Deseo",
+    placaDetalle: "Rodrigo Amarante full band\n8 de abril de 2027 · 20 h\nDeseo, Av. Chorroarín 1040\nEntradas: Enigma Tickets",
+    bajada: "Rodrigo Amarante vuelve a Buenos Aires con banda completa: toca el 8 de abril de 2027 a las 20 en Deseo. Entradas en Enigma Tickets.",
+    imagen: "img/noticias/rodrigo-amarante-deseo-2027-afiche.jpg",
+    credito: "Afiche oficial del show. Deseo.",
+    encuadre: "center 30%",
+    galeria: ["img/noticias/rodrigo-amarante.jpg"],
+    creditoGaleria: "Rodrigo Amarante. Foto: Instagram del artista.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Rodrigo Amarante toca con banda completa el 8 de abril de 2027 en Deseo (Av. Chorroarín 1040). El show empieza a las 20 y las entradas se venden por Enigma Tickets, con el link en el Instagram de la sala, @deseobsas.",
+      "Deseo lo presenta como «una voz que cruza idiomas, géneros y fronteras»: del rock de Los Hermanos y el proyecto Little Joy a una obra solista con canciones como «Irene», «Maná», «Hourglass» y «Tuyo». Según la sala, es un show que recorre todos sus temas más conocidos.",
+      "El afiche anuncia la gira como Nem sempre."
+    ],
+    fuentes: [
+      { nombre: "Instagram de Deseo: Rodrigo Amarante full band", url: "https://www.instagram.com/deseobsas/" },
+      { nombre: "Instagram de Rodrigo Amarante", url: "https://www.instagram.com/_rodrigo_amarante/" }
+    ]
+  },
+  {
     id: "boom-boom-kid-groove-navidad-25-diciembre-2026",
     categoria: "Agenda",
     fecha: "2026-12-16",
@@ -1729,6 +1753,7 @@ const AGENDA = [
   { dia: "04/04/2027", artista: "Pixies", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · desde $75.000" },
   { dia: "06/04/2027", artista: "Patrick Watson", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "06/04/2027", artista: "Trueno (TURR4ZO World Tour, segunda fecha)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
+  { dia: "08/04/2027", artista: "Rodrigo Amarante (full band)", lugar: "Deseo, Av. Chorroarín 1040", hora: "20 h" },
   { dia: "11/04/2027", artista: "Trueno (TURR4ZO World Tour) · agotado", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "16/04/2027", artista: "Quilmes Rock 2027 · día 1 (Divididos, Catupecu Machu, Ratones Paranoicos)", lugar: "A confirmar", hora: "A confirmar" },
   { dia: "17/04/2027", artista: "Quilmes Rock 2027 · día 2 (Babasónicos, Él Mató a un Policía Motorizado, Jet)", lugar: "A confirmar", hora: "A confirmar" },
