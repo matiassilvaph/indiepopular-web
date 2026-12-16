@@ -122,6 +122,31 @@ const NOTAS = [
     ]
   },
   {
+    id: "boom-boom-kid-groove-navidad-25-diciembre-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-16",
+    titulo: "Boom Boom Kid vuelve a Groove para su clásico show de Navidad",
+    placa: "Groove",
+    placaDetalle: "Boom Boom Kid\nViernes 25 de diciembre · 19 h\nGroove, Av. Santa Fe 4389, Palermo\nAnticipadas: $20.000 en Passline",
+    bajada: "Como cada 25 de diciembre, Boom Boom Kid toca en Groove (Av. Santa Fe 4389, Palermo). Viernes 25 a las 19; anticipadas a $20.000 en Passline.",
+    imagen: "img/noticias/boom-boom-kid-vivo.jpg",
+    credito: "Boom Boom Kid. Foto: Instagram de Boom Boom Kid.",
+    encuadre: "center 25%",
+    galeria: ["img/noticias/boom-boom-kid-groove-2026-afiche.jpg"],
+    creditoGaleria: "Afiche: Groove (@palermogroove).",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Boom Boom Kid repite su cita de Navidad en Groove. El show es el viernes 25 de diciembre a las 19, en Av. Santa Fe 4389, Palermo.",
+      "«Como cada 25 de diciembre, Boom Boom Kid nos reúne para festejar, bailar y seguir celebrando la Navidad con música», anunció la sala, que lo presenta como el clásico de Navidad de Groove.",
+      "Las entradas se venden en Passline. Según el afiche, las anticipadas cuestan $20.000.",
+      "Carlos Rodríguez, el Carlito, llega a esta fecha después de una gira de noviembre por Europa, con shows en el Reino Unido, Suecia, Dinamarca, Francia, España y Austria, algunos con banda y otros en formato acústico."
+    ],
+    fuentes: [
+      { nombre: "Instagram de Groove: Boom Boom Kid el 25 de diciembre", url: "https://www.instagram.com/palermogroove/" },
+      { nombre: "Instagram de Boom Boom Kid: gira por Europa", url: "https://www.instagram.com/boomboomkidoficial/" }
+    ]
+  },
+  {
     id: "ed-maverick-c-art-media-buenos-aires-2027",
     categoria: "Agenda",
     fecha: "2026-12-16",
@@ -1661,6 +1686,7 @@ const AGENDA = [
   { dia: "19/12", artista: "Sara Hebe (presenta Negocionismo)", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
   { dia: "19/12", artista: "Candombeatles (Willy Pérez y Gustavo Suárez) + Fernando Suárez", lugar: "ILA, Muñoz 1479, San Miguel", hora: "21 h · gratis, a la gorra" },
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "19 h" },
+  { dia: "25/12", artista: "Boom Boom Kid (show de Navidad)", lugar: "Groove, Av. Santa Fe 4389, Palermo", hora: "19 h · anticipadas $20.000" },
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
   { dia: "26/12", artista: "Barbi Recanati", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "26/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "Pura Vida, La Plata", hora: "A confirmar · últimas entradas, por MD a la banda" },
