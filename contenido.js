@@ -98,6 +98,31 @@ const NOTAS = [
     ]
   },
   {
+    id: "el-billy-violencia-domestica-disco-nuevo-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-16",
+    titulo: "El Billy publicó Violencia Doméstica, su nuevo disco",
+    placa: "Disco nuevo",
+    placaDetalle: "El Billy: Violencia Doméstica\nDisponible desde el 26 de noviembre\nGrabado entre 2023 y 2025\nEn diciembre, en vivo con banda completa",
+    bajada: "El Billy publicó Violencia Doméstica el 26 de noviembre. Lo grabó entre 2023 y 2025 y en diciembre lo toca en vivo con banda completa.",
+    imagen: "img/noticias/el-billy-violencia-domestica.jpg",
+    credito: "El Billy. Foto: Instagram de El Billy.",
+    encuadre: "center 15%",
+    galeria: ["img/noticias/el-billy-violencia-domestica-tapa.jpg", "img/noticias/el-billy-vivo-el-portal.jpg"],
+    creditoGaleria: "Tapa: arte de @saint.mic. En vivo en el Ciclo Amo Ami, El Portal (8/9/2026). Foto: @vivobuenosaires.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "El Billy publicó Violencia Doméstica, su nuevo álbum, el 26 de noviembre. El disco está en las plataformas de streaming; entre sus canciones están «Violencia Doméstica», «Romance», «Toda la tarde», «Bandeja y TV» y «Pase lo que pase».",
+      "Según contó el músico, el álbum se grabó entre 2023 y 2025 en los estudios Rec 505 (@estudiorec505) y Scar Crash (@estudioscarcrash), con la participación de @fricisqui, @fela_0117, @t.pojaghi y Frambu. El arte de tapa es de @saint.mic y la distribución, de @sepsilence.",
+      "«Es un honor ser parte de la escena actual, hay tantos buenos estrenos de amigos y amigas todos los días», escribió al presentarlo.",
+      "El Billy anunció que en diciembre toca estas canciones y otras en vivo, con banda completa. Las fechas se publican en su Instagram, @elbilly__. En septiembre había tocado en el Ciclo Amo Ami, en El Portal; ese show está completo en el canal de YouTube de Vivo Buenos Aires."
+    ],
+    fuentes: [
+      { nombre: "Instagram de El Billy: lanzamiento de Violencia Doméstica", url: "https://www.instagram.com/elbilly__/" },
+      { nombre: "Instagram de Vivo Buenos Aires: El Billy en el Ciclo Amo Ami", url: "https://www.instagram.com/vivobuenosaires/" }
+    ]
+  },
+  {
     id: "devanea-ivisceral-cuarto-disco-estreno-25-diciembre-2026",
     categoria: "Noticias",
     fecha: "2026-12-16",
