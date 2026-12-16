@@ -98,6 +98,31 @@ const NOTAS = [
     ]
   },
   {
+    id: "undiezenresaca-devanea-centro-cultural-raices-san-miguel-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-16",
+    titulo: "Undiezenresaca y Devanea cierran el año en el Centro Cultural Raíces, San Miguel",
+    placa: "En San Miguel",
+    placaDetalle: "Undiezenresaca + Devanea\nViernes 18 de diciembre · 21 h\nCentro Cultural Raíces, Sarmiento 1810\nEntradas físicas y en puerta",
+    bajada: "Undiezenresaca, tributo a Divididos, y Devanea tocan el viernes 18 a las 21 en el Centro Cultural Raíces (Sarmiento 1810, San Miguel).",
+    imagen: "img/noticias/undiezenresaca-raices.jpg",
+    credito: "Undiezenresaca. Foto: Instagram de la banda.",
+    galeria: ["img/noticias/raices-cierre-de-ano-flyer.jpg"],
+    creditoGaleria: "Flyer: @estebxndiaz.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "El Centro Cultural Raíces (Sarmiento 1810, San Miguel) hace su cierre de año el viernes 18 de diciembre con Undiezenresaca y Devanea. La música empieza a las 21.",
+      "Undiezenresaca hace un tributo a Divididos. Devanea completa la noche.",
+      "Hay entradas físicas a la venta y también se consiguen en la puerta.",
+      "Es otra de las fechas de la escena de San Miguel para este fin de semana. Si tocás en la zona y tenés una fecha, escribinos y la sumamos a la agenda."
+    ],
+    fuentes: [
+      { nombre: "Instagram del Centro Cultural Raíces", url: "https://www.instagram.com/raices_centro_cultural/" },
+      { nombre: "Instagram de Undiezenresaca", url: "https://www.instagram.com/undiezenresaca_/" },
+      { nombre: "Instagram de Devanea", url: "https://www.instagram.com/devaneaoficial/" }
+    ]
+  },
+  {
     id: "candombeatles-fernando-suarez-ila-san-miguel-2026",
     categoria: "Agenda",
     fecha: "2026-12-16",
@@ -1504,6 +1529,7 @@ const AGENDA = [
   { dia: "17/12", artista: "Octafonic (también 18 de diciembre)", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "18/12", artista: "Saramalacara (La ejecución pública, cierre del Mataderos World Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "21 h" },
   { dia: "18/12", artista: "Jóvenes Pordioseros", lugar: "SIX Bar, San Miguel", hora: "21 h" },
+  { dia: "18/12", artista: "Undiezenresaca (tributo a Divididos) + Devanea · cierre de año", lugar: "Centro Cultural Raíces, Sarmiento 1810, San Miguel", hora: "21 h" },
   { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "21 h" },
   { dia: "19/12", artista: "Hojas por el Barrio (presenta Aún que sea)", lugar: "Niceto Humboldt, Palermo", hora: "A confirmar · +18" },
   { dia: "19/12", artista: "Sara Hebe (presenta Negocionismo)", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
