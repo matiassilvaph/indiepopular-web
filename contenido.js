@@ -1475,6 +1475,7 @@ const AGENDA = [
   { dia: "19/04/2027", artista: "Deep Purple (nueva fecha, reprogramada del 10/12/2026)", lugar: "Movistar Arena, Villa Crespo", hora: "20 h" },
   { dia: "22/04/2027", artista: "Bratty", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
   { dia: "23/04/2027", artista: "Attaque 77 (40 años)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · $77.000" },
+  { dia: "02/05/2027", artista: "Ed Maverick (SAERY Tour)", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "10/05/2027", artista: "Dave Matthews Band", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "11/05/2027", artista: "Simple Plan + All Time Low", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "22/05/2027", artista: "El Cuarteto de Nos", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
