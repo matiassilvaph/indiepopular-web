@@ -123,6 +123,26 @@ const NOTAS = [
     ]
   },
   {
+    id: "wild-nothing-niceto-club-buenos-aires-2027",
+    categoria: "Noticias",
+    fecha: "2026-12-16",
+    titulo: "Wild Nothing en Niceto Club: jueves 11 de febrero de 2027",
+    placa: "Wild Nothing en Niceto",
+    placaDetalle: "Jueves 11 de febrero de 2027\nNiceto Club, Palermo\nTambién: Mar del Plata, sábado 13\nEntradas: Venti",
+    bajada: "Wild Nothing toca el jueves 11 de febrero de 2027 en Niceto Club y el sábado 13 en Brewhouse Puerto, Mar del Plata. Entradas por Venti.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Wild Nothing, el proyecto de Jack Tatum, toca el jueves 11 de febrero de 2027 en Niceto Club, en Palermo. Las entradas ya están a la venta por Venti. La hora y los precios todavía no se informaron.",
+      "Dos días después, el sábado 13 de febrero, tiene fecha en Brewhouse Puerto, en Mar del Plata, según la agenda de su agencia de booking, Ground Control Touring.",
+      "Las fechas argentinas son parte de una gira por Latinoamérica que arranca el 7 de febrero en Ciudad de México y sigue por Lima (10 de febrero), Santiago de Chile (16) y São Paulo (18)."
+    ],
+    fuentes: [
+      { nombre: "Ground Control Touring", url: "https://groundcontroltouring.com/artists/wild-nothing" },
+      { nombre: "Indie Hoy", url: "https://indiehoy.com/recitales/wild-nothing-en-argentina-fecha-lugar-y-entradas/" }
+    ]
+  },
+  {
     id: "guns-n-roses-live-like-a-suicide-40-anos",
     categoria: "Descubrir",
     fecha: "2026-12-16",
@@ -1478,6 +1498,8 @@ const AGENDA = [
   { dia: "05/02/2027", artista: "Jack Johnson", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "06/02/2027", artista: "María Becerra (también 7 de febrero)", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
   { dia: "06/02/2027", artista: "Cosquín Rock 2027 (6 y 7 de febrero)", lugar: "Aeródromo de Santa María de Punilla, Córdoba", hora: "A confirmar" },
+  { dia: "11/02/2027", artista: "Wild Nothing", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
+  { dia: "13/02/2027", artista: "Wild Nothing", lugar: "Brewhouse Puerto, Mar del Plata", hora: "A confirmar" },
   { dia: "19/02/2027", artista: "Chelsea Wolfe (The Dark - Latin America Tour 2027)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "19/02/2027", artista: "Perras on the Beach", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "25/02/2027", artista: "Foo Fighters", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
