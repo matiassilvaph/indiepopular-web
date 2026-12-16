@@ -44,6 +44,30 @@ const NOTAS = [
     ]
   },
   {
+    id: "tobogan-andaluz-viaje-de-luz-completo-la-plata-caba-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-16",
+    titulo: "Tobogán Andaluz toca Viaje de Luz completo: 26/12 en La Plata y 30/12 en CABA",
+    placa: "Viaje de Luz",
+    placaDetalle: "Tobogán Andaluz toca Viaje de Luz completo\nSábado 26/12 · Pura Vida, La Plata\nMiércoles 30/12 · La Tangente, CABA\nInvitados: Rara",
+    bajada: "Tobogán Andaluz toca entero Viaje de Luz, su disco de 2012, el 26/12 en Pura Vida (La Plata) y el 30/12 en La Tangente. Hay 200 entradas por show.",
+    imagen: "img/noticias/tobogan-andaluz-nosoyhoax.jpg",
+    credito: "Tobogán Andaluz. Foto: @nosoyhoax.",
+    encuadre: "center 25%",
+    galeria: ["img/noticias/tobogan-andaluz-viaje-de-luz-afiche.jpg", "img/noticias/tobogan-andaluz-viaje-de-luz-tapa.jpg"],
+    creditoGaleria: "Afiche oficial de los dos conciertos y tapa de Viaje de Luz (2012).",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Tobogán Andaluz va a tocar íntegramente Viaje de Luz, su disco de 2012, de principio a fin y en vivo. Son dos conciertos: el sábado 26 de diciembre en Pura Vida (@puravidalaplata2008), en La Plata, y el miércoles 30 de diciembre en La Tangente (@la.tangente), en la Ciudad de Buenos Aires.",
+      "«Un álbum que forma parte de nuestra historia y que merece una celebración a la altura», escribió la banda al anunciarlos. Además del disco completo, el show incluye algunas de las canciones de siempre, como un recorrido por distintos momentos del grupo.",
+      "Las dos noches tienen como invitados a Rara (@rar__a), grupo de La Plata.",
+      "Hay solo 200 entradas por show. Para La Plata quedan las últimas y se piden por mensaje privado a la banda. Para CABA se compran desde el link de la biografía de @tobogan_andaluz: el show 1 está agotado y el show 2 está a la venta."
+    ],
+    fuentes: [
+      { nombre: "Instagram de Tobogán Andaluz: anuncio de los conciertos de Viaje de Luz", url: "https://www.instagram.com/tobogan_andaluz/" }
+    ]
+  },
+  {
     id: "el-mato-hipodromo-la-plata-show-95-2026",
     categoria: "Noticias",
     fecha: "2026-12-10",
@@ -1587,6 +1611,8 @@ const AGENDA = [
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "19 h" },
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
   { dia: "26/12", artista: "Barbi Recanati", lugar: "Niceto Club, Palermo", hora: "20 h" },
+  { dia: "26/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "Pura Vida, La Plata", hora: "A confirmar · últimas entradas, por MD a la banda" },
+  { dia: "30/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "La Tangente, CABA", hora: "A confirmar · show 1 agotado, show 2 a la venta" },
   { dia: "07/01/2027", artista: "Camping Bariloche 2027: Dillom, Juana Rozas, Broke Carrey, Las Hermanas Trucco, Zuker y más", lugar: "Sociedad Rural de Bariloche, Bariloche", hora: "A confirmar" },
   { dia: "14/01/2027", artista: "Camping Bariloche 2027: Virus + Mesa Midi", lugar: "Cirse Club de Lago, Bariloche", hora: "A confirmar" },
   { dia: "15/01/2027", artista: "Rush", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
