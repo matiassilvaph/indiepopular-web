@@ -98,6 +98,31 @@ const NOTAS = [
     ]
   },
   {
+    id: "juana-molina-la-trastienda-buenos-aires-2027",
+    categoria: "Noticias",
+    fecha: "2026-12-16",
+    titulo: "Juana Molina vuelve a La Trastienda: 4 y 5 de marzo de 2027 con DOGA",
+    placa: "La Trastienda",
+    placaDetalle: "Juana Molina\nJueves 4 y viernes 5 de marzo de 2027\nLa Trastienda, San Telmo · 21 h\nRepasa DOGA",
+    bajada: "Juana Molina toca el 4 y el 5 de marzo de 2027 en La Trastienda, donde repasa DOGA. Entradas desde $45.000 en Passline y latrastienda.com.",
+    imagen: "img/noticias/juana-molina-kexp.jpg",
+    credito: "Juana Molina. Foto: @kexp.",
+    galeria: ["img/noticias/juana-molina-la-trastienda-2027-afiche.jpg"],
+    creditoGaleria: "Afiche oficial: La Trastienda.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Juana Molina toca el jueves 4 y el viernes 5 de marzo de 2027 en La Trastienda (Balcarce 460, San Telmo). Las puertas abren a las 19.30 y el show empieza a las 21. La sala anunció las dos fechas como un repaso de DOGA, su último disco.",
+      "Las entradas se venden en latrastienda.com y en Passline, con tres cuotas sin interés con tarjetas ICBC. Según Passline, van de $45.000 (general de campo, en planta baja) a $70.000 (sillones preferenciales del entrepiso); las mesas de visión reducida ya están agotadas.",
+      "DOGA, el octavo disco de estudio de Molina, salió el 5 de noviembre de 2025 por Sonamos, el sello que ella cofundó en 2021. Tiene diez canciones y una oculta, y lo produjeron Molina, Emilio Haro y Mario Agustín de Jesús González. Se grabó entre 2020 y 2025 en su estudio de General Pacheco, en Sonorámica (Traslasierra, Córdoba) y en Hotel2Tango (Montreal). El primer adelanto fue «Siestas ahí».",
+      "Molina tocó el domingo 29 de noviembre en el escenario Heineken del Primavera Sound Buenos Aires, en el Club Ciudad."
+    ],
+    fuentes: [
+      { nombre: "Passline: Juana Molina en vivo en La Trastienda", url: "https://www.passline.com/eventos-ficha-dvm/juana-molina-en-vivo-en-la-trastienda-587282" },
+      { nombre: "Instagram de La Trastienda: anuncio de Juana Molina", url: "https://www.instagram.com/latrastiendaoficial/" },
+      { nombre: "Wikipedia: Doga (álbum)", url: "https://en.wikipedia.org/wiki/Doga_(album)" }
+    ]
+  },
+  {
     id: "guns-n-roses-live-like-a-suicide-40-anos",
     categoria: "Descubrir",
     fecha: "2026-12-16",
@@ -1459,6 +1484,7 @@ const AGENDA = [
   { dia: "26/02/2027", artista: "LP (All Is Not Lost Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "03/03/2027", artista: "Placebo", lugar: "Estadio Malvinas Argentinas, Paternal", hora: "A confirmar" },
   { dia: "04/03/2027", artista: "Cabaret Voltaire", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
+  { dia: "04/03/2027", artista: "Juana Molina (repasa DOGA; también 5 de marzo)", lugar: "La Trastienda, San Telmo", hora: "21 h" },
   { dia: "10/03/2027", artista: "Mind Enterprises (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "10/03/2027", artista: "Midnight Generation (sideshow de Lollapalooza)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "11/03/2027", artista: "Geese (sideshow de Lollapalooza) · agotado", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
