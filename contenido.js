@@ -70,6 +70,71 @@ const NOTAS = [
     ]
   },
   {
+    id: "slayer-kreator-movistar-arena-buenos-aires-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-16",
+    titulo: "Slayer en el Movistar Arena: Reign in Blood completo para cerrar una noche con Kreator y Avernal",
+    placa: "Movistar Arena",
+    placaDetalle: "Slayer + Kreator + Avernal\nLunes 14 de diciembre\nMovistar Arena, Villa Crespo\n40 años de Reign in Blood",
+    bajada: "Slayer tocó el lunes 14 en el Movistar Arena: 14 canciones de su carrera y después las diez de Reign in Blood, en orden. Abrieron Kreator y Avernal.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Slayer tocó el lunes 14 de diciembre en el Movistar Arena (Villa Crespo), en la fecha de la gira por los 40 años de Reign in Blood, su disco de 1986. La banda había anunciado en 2018 el final de sus giras y volvió a tocar en vivo en 2024, en presentaciones puntuales.",
+      "La noche empezó a las 19 con Avernal, que hizo un set de unos 25 minutos. Después siguió Kreator: según FM Rock & Pop, el grupo de Mille Petrozza tocó cerca de 45 minutos, abrió con «Seven Serpents», de su disco de este año, Krushers of the World, y sumó clásicos como «Pleasure to Kill», «Enemy of God» y «Violent Revolution».",
+      "De acuerdo con setlist.fm, Slayer salió a las 21.15 y terminó a las 22.55. La primera parte repasó toda su carrera, de «South of Heaven» a «213», con «Disciple», «Mandatory Suicide», «War Ensemble», «Seasons in the Abyss», «Dead Skin Mask» y «Hell Awaits» en el medio.",
+      "El cierre fue Reign in Blood completo y en el orden del disco: de «Angel of Death» a «Raining Blood». La crónica de FM Rock & Pop destaca las llamaradas sobre el escenario en «Disciple» y «Mandatory Suicide», los solos compartidos por Kerry King y Gary Holt y la luz roja que cubrió el estadio en el final."
+    ],
+    fuentes: [
+      { nombre: "setlist.fm: Slayer en el Movistar Arena (14/12/2026)", url: "https://www.setlist.fm/setlist/slayer/2026/movistar-arena-buenos-aires-argentina-2b75f456.html" },
+      { nombre: "FM Rock & Pop: Slayer, Kreator y Avernal en el Movistar Arena", url: "https://fmrockandpop.com/on-stage/slayer-kreator-y-avernal-en-el-movistar-arena-202612151703" },
+      { nombre: "No Son Horas: Slayer celebra los 40 años de Reign in Blood en Buenos Aires", url: "https://nosonhoras.com.ar/slayer-kreator-argentina-movistar-arena-2026/" }
+    ]
+  },
+  {
+    id: "guns-n-roses-live-like-a-suicide-40-anos",
+    categoria: "Descubrir",
+    fecha: "2026-12-16",
+    titulo: "Guns N' Roses: Live ?!*@ Like a Suicide, su primer disco, cumple 40 años",
+    placa: "40 años",
+    placaDetalle: "Guns N' Roses\nLive ?!*@ Like a Suicide\n16 de diciembre de 1986\n¿Cuál es tu canción favorita?",
+    bajada: "El primer EP de Guns N' Roses salió el 16 de diciembre de 1986. Parecía un disco en vivo, pero se grabó en un estudio de Hollywood.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Live ?!*@ Like a Suicide, el primer disco de Guns N' Roses, salió el 16 de diciembre de 1986, siete meses antes de Appetite for Destruction. Es un EP de cuatro canciones, editado en vinilo y casete con el sello Uzi Suicide, un nombre inventado por la banda: detrás de la edición estaba Geffen, la compañía que ya los había contratado.",
+      "Tiene dos temas propios, «Reckless Life» y «Move to the City», y dos versiones: «Nice Boys», de los australianos Rose Tattoo, y «Mama Kin», de Aerosmith. «Reckless Life» venía de Hollywood Rose, el grupo anterior de Axl Rose, y Slash es quien grita la presentación antes de que arranque.",
+      "Aunque el título y el sonido lo presentan como un registro en vivo, las canciones se grabaron en Pasha Studios, en Hollywood, en octubre de 1986, y el público se agregó después. Según Louder, el baterista Steven Adler contó que los técnicos de Geffen le dijeron que grabar un show real salía demasiado caro.",
+      "El dato poco conocido: según la misma fuente, el dinero de las ventas del EP pagó el primer viaje de la banda al Reino Unido, en 1987, con shows en el Marquee de Londres. En 1988, las cuatro canciones volvieron a editarse como primera mitad de G N' R Lies."
+    ],
+    fuentes: [
+      { nombre: "uDiscover Music: Live ?!*@ Like a Suicide", url: "https://www.udiscovermusic.com/stories/rediscover-live-like-a-suicide/" },
+      { nombre: "Louder: datos sobre Live ?!*@ Like a Suicide", url: "https://www.loudersound.com/features/guns-n-roses-live-like-a-suicide-facts" },
+      { nombre: "Wikipedia: lista de discos de 1986", url: "https://en.wikipedia.org/wiki/List_of_1986_albums" }
+    ]
+  },
+  {
+    id: "genesis-wind-and-wuthering-50-anos",
+    categoria: "Descubrir",
+    fecha: "2026-12-16",
+    titulo: "Genesis: Wind & Wuthering cumple 50 años",
+    placa: "50 años",
+    placaDetalle: "Genesis\nWind & Wuthering\n17 de diciembre de 1976\nEl último con Steve Hackett",
+    bajada: "El octavo disco de Genesis salió el 17 de diciembre de 1976. Fue el último de estudio con Steve Hackett y el primero grabado fuera de Inglaterra.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Wind & Wuthering, de Genesis, salió el 17 de diciembre de 1976 en el Reino Unido, por Charisma. Fue el segundo disco de la banda sin Peter Gabriel, con Phil Collins como cantante, y el último de estudio con el guitarrista Steve Hackett, que se fue después de la gira de 1977. Llegó al puesto 7 en Inglaterra y al 26 en Estados Unidos.",
+      "Lo produjeron David Hentschel y el grupo. Las bases se grabaron en doce días en Relight Studios, en Hilvarenbeek (Países Bajos), la primera vez que Genesis grababa fuera del Reino Unido; las sobregrabaciones y la mezcla se hicieron en Trident Studios, en Londres.",
+      "Las canciones que lo definen son «One for the Vine», de más de diez minutos, que a Tony Banks le llevó cerca de un año terminar; «Your Own Special Way», de Mike Rutherford, el simple que se convirtió en el primer tema de la banda con Collins en la voz en entrar a los rankings estadounidenses; y «Afterglow», que cierra el disco.",
+      "El dato poco conocido: el título viene en parte de Cumbres borrascosas (Wuthering Heights), la novela de Emily Brontë. Los nombres de las dos piezas instrumentales encadenadas, «Unquiet Slumbers for the Sleepers...» y «...In That Quiet Earth», salen de la última frase del libro."
+    ],
+    fuentes: [
+      { nombre: "Wikipedia: Wind & Wuthering", url: "https://en.wikipedia.org/wiki/Wind_%26_Wuthering" },
+      { nombre: "Ultimate Classic Rock: Genesis y la salida de Steve Hackett", url: "https://ultimateclassicrock.com/genesis-wind-wuthering-album/" }
+    ]
+  },
+  {
     id: "soul-asylum-teatro-vorterix-2027",
     categoria: "Noticias",
     fecha: "2026-12-15",
