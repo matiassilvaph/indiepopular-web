@@ -214,9 +214,10 @@ const NOTAS = [
       "El álbum salió el 30 de junio en todas las plataformas. Son 12 canciones inéditas que suman 40 minutos. La batería es de Santiago Zeta (@santiagofernandezmusica), a quien Tavella llama su «eterno colaborador», y la tapa la hizo su hija: una vieja computadora encendida con la palabra «reset…» en pantalla, rodeada de afiches y casetes.",
       "Son canciones pegadizas, de guitarra al frente, que mezclan historias y realidad. El recorrido arranca con «Alimento» y «Avenida litoral», pasa por la canción que le da nombre al disco y sigue con «Espacio temporal», «Circular», «Fantasmas», «Feria», «Dejá», «Paraíso», «Remolinos» y «Entonces», hasta cerrar con «Volver».",
       "Reset se suma a una discografía larga. Nautas en el aire es de 2008, y en los últimos años Tavella también publicó Gaitaloop Once, Juguete, Barbarie y Viajar. En vivo se lo vio en salas como Mondo Bizarro y en el Club Lucille.",
-      "Para escucharlo, los enlaces a todas las plataformas están en linkfly.to/50914bvV1LP y en el Instagram del artista, @pablotavellamusica."
+      "Reset se puede escuchar en Spotify (open.spotify.com/album/4skfEvoQSbBl56toRxwP0M) y en el resto de las plataformas, con todos los enlaces en linkfly.to/50914bvV1LP y en el Instagram del artista, @pablotavellamusica."
     ],
     fuentes: [
+      { nombre: "Reset en Spotify", url: "https://open.spotify.com/album/4skfEvoQSbBl56toRxwP0M" },
       { nombre: "Reset en Apple Music (30/6/2026, 12 canciones, 40 min)", url: "https://music.apple.com/us/album/reset/6786023088" },
       { nombre: "TAVELLA: enlaces a plataformas", url: "https://linkfly.to/50914bvV1LP" },
       { nombre: "Instagram de Pablo Tavella", url: "https://www.instagram.com/pablotavellamusica/" }
