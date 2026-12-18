@@ -122,6 +122,74 @@ const NOTAS = [
     ]
   },
   {
+    id: "agenda-fin-de-semana-18-19-20-diciembre-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-18",
+    titulo: "Agenda del finde: Él Mató en La Plata, Bestia Bebé, Saramalacara y la escena de San Miguel",
+    placa: "Agenda del finde",
+    placaDetalle: "Vie 18: Saramalacara · Raíces · SIX Bar\nSáb 19: Él Mató en La Plata · Sara Hebe · ILA\nDom 20: Bestia Bebé en C Art Media",
+    bajada: "Los recitales recomendados del viernes 18 al domingo 20 de diciembre, con Él Mató en La Plata, Bestia Bebé y tres fechas en San Miguel.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Viernes 18 de diciembre. Saramalacara cierra el Mataderos World Tour con La ejecución pública, a las 21 h en el Estadio Obras Sanitarias (Av. del Libertador 7395). También tocan Zoe Gotusso en el Teatro Coliseo y Los Totora en la Ciudad Cultural Konex.",
+      "Sábado 19 de diciembre. Él Mató a un Policía Motorizado toca a las 21 h en el Hipódromo de La Plata, en el ciclo Noches Capitales: es la última de sus tres fechas de fin de año. En Niceto Club, Sara Hebe presenta Negocionismo a las 20 h (+18), y en Niceto Humboldt toca Hojas por el Barrio. Camionero se presenta en el microestadio de Ferro y Six Sex, en C Art Media.",
+      "Domingo 20 de diciembre. Bestia Bebé presenta Yendo Rápido a Ningún Lugar a las 19 h en C Art Media (Av. Corrientes 6271). Es apto para todo público.",
+      "En San Miguel y alrededores. El viernes 18 hay dos fechas: Jóvenes Pordioseros toca a las 21 h en SIX Bar, y el Centro Cultural Raíces (Sarmiento 1810) hace su cierre de año con Undiezenresaca, tributo a Divididos, y Devanea, también a las 21 h. El sábado 19, Candombeatles (con Willy Pérez y Gustavo Suárez) y Fernando Suárez tocan a las 21 h en ILA (Muñoz 1479), con entrada libre y a la gorra.",
+      "Los horarios son los que informaron los artistas, las salas y la agenda de Que La Pases Lindo. Para las fechas sin hora, conviene confirmarla con cada sala. Todas las fechas están en nuestra agenda de recitales."
+    ],
+    fuentes: [
+      { nombre: "Que La Pases Lindo: recitales de diciembre 2026 en Buenos Aires", url: "https://entradas.quelapaseslindo.com.ar/recitales-diciembre-buenos-aires/" },
+      { nombre: "El Destape: Él Mató en C Art Media y la fecha de La Plata", url: "http://www.eldestapeweb.com/cultura/mato-policia-motorizado-hizo-delirar-c-art-media-colmado-clasicos-pogo-celebracion-especial-20261217153233" },
+      { nombre: "Instagram del Centro Cultural Raíces", url: "https://www.instagram.com/raices_centro_cultural/" },
+      { nombre: "Instagram de ILA", url: "https://www.instagram.com/ilaresto/" }
+    ]
+  },
+  {
+    id: "el-mato-c-art-media-diciembre-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-18",
+    titulo: "Él Mató en C Art Media: cómo estuvo el show con Un millón de euros completo",
+    placa: "Cómo estuvo",
+    placaDetalle: "Él Mató a un Policía Motorizado\nMartes 15 de diciembre · C Art Media\nUn millón de euros, completo\nSigue el sábado 19 en La Plata",
+    bajada: "Él Mató llenó C Art Media el martes 15 y tocó completo Un millón de euros, el EP de 2006, en un show de una hora y media.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Él Mató a un Policía Motorizado hizo el martes 15 de diciembre la primera de sus dos noches de cierre de año en C Art Media (Av. Corrientes 6271), con la sala llena. El miércoles 16 repitió en el mismo lugar. Según la crónica de El Destape, el show del martes duró alrededor de una hora y media.",
+      "La celebración especial fue Un millón de euros, el EP que la banda editó en 2006: lo tocaron completo, con las canciones intercaladas entre otros temas del repertorio. Abrieron con «Provincia de Buenos Aires» y pasaron por «Chica rutera», «Amigo piedra», «Un millón de euros», «El rey de la TV italiana» y «Vienen bajando», hasta cerrar el tramo del EP con «Lenguas de fuego en el cielo». También sonaron «Más o menos bien» y «El tesoro».",
+      "En las pantallas hubo formas geométricas, colores saturados e imágenes abstractas, mezcladas con tomas del escenario editadas en vivo, en la línea de la puesta que la banda usó en el Movistar Arena.",
+      "No es la primera vez que ese EP tiene su celebración: en 2016, por sus diez años, el programa #Fan de Radio Colmena publicó Chicas ruteras, un disco homenaje con versiones de Marina Fages & Poseidotica, Las Ligas Menores y Riel, entre otros.",
+      "El cierre de año sigue este sábado 19 a las 21 h en el Hipódromo de La Plata, dentro del ciclo Noches Capitales."
+    ],
+    fuentes: [
+      { nombre: "El Destape: Él Mató hizo delirar a un C Art Media colmado (17/12/2026)", url: "http://www.eldestapeweb.com/cultura/mato-policia-motorizado-hizo-delirar-c-art-media-colmado-clasicos-pogo-celebracion-especial-20261217153233" },
+      { nombre: "FM La Boca: Él Mató despide el año con dos noches en C Art Media", url: "https://fmlaboca.com.ar/el-mato-despide-el-ano-con-dos-noches-en-c-art-media/" },
+      { nombre: "Indie Hoy: el disco homenaje a Un millón de euros (2016)", url: "https://indiehoy.com/noticias/escucha-disco-homenaje-millon-euros-mato/" }
+    ]
+  },
+  {
+    id: "bestia-bebe-origen-del-nombre-curiosidad",
+    categoria: "Descubrir",
+    fecha: "2026-12-18",
+    titulo: "Bestia Bebé: quién inventó el nombre de la banda",
+    placa: "Curiosidad",
+    placaDetalle: "Bestia Bebé\nAntes fue Tom y la Bestia Bebé\nEl nombre lo armó Javier, de 107 Faunos\nEl domingo 20 tocan en C Art Media",
+    bajada: "El nombre de Bestia Bebé no lo eligió Tom Quintans: lo armó Javier, de 107 Faunos. Antes, el proyecto se llamaba Tom y la Bestia Bebé.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Antes de ser una banda, Bestia Bebé fue un proyecto de Tom Quintans, que durante años había sido baterista de Go-Neko!. Primero salió con el nombre Tom y la Bestia Bebé: según contó él mismo a Indie Hoy en 2014, con ese nombre tocó unas cuatro veces en dos años, casi siempre con amigos o con su hermano.",
+      "La combinación de las dos palabras tampoco fue idea suya. «La conjunción de esas dos palabras la inventó Javier de los 107 Faunos», explicó Tom en esa entrevista. Cuando quiso tener una banda de verdad, sacó su nombre del medio y quedó Bestia Bebé.",
+      "Antes de la banda, Quintans había hecho un disco solista casero, Fin de semana de muerte (2009), y un split con el guitarrista de Él Mató a un Policía Motorizado. El primer disco de Bestia Bebé, con el nombre de la banda como título, salió en junio de 2013 por Laptra, el colectivo que Tom manejaba junto a Chango, de Él Mató, y Gato, de 107 Faunos.",
+      "Bestia Bebé presenta Yendo Rápido a Ningún Lugar este domingo 20 de diciembre a las 19 h en C Art Media."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: entrevista a Bestia Bebé (9/4/2014)", url: "https://indiehoy.com/entrevistas/entrevista-a-bestia-bebe" },
+      { nombre: "Página/12, suplemento NO: Bestia Bebé (24/10/2013)", url: "https://www.pagina12.com.ar/diario/suplementos/no/12-6678-2013-10-24.html" }
+    ]
+  },
+  {
     id: "rodrigo-amarante-full-band-deseo-buenos-aires-2027",
     categoria: "Agenda",
     fecha: "2026-12-16",
@@ -1708,10 +1776,14 @@ const AGENDA = [
   { dia: "18/12", artista: "Saramalacara (La ejecución pública, cierre del Mataderos World Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "21 h" },
   { dia: "18/12", artista: "Jóvenes Pordioseros", lugar: "SIX Bar, San Miguel", hora: "21 h" },
   { dia: "18/12", artista: "Undiezenresaca (tributo a Divididos) + Devanea · cierre de año", lugar: "Centro Cultural Raíces, Sarmiento 1810, San Miguel", hora: "21 h" },
+  { dia: "18/12", artista: "Zoe Gotusso", lugar: "Teatro Coliseo, Retiro", hora: "A confirmar" },
+  { dia: "18/12", artista: "Los Totora", lugar: "Ciudad Cultural Konex, Abasto", hora: "A confirmar" },
   { dia: "19/12", artista: "Él Mató a un Policía Motorizado (Noches Capitales)", lugar: "Hipódromo de La Plata, La Plata", hora: "21 h" },
   { dia: "19/12", artista: "Hojas por el Barrio (presenta Aún que sea)", lugar: "Niceto Humboldt, Palermo", hora: "A confirmar · +18" },
   { dia: "19/12", artista: "Sara Hebe (presenta Negocionismo)", lugar: "Niceto Club, Palermo", hora: "20 h · +18" },
   { dia: "19/12", artista: "Candombeatles (Willy Pérez y Gustavo Suárez) + Fernando Suárez", lugar: "ILA, Muñoz 1479, San Miguel", hora: "21 h · gratis, a la gorra" },
+  { dia: "19/12", artista: "Camionero", lugar: "Microestadio de Ferro, Caballito", hora: "A confirmar" },
+  { dia: "19/12", artista: "Six Sex", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "19 h" },
   { dia: "25/12", artista: "Boom Boom Kid (show de Navidad)", lugar: "Groove, Av. Santa Fe 4389, Palermo", hora: "19 h · anticipadas $20.000" },
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
