@@ -1899,6 +1899,7 @@ const AGENDA = [
   { dia: "23/03/2027", artista: "U2 (también 25, 27 y 29 de marzo)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "26/03/2027", artista: "Rock en Baradero 2027 (26 y 27 de marzo; grilla a confirmar)", lugar: "Anfiteatro Municipal de Baradero, Baradero", hora: "A confirmar" },
   { dia: "01/04/2027", artista: "Jungle", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
+  { dia: "03/04/2027", artista: "Chuwi", lugar: "Niceto Club, Palermo", hora: "21 h · +18" },
   { dia: "04/04/2027", artista: "Pixies", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · desde $75.000" },
   { dia: "06/04/2027", artista: "Patrick Watson", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "06/04/2027", artista: "Trueno (TURR4ZO World Tour, segunda fecha)", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
