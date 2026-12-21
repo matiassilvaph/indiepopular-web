@@ -122,6 +122,28 @@ const NOTAS = [
     ]
   },
   {
+    id: "mar-del-pop-2027-brewhouse-puerto-mar-del-plata",
+    categoria: "Noticias",
+    fecha: "2026-12-21",
+    titulo: "Mar del Pop 2027 anunció su grilla: Wild Nothing, Boy With Apple, Buenos Vampiros y Leo García",
+    placa: "Mar del Pop 2027",
+    placaDetalle: "12 y 13 de febrero de 2027\nBrewhouse Puerto, Mar del Plata\nWild Nothing · Boy With Apple · Buenos Vampiros · Leo García\nEntradas: CultuTickets",
+    bajada: "Mar del Pop vuelve el 12 y 13 de febrero de 2027 a Brewhouse Puerto, en Mar del Plata, con Wild Nothing, Boy With Apple, Buenos Vampiros y Leo García.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Mar del Pop anunció la grilla de su edición 16, que se hace el viernes 12 y el sábado 13 de febrero de 2027 en Brewhouse Puerto, en Mar del Plata. Encabezan Wild Nothing y Boy With Apple, y la grilla todavía no está dividida por día.",
+      "Completan el lineup Buenos Vampiros, Carca, Miss Lupe, Marttein, Marchitorial, El Nota, Leo García, Juana Rozas, La Grecia, Loquero, Lisa María, Nina Suárez, Audioperú, Ze Pequeña, Este Verano No Fui A La Playa, Ubika, Pezcuis, Bautibit, Gilda Manson, Las Mala Chiken, Dinorah y María Torpe, más los sets de DJ Romina Lee y DJ Rorro.",
+      "Las entradas se venden por CultuTickets. La primera tanda se agotó y ya está a la venta la segunda. El domingo 14 hay un sideshow gratis en Club TRI para quienes tengan entrada del festival, con Tomates en Verano y dos bandas sorpresa.",
+      "El festival lo organizan Casa del Puente Discos y Brewhouse Puerto. Antes de Mar del Plata, Wild Nothing, Boy With Apple y Este Verano No Fui A La Playa tocan juntos el jueves 11 de febrero en Niceto Club."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: Mar del Pop 2027 anuncia su lineup", url: "https://indiehoy.com/recitales/mar-del-pop-2027-anuncia-su-lineup/" },
+      { nombre: "La Capital de Mar del Plata: Mar del Pop 2027", url: "https://www.lacapitalmdp.com/invitados-internacionales-figuras-nacionales-y-referentes-locales-en-mar-del-pop-2027/" },
+      { nombre: "CultuTickets", url: "https://cultutickets.com/MARDELPOP-2027-EARLY-BIRD/" }
+    ]
+  },
+  {
     id: "lanzamientos-de-la-semana-21-diciembre-2026",
     categoria: "Noticias",
     fecha: "2026-12-21",
@@ -498,13 +520,14 @@ const NOTAS = [
     autor: "Indie Popular",
     cuerpo: [
       "Wild Nothing, el proyecto de Jack Tatum, toca el jueves 11 de febrero de 2027 en Niceto Club, en Palermo. Abren Boy With Apple y Este Verano No Fui A La Playa. Las entradas ya están a la venta por Venti y el show es para mayores de 18. Los precios todavía no se informaron.",
-      "Dos días después, el sábado 13 de febrero, tiene fecha en Brewhouse Puerto, en Mar del Plata, según la agenda de su agencia de booking, Ground Control Touring.",
+      "Dos días después, el sábado 13 de febrero, tiene fecha en Brewhouse Puerto, en Mar del Plata, según la agenda de su agencia de booking, Ground Control Touring. Es parte de Mar del Pop 2027, el festival que se hace el 12 y 13 de febrero en ese lugar.",
       "Las fechas argentinas son parte de una gira por Latinoamérica que arranca el 7 de febrero en Ciudad de México y sigue por Lima (10 de febrero), Santiago de Chile (16) y São Paulo (18)."
     ],
     fuentes: [
       { nombre: "Ground Control Touring", url: "https://groundcontroltouring.com/artists/wild-nothing" },
       { nombre: "Indie Hoy", url: "https://indiehoy.com/recitales/wild-nothing-en-argentina-fecha-lugar-y-entradas/" },
       { nombre: "No Son Horas", url: "https://nosonhoras.com.ar/wild-nothing-buenos-aires-boy-with-apple-2027/" },
+      { nombre: "La Capital de Mar del Plata: Mar del Pop 2027", url: "https://www.lacapitalmdp.com/invitados-internacionales-figuras-nacionales-y-referentes-locales-en-mar-del-pop-2027/" },
       { nombre: "Lo Que Va", url: "https://loqueva.com/wild-nothing-boy-with-apple-y-este-verano-no-fui-a-la-playa-se-presentan-en-febrero-en-niceto-club/" }
     ]
   },
@@ -1876,7 +1899,9 @@ const AGENDA = [
   { dia: "06/02/2027", artista: "María Becerra (también 7 de febrero)", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
   { dia: "06/02/2027", artista: "Cosquín Rock 2027 (6 y 7 de febrero)", lugar: "Aeródromo de Santa María de Punilla, Córdoba", hora: "A confirmar" },
   { dia: "11/02/2027", artista: "Wild Nothing + Boy With Apple + Este Verano No Fui A La Playa", lugar: "Niceto Club, Palermo", hora: "A confirmar · +18" },
-  { dia: "13/02/2027", artista: "Wild Nothing", lugar: "Brewhouse Puerto, Mar del Plata", hora: "A confirmar" },
+  { dia: "12/02/2027", artista: "Mar del Pop 2027 · día 1 (grilla por día a confirmar)", lugar: "Brewhouse Puerto, Mar del Plata", hora: "A confirmar" },
+  { dia: "13/02/2027", artista: "Mar del Pop 2027 · día 2, con Wild Nothing", lugar: "Brewhouse Puerto, Mar del Plata", hora: "A confirmar" },
+  { dia: "14/02/2027", artista: "Mar del Pop sideshow: Tomates en Verano + dos bandas sorpresa (gratis con entrada del festival)", lugar: "Club TRI, Mar del Plata", hora: "A confirmar" },
   { dia: "19/02/2027", artista: "Chelsea Wolfe (The Dark - Latin America Tour 2027)", lugar: "Teatro Vorterix, Colegiales", hora: "A confirmar" },
   { dia: "19/02/2027", artista: "Perras on the Beach", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "25/02/2027", artista: "Foo Fighters", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
