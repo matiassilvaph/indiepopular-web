@@ -122,6 +122,78 @@ const NOTAS = [
     ]
   },
   {
+    id: "lanzamientos-de-la-semana-21-diciembre-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-21",
+    titulo: "Lanzamientos de la semana: Phoebe Bridgers, Koino Yokan, Nenagenix y Zenón Pereyra",
+    placa: "Lanzamientos",
+    placaDetalle: "Phoebe Bridgers · Lost Demos\nKoino Yokan · Todo está pasando ahora\nNenagenix · Correr con tijeras\nZenón Pereyra · Me hago cargo\nLa Chancha Muda · A la luz del candil",
+    bajada: "Los discos y canciones de la semana: las demos de Phoebe Bridgers, el cuarto disco de Koino Yokan y la vuelta de Nenagenix.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Phoebe Bridgers, Lost Demos. El miércoles 16 subió a las plataformas 47 grabaciones (unos 57 minutos) con versiones tempranas, descartes y arreglos alternativos de las canciones de Lost Weekend, su tercer disco solista. Las demos aparecieron primero en pendrives que el público encontró en su show del 10 de diciembre en Berlín, en una gira en la que los teléfonos quedan guardados en bolsas cerradas.",
+      "Koino Yokan, Todo está pasando ahora. Es su cuarto disco de estudio: un trabajo de pop con influencias del rock de los setenta y los ochenta, con varias colaboraciones.",
+      "Nenagenix, «Correr con tijeras». La banda volvió con su primera canción nueva en tres años: un tema de casi seis minutos, con un sonido más abierto que el de sus discos anteriores.",
+      "Zenón Pereyra, «Me hago cargo». Es el segundo adelanto de su cuarto disco, que sale en 2027: rock con ecos de los dos mil.",
+      "La Chancha Muda, A la luz del candil. Un disco en vivo y acústico que repasa canciones de toda su carrera, grabado en shows de julio y octubre de 2026.",
+      "Y lo que viene: el viernes 25, a las 19, Devanea estrena IVISCERAL, su cuarto disco, en su canal de YouTube."
+    ],
+    fuentes: [
+      { nombre: "NME: Phoebe Bridgers publica oficialmente Lost Demos", url: "https://www.nme.com/news/music/phoebe-bridgers-officially-releases-lost-demos-3979051" },
+      { nombre: "El Destape: los lanzamientos musicales de la semana (18/12/2026)", url: "http://www.eldestapeweb.com/cultura/zenon-pereyra-koino-yokan-lanzamientos-musicales-escuchar-esta-semana-20261218090036" },
+      { nombre: "Instagram de Devanea", url: "https://www.instagram.com/devaneaoficial/" }
+    ]
+  },
+  {
+    id: "el-mato-hipodromo-la-plata-noches-capitales-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-21",
+    titulo: "Él Mató en el Hipódromo de La Plata: cómo estuvo el cierre de Noches Capitales",
+    placa: "Cómo estuvo",
+    placaDetalle: "Él Mató a un Policía Motorizado\nSábado 19 de diciembre · Hipódromo de La Plata\n25 canciones\nCierre de Noches Capitales 2026",
+    bajada: "Él Mató cerró el año y el ciclo Noches Capitales en el Hipódromo de La Plata, con 25 canciones y dos temas navideños en la lista.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Él Mató a un Policía Motorizado tocó el sábado 19 de diciembre en el Hipódromo de La Plata (44 y 115), en su ciudad. Fue su último show del año y la décima y última fecha de Noches Capitales 2026. Abrieron Mora y los Metegoles y Kid Marki.",
+      "Según la lista que publicó Vive La Plata, tocaron 25 canciones. Arrancaron con «Provincia de Buenos Aires» y «Chica rutera» y, como en C Art Media, repasaron el EP Un millón de euros: «Amigo piedra», «Un millón de euros», «El rey de la TV» y «Vienen bajando».",
+      "La fecha navideña se notó en la lista: sonaron «Navidad de reserva», del EP de 2005, y «El héroe de la Navidad». También pasaron «La cobra», «La noche eterna», «Diamante roto», «Más o menos bien», «Terrorismo», «Medalla de oro», «Sábado», «El tesoro», «Yoni B», «Excalibur», «El mundo extraño», «Ahora imagino», «Lenguas de fuego» y «El magnetismo».",
+      "El cierre fue con «Fuego», «Chica de oro» y «Mi próximo movimiento». Con La Plata, la banda terminó una serie de tres shows de fin de año que empezó el 15 y el 16 en C Art Media."
+    ],
+    fuentes: [
+      { nombre: "Vive La Plata: Él Mató cerró Noches Capitales 2026 en el Hipódromo (20/12/2026)", url: "https://vivelaplata.com.ar/el-mato-a-un-policia-motorizado-cerro-noches-capitales-2026-con-un-show-en-el-hipodromo-de-la-plata/" },
+      { nombre: "El Día: Él Mató le pone el broche final a Noches Capitales 2026", url: "https://www.eldia.com/espectaculos/el-mato-a-un-policia-motorizado-le-pone-el-broche-final-a-noches-capitales-2026-espectaculos_1797627644" }
+    ]
+  },
+  {
+    id: "discos-argentinos-que-cumplieron-20-anos-en-2026",
+    categoria: "Descubrir",
+    fecha: "2026-12-21",
+    titulo: "Cuatro discos argentinos que cumplieron 20 años en 2026",
+    placa: "20 años",
+    placaDetalle: "Gustavo Cerati · Ahí vamos\nLos Natas · El hombre montaña\nÉl Mató · Un millón de euros\nLa Renga · Truenotierra",
+    bajada: "Cerati, Los Natas, Él Mató y La Renga: cuatro discos de 2006 que llegaron a los 20 años este año.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Gustavo Cerati, Ahí vamos (4 de abril de 2006). Lo produjo con Tweety González, lo grabó en Buenos Aires a fines de 2005 y marcó su vuelta a las guitarras. Ganó el Latin Grammy al mejor álbum vocal de rock solista, y «Crimen» se llevó el de mejor canción de rock. El título sale de una frase que Cerati repetía durante las sesiones. Para los 20 años tuvo una reedición remasterizada.",
+      "Los Natas, El hombre montaña (8 de agosto de 2006). La banda lo grabó y mezcló en Abasto Studio, con la producción de Billy Anderson, y lo editó Small Stone. Tiene once temas, entre ellos «El bolsero», «Humo negro del Vaticano» y «El ciervo».",
+      "Él Mató a un Policía Motorizado, Un millón de euros (2006). Es el EP del medio de la trilogía que la banda armó entre 2005 y 2008, con «Chica rutera», «Amigo piedra», «El rey de la TV italiana» y «Lenguas de fuego en el cielo». En diciembre lo tocaron completo en C Art Media, y en 2016 tuvo su disco homenaje, Chicas ruteras.",
+      "La Renga, Truenotierra (diciembre de 2006). Un disco doble que la banda editó con su propio sello, La Renga Discos, con canciones como «Ruta 40», «El monstruo que crece», «Montaña roja» y «Neuronas abrazadas»."
+    ],
+    fuentes: [
+      { nombre: "Wikipedia: Ahí vamos", url: "https://en.wikipedia.org/wiki/Ah%C3%AD_vamos" },
+      { nombre: "La Tercera: los 20 años de Ahí vamos se celebran con reedición", url: "https://www.latercera.com/culto/noticia/gustavo-cerati-y-el-regreso-a-las-guitarras-los-20-anos-de-ahi-vamos-se-celebran-con-reedicion/" },
+      { nombre: "Small Stone (Bandcamp): El hombre montaña", url: "https://smallstone.bandcamp.com/album/el-hombre-montana" },
+      { nombre: "Wikipedia: Los Natas", url: "https://en.wikipedia.org/wiki/Los_Natas" },
+      { nombre: "Wikipedia: Él Mató a un Policía Motorizado", url: "https://en.wikipedia.org/wiki/%C3%89l_Mat%C3%B3_a_un_Polic%C3%ADa_Motorizado" },
+      { nombre: "Capital 24: la trilogía de EP de Él Mató", url: "https://capital24.com.ar/contenido/16483/el-mato-vuelve-a-casa-y-el-ultimo-coro-es-platense" },
+      { nombre: "Rock.com.ar: Truenotierra", url: "https://rock.com.ar/discos/truenotierra-la-renga/" },
+      { nombre: "Discogs: Truenotierra (La Renga Discos, 2006)", url: "https://www.discogs.com/release/4390318-La-Renga-Truenotierra" }
+    ]
+  },
+  {
     id: "agenda-fin-de-semana-18-19-20-diciembre-2026",
     categoria: "Agenda",
     fecha: "2026-12-18",
