@@ -132,7 +132,7 @@ const NOTAS = [
     imagen: "",
     autor: "Indie Popular",
     cuerpo: [
-      "Mar del Pop anunció la grilla de su edición 16, que se hace el viernes 12 y el sábado 13 de febrero de 2027 en Brewhouse Puerto, en Mar del Plata. Encabezan Wild Nothing y Boy With Apple, y la grilla todavía no está dividida por día.",
+      "Mar del Pop anunció la grilla de su edición 16, que se hace el viernes 12 y el sábado 13 de febrero de 2027 en Brewhouse Puerto, en Mar del Plata. Los invitados internacionales son Wild Nothing y Boy With Apple. La grilla todavía no está dividida por día.",
       "Completan el lineup Buenos Vampiros, Carca, Miss Lupe, Marttein, Marchitorial, El Nota, Leo García, Juana Rozas, La Grecia, Loquero, Lisa María, Nina Suárez, Audioperú, Ze Pequeña, Este Verano No Fui A La Playa, Ubika, Pezcuis, Bautibit, Gilda Manson, Las Mala Chiken, Dinorah y María Torpe, más los sets de DJ Romina Lee y DJ Rorro.",
       "Las entradas se venden por CultuTickets. La primera tanda se agotó y ya está a la venta la segunda. El domingo 14 hay un sideshow gratis en Club TRI para quienes tengan entrada del festival, con Tomates en Verano y dos bandas sorpresa.",
       "El festival lo organizan Casa del Puente Discos y Brewhouse Puerto. Antes de Mar del Plata, Wild Nothing, Boy With Apple y Este Verano No Fui A La Playa tocan juntos el jueves 11 de febrero en Niceto Club."
