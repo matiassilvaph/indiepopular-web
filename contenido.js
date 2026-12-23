@@ -44,6 +44,29 @@ const NOTAS = [
     ]
   },
   {
+    id: "bestia-bebe-c-art-media-diciembre-2026-como-estuvo",
+    categoria: "Noticias",
+    fecha: "2026-12-23",
+    titulo: "Bestia Bebé cerró el año en C Art Media: «Tremenda noche inmortal»",
+    placa: "Bestia Bebé",
+    placaDetalle: "Domingo 20 de diciembre · C Art Media\nPresentación de Yendo rápido a ningún lugar\nCinco invitados en el escenario\n«Tremenda noche inmortal»",
+    bajada: "La banda presentó Yendo rápido a ningún lugar el domingo 20 en C Art Media y subió a cinco invitados al escenario.",
+    imagen: "img/noticias/bestia-bebe-c-art-media-diciembre-2026-vivo.jpg",
+    credito: "Bestia Bebé en C Art Media, 20/12/2026. Foto: Instagram de Bestia Bebé.",
+    encuadre: "center 20%",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Bestia Bebé despidió 2026 el domingo 20 de diciembre en C Art Media, en Chacarita, con la presentación de Yendo rápido a ningún lugar, su sexto disco.",
+      "«Tremenda noche inmortal el domingo pasado en el C!», escribió la banda en sus redes al compartir las fotos del show. «Muchas gracias por venir y enloquecer junto a la Bestia Bebé».",
+      "En la misma publicación agradeció a los invitados que subieron a tocar con ellos: @bouivilche, @floatincoffin, @ninasuarezb, @nicolandaok y @el_gran_simulador.",
+      "Las fotos que acompañan esta nota son de la cuenta oficial de la banda."
+    ],
+    fuentes: [
+      { nombre: "Instagram de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" },
+      { nombre: "No Son Horas: Bestia Bebé lleva Yendo Rápido a Ningún Lugar a C Art Media", url: "https://nosonhoras.com.ar/bestia-bebe-c-art-media-diciembre-2026/" }
+    ]
+  },
+  {
     id: "tobogan-andaluz-viaje-de-luz-completo-la-plata-caba-2026",
     categoria: "Noticias",
     fecha: "2026-12-16",
@@ -777,7 +800,7 @@ const NOTAS = [
     autor: "Indie Popular",
     cuerpo: [
       "Rock en Baradero confirmó su 12.ª edición: será el viernes 26 y el sábado 27 de marzo de 2027, el fin de semana largo de Semana Santa, en el Anfiteatro Municipal de Baradero, en la provincia de Buenos Aires. La preventa empezó hoy, viernes 11 de diciembre, a las 12, por Passline, con cupo limitado.",
-      "Actualización del 23 de diciembre: el festival anunció la grilla completa. Tocan No Te Va Gustar, Molotov, Las Pastillas del Abuelo, Attaque 77, Rata Blanca, Guasones, El Plan de la Mariposa, Turf, Kapanga, Autos Robados, 2 Minutos, Natas, Eruca Sativa, CTM (Claudio Tano Marciello), La H No Murió, Camionero, Bersuit Vergarabat, Cielo Razzo, Los Pérez García, Silvestre y La Naranja, BB Asul, Koino Yokan, Winona Riders, Ryan, La Cumparsita 72, La Mono, La Grecia, Ilan Amores, Under Rail y Nuestro Romance. Todavía no se informó qué bandas tocan cada día. La venta general ya está abierta por Passline.",
+      "Actualización del 23 de diciembre: el festival anunció la grilla completa. Tocan No Te Va Gustar, Molotov, Las Pastillas del Abuelo, Attaque 77, Rata Blanca, Guasones, El Plan de la Mariposa, Turf, Kapanga, Autos Robados, 2 Minutos, Natas, Eruca Sativa, CTM (Claudio Tano Marciello), La H No Murió, Camionero, Bersuit Vergarabat, Cielo Razzo, Los Pérez García, Silvestre y La Naranja, BB Asul, Koino Yokan, Winona Riders, Ryan, La Cumparsita 72, La Mono, La Grecia, Ilan Amores, Under Rail y Nuestro Romance. Todavía no se informó qué bandas tocan cada día. La venta general ya está abierta por Passline y, según el flyer oficial, el festival se transmite por Disney+.",
       "La organización anticipó más de 30 bandas en dos días, sin escenarios simultáneos. La preventa se puede pagar con todos los medios de pago y tiene una promoción de 12 cuotas sin interés de $20.000 con Banco Provincia. Todavía no se informó el precio de la entrada general.",
       "En la edición 2026 tocaron, entre otros, Babasónicos, La Vela Puerca, Rata Blanca, Las Pelotas, Él Mató a un Policía Motorizado, Peces Raros, Catupecu Machu y Marilina Bertoldi. Según Billboard Argentina y MDZ, fueron más de 25.000 personas y las entradas se agotaron."
     ],
