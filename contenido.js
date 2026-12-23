@@ -122,6 +122,70 @@ const NOTAS = [
     ]
   },
   {
+    id: "rolling-stone-argentina-10-mejores-discos-argentinos-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-23",
+    titulo: "Rolling Stone Argentina eligió los 10 mejores discos argentinos de 2026",
+    placa: "Lo mejor de 2026",
+    placaDetalle: "Rolling Stone Argentina\n1. BOM · 2. Trueno · 3. Dillom\n4. Feli Colina · 5. Camionero\nUsted Señalemelo, 7.º",
+    bajada: "BOM, de Lali y Miranda!, encabeza la lista. Trueno, Dillom, Feli Colina y Camionero completan los cinco primeros puestos.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Rolling Stone Argentina publicó el 18 de diciembre su lista de los 10 mejores discos argentinos de 2026. El primer puesto es para BOM, el disco que Lali y Miranda! grabaron juntos: nació como EP y terminó con diez canciones de electro-pop con house y synth-pop.",
+      "Segundo quedó TURR4ZO, el cuarto álbum de Trueno, que a principios de mes también había entrado en la lista de los 100 mejores discos del año de Rolling Stone de Estados Unidos. Tercero, La nueva violencia, de Dillom, y cuarto, La otra mejilla, de Feli Colina, producido junto a Nan Q.",
+      "En el quinto puesto está Pruebas de contacto, el tercer disco de Camionero. Más abajo aparecen Hijo del país, de Broke Carrey (6.º); Términos & condiciones, de Usted Señalemelo (7.º); Ictus, de Orión XL (8.º); La favorita de Dios, de Zé Pequeña (9.º), y la edición en vinilo de En vivo Tandil 2016, del Indio Solari y los Fundamentalistas del Aire Acondicionado (10.º).",
+      "Camionero tocó el sábado 19 en Ferro, y Usted Señalemelo será uno de los teloneros de Foo Fighters en River, el 25 de febrero."
+    ],
+    fuentes: [
+      { nombre: "Rolling Stone Argentina: los 10 mejores discos argentinos de 2026 (18/12/2026)", url: "https://es.rollingstone.com/arg-los-10-mejores-discos-argentinos-de-2026/" }
+    ]
+  },
+  {
+    id: "run-the-jewels-3-cumple-10-anos-efemeride",
+    categoria: "Descubrir",
+    fecha: "2026-12-23",
+    titulo: "Run the Jewels 3 cumple 10 años: el disco que llegó tres semanas antes, en Nochebuena",
+    placa: "Efeméride",
+    placaDetalle: "Run the Jewels 3\n24 de diciembre de 2016\nDescarga gratis, tres semanas antes\n10 años",
+    bajada: "El 24 de diciembre de 2016, Killer Mike y El-P liberaron gratis RTJ3 en su web. La fecha anunciada era el 13 de enero de 2017.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "El 24 de diciembre de 2016, a la noche, Run the Jewels subió su tercer disco a su página web como descarga gratuita. La salida estaba anunciada para el 13 de enero de 2017: el dúo de Killer Mike y El-P lo adelantó tres semanas y lo dejó como regalo de Navidad. La edición en CD y vinilo salió en la fecha original.",
+      "El disco tiene 14 canciones, todas producidas por El-P, y lo editaron ellos mismos, a través de su sello Run the Jewels, Inc. con RBC Records. Antes habían salido tres adelantos: «Talk to Me», «2100», con Boots, y «Legend Has It».",
+      "Entre los invitados están Danny Brown, Trina, Joi, Tunde Adebimpe, de TV on the Radio, y el saxofonista Kamasi Washington. Zack de la Rocha, de Rage Against the Machine, canta en «Kill Your Masters», aunque no figura en los créditos.",
+      "En Estados Unidos, RTJ3 llegó al puesto 13 del Billboard 200 y al primero de la lista de álbumes de R&B y hip-hop."
+    ],
+    fuentes: [
+      { nombre: "Wikipedia: Run the Jewels 3", url: "https://en.wikipedia.org/wiki/Run_the_Jewels_3" },
+      { nombre: "The Line of Best Fit: Run the Jewels drop RTJ3 three weeks early (25/12/2016)", url: "https://thelineofbestfit.com/news/latest-news/its-a-christmas-miracle-run-the-jewels-drop-rtj3-three-weeks-early" },
+      { nombre: "Hypebeast: Run the Jewels releasing RTJ3 early (12/2016)", url: "https://hypebeast.com/2016/12/run-the-jewels-rtj3" }
+    ]
+  },
+  {
+    id: "las-sombras-cosas-que-no-sabias",
+    categoria: "Descubrir",
+    fecha: "2026-12-23",
+    titulo: "Cinco cosas que no sabías de Las Sombras",
+    placa: "Cosas que no sabías",
+    placaDetalle: "Las Sombras\nDe La Pampa a Buenos Aires\nCrudo, grabado en vivo con Mario Breuer\nTocaron un disco antes de que saliera",
+    bajada: "De La Pampa a la lista de Rolling Stone de EE. UU.: un disco grabado en vivo con Mario Breuer y otro que tocaron en Niceto antes de editarlo.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "1. Son de La Pampa. Manuel Fernández Pérez, Julián «Lulo» Pico, Mauro López y Nicolás Lippoli armaron la banda allá y después se instalaron en Buenos Aires. Ellos mismos dicen que la energía en el escenario es lo que los define como pampeanos.",
+      "2. Su segundo disco se grabó en vivo. Crudo (2018) se registró tocando juntos en el estudio, con Mario Breuer como productor. Breuer los había visto en el festival Music Wins, y el consejo que les dejó fue «fomentar la autocrítica».",
+      "3. Tocaron un disco entero antes de que existiera. En 2019 presentaron en vivo las canciones de El club de los nostálgicos en Niceto, cuando el disco todavía no había salido. Ese show se subió a YouTube durante la pandemia, y el disco, demorado por la segunda cuarentena, salió en 2022 con producción de Norman McLoughlin.",
+      "4. En cuarentena grababan todos los sábados, con la meta de tener un demo nuevo por semana. En esos meses también filmaron un mediometraje, El precio de la canción, en Niceto y en Exiles Records.",
+      "5. Rolling Stone de Estados Unidos los llamó «la nueva vanguardia del rock argentino». La banda contó que el título la tomó por sorpresa. En marzo de 2027 tocan en Lollapalooza Argentina, el viernes 12."
+    ],
+    fuentes: [
+      { nombre: "Rolling Stone (EE. UU.): Las Sombras Are the New Vanguard of Argentine Rock", url: "https://www.rollingstone.com/music/music-features/las-sombras-argentina-interview-1109499/" },
+      { nombre: "Indie Hoy: entrevista a Las Sombras (9/8/2022)", url: "https://indiehoy.com/entrevistas/las-sombras-nuestra-energia-arriba-del-escenario-es-lo-que-nos-define-como-pampeanos" }
+    ]
+  },
+  {
     id: "mar-del-pop-2027-brewhouse-puerto-mar-del-plata",
     categoria: "Noticias",
     fecha: "2026-12-21",
@@ -1898,6 +1962,7 @@ const AGENDA = [
   { dia: "05/02/2027", artista: "Jack Johnson", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "06/02/2027", artista: "María Becerra (también 7 de febrero)", lugar: "Movistar Arena, Villa Crespo", hora: "21 h" },
   { dia: "06/02/2027", artista: "Cosquín Rock 2027 (6 y 7 de febrero)", lugar: "Aeródromo de Santa María de Punilla, Córdoba", hora: "A confirmar" },
+  { dia: "10/02/2027", artista: "Lebanon Hanover", lugar: "El Teatrito, CABA", hora: "A confirmar" },
   { dia: "11/02/2027", artista: "Wild Nothing + Boy With Apple + Este Verano No Fui A La Playa", lugar: "Niceto Club, Palermo", hora: "A confirmar · +18" },
   { dia: "12/02/2027", artista: "Mar del Pop 2027 · día 1 (grilla por día a confirmar)", lugar: "Brewhouse Puerto, Mar del Plata", hora: "A confirmar" },
   { dia: "13/02/2027", artista: "Mar del Pop 2027 · día 2, con Wild Nothing", lugar: "Brewhouse Puerto, Mar del Plata", hora: "A confirmar" },
@@ -1907,6 +1972,7 @@ const AGENDA = [
   { dia: "25/02/2027", artista: "Foo Fighters", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
   { dia: "26/02/2027", artista: "LP (All Is Not Lost Tour)", lugar: "Estadio Obras Sanitarias, Núñez", hora: "A confirmar" },
   { dia: "03/03/2027", artista: "Placebo", lugar: "Estadio Malvinas Argentinas, Paternal", hora: "A confirmar" },
+  { dia: "03/03/2027", artista: "Cannons", lugar: "Ciudad Cultural Konex, CABA", hora: "A confirmar" },
   { dia: "04/03/2027", artista: "Cabaret Voltaire", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
   { dia: "04/03/2027", artista: "Juana Molina (repasa DOGA; también 5 de marzo)", lugar: "La Trastienda, San Telmo", hora: "21 h" },
   { dia: "10/03/2027", artista: "Mind Enterprises (sideshow de Lollapalooza)", lugar: "Niceto Club, Palermo", hora: "A confirmar" },
