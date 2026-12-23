@@ -769,21 +769,24 @@ const NOTAS = [
     id: "rock-en-baradero-2027-fechas-preventa",
     categoria: "Noticias",
     fecha: "2026-12-11",
-    titulo: "Rock en Baradero 2027: el festival vuelve el 26 y 27 de marzo y ya abrió la preventa",
+    titulo: "Rock en Baradero 2027: grilla con No Te Va Gustar, Molotov, Attaque 77 y Eruca Sativa",
     placa: "Rock en Baradero 2027",
-    placaDetalle: "Viernes 26 y sábado 27 de marzo de 2027\nAnfiteatro Municipal de Baradero\nMás de 30 bandas · grilla a confirmar\nPreventa: Passline",
-    bajada: "La 12.ª edición de Rock en Baradero será el 26 y 27 de marzo de 2027 en el Anfiteatro Municipal. La preventa abrió hoy por Passline; la grilla, más adelante.",
+    placaDetalle: "Viernes 26 y sábado 27 de marzo de 2027\nAnfiteatro Municipal de Baradero\nNo Te Va Gustar · Molotov · Attaque 77 · Rata Blanca\nEntradas: Passline",
+    bajada: "Rock en Baradero anunció la grilla de su edición 2027, el 26 y 27 de marzo en el Anfiteatro Municipal: No Te Va Gustar, Molotov, Attaque 77 y más.",
     imagen: "",
     autor: "Indie Popular",
     cuerpo: [
       "Rock en Baradero confirmó su 12.ª edición: será el viernes 26 y el sábado 27 de marzo de 2027, el fin de semana largo de Semana Santa, en el Anfiteatro Municipal de Baradero, en la provincia de Buenos Aires. La preventa empezó hoy, viernes 11 de diciembre, a las 12, por Passline, con cupo limitado.",
-      "La organización anticipó más de 30 bandas en dos días, sin escenarios simultáneos, y dijo que la grilla se anunciará más adelante. La preventa se puede pagar con todos los medios de pago y tiene una promoción de 12 cuotas sin interés de $20.000 con Banco Provincia. Todavía no se informó el precio de la entrada general.",
+      "Actualización del 23 de diciembre: el festival anunció la grilla completa. Tocan No Te Va Gustar, Molotov, Las Pastillas del Abuelo, Attaque 77, Rata Blanca, Guasones, El Plan de la Mariposa, Turf, Kapanga, Autos Robados, 2 Minutos, Natas, Eruca Sativa, CTM (Claudio Tano Marciello), La H No Murió, Camionero, Bersuit Vergarabat, Cielo Razzo, Los Pérez García, Silvestre y La Naranja, BB Asul, Koino Yokan, Winona Riders, Ryan, La Cumparsita 72, La Mono, La Grecia, Ilan Amores, Under Rail y Nuestro Romance. Todavía no se informó qué bandas tocan cada día. La venta general ya está abierta por Passline.",
+      "La organización anticipó más de 30 bandas en dos días, sin escenarios simultáneos. La preventa se puede pagar con todos los medios de pago y tiene una promoción de 12 cuotas sin interés de $20.000 con Banco Provincia. Todavía no se informó el precio de la entrada general.",
       "En la edición 2026 tocaron, entre otros, Babasónicos, La Vela Puerca, Rata Blanca, Las Pelotas, Él Mató a un Policía Motorizado, Peces Raros, Catupecu Machu y Marilina Bertoldi. Según Billboard Argentina y MDZ, fueron más de 25.000 personas y las entradas se agotaron."
     ],
     fuentes: [
       { nombre: "Billboard Argentina", url: "https://billboard.ar/shows/rock-en-baradero-confirmo-su-edicion-2027-26-y-27-de-marzo/" },
       { nombre: "MDZ", url: "https://www.mdzol.com/mdz-show/2026/12/11/rock-en-baradero-confirmo-su-edicion-2027-fechas-precios-y-como-conseguir-las-entradas-2001588.html" },
-      { nombre: "Ámbito", url: "https://www.ambito.com/espectaculos/rock-baradero-anuncia-su-edicion-2027-como-y-donde-comprar-las-entradas-el-festival-n6354902" }
+      { nombre: "Ámbito", url: "https://www.ambito.com/espectaculos/rock-baradero-anuncia-su-edicion-2027-como-y-donde-comprar-las-entradas-el-festival-n6354902" },
+      { nombre: "Rock en Baradero (comunicado vía CZ Comunicación): line up 2027", url: "https://czcomunicacion.com/comunicados/rock-en-baradero-confirma-el-line-up-2027" },
+      { nombre: "Indie Hoy: Rock en Baradero 2027 anuncia su lineup", url: "https://indiehoy.com/recitales/rock-en-baradero-2027-anuncia-su-lineup-molotov-eruca-sativa-winona-riders-camionero-y-mas/" }
     ]
   },
   {
@@ -1988,7 +1991,7 @@ const AGENDA = [
   { dia: "16/03/2027", artista: "Gang of Four", lugar: "Uniclub, Almagro", hora: "A confirmar" },
   { dia: "23/03/2027", artista: "Kasabian", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "23/03/2027", artista: "U2 (también 25, 27 y 29 de marzo)", lugar: "Estadio River Plate, Núñez", hora: "A confirmar" },
-  { dia: "26/03/2027", artista: "Rock en Baradero 2027 (26 y 27 de marzo; grilla a confirmar)", lugar: "Anfiteatro Municipal de Baradero, Baradero", hora: "A confirmar" },
+  { dia: "26/03/2027", artista: "Rock en Baradero 2027 (26 y 27 de marzo): No Te Va Gustar, Molotov, Attaque 77, Rata Blanca, Eruca Sativa y más", lugar: "Anfiteatro Municipal de Baradero, Baradero", hora: "A confirmar" },
   { dia: "01/04/2027", artista: "Jungle", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
   { dia: "03/04/2027", artista: "Chuwi", lugar: "Niceto Club, Palermo", hora: "21 h · +18" },
   { dia: "04/04/2027", artista: "Pixies", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar · desde $75.000" },
