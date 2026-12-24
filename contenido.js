@@ -47,7 +47,7 @@ const NOTAS = [
     id: "bestia-bebe-c-art-media-diciembre-2026-como-estuvo",
     categoria: "Noticias",
     fecha: "2026-12-23",
-    titulo: "Bestia Bebé cerró el año en C Art Media: «Tremenda noche inmortal»",
+    titulo: "Bestia Bebé presentó Yendo rápido a ningún lugar en C Art Media: «Tremenda noche inmortal»",
     placa: "Bestia Bebé",
     placaDetalle: "Domingo 20 de diciembre · C Art Media\nPresentación de Yendo rápido a ningún lugar\nCinco invitados en el escenario\n«Tremenda noche inmortal»",
     bajada: "La banda presentó Yendo rápido a ningún lugar el domingo 20 en C Art Media y subió a cinco invitados al escenario.",
@@ -56,7 +56,7 @@ const NOTAS = [
     encuadre: "center 20%",
     autor: "Indie Popular",
     cuerpo: [
-      "Bestia Bebé despidió 2026 el domingo 20 de diciembre en C Art Media, en Chacarita, con la presentación de Yendo rápido a ningún lugar, su sexto disco.",
+      "Bestia Bebé tocó el domingo 20 de diciembre en C Art Media, en Chacarita, donde presentó Yendo rápido a ningún lugar, su sexto disco. El sábado 26 vuelve a tocar en Matienzo, en un festival para ayudar a su amigo Mariano Neko.",
       "«Tremenda noche inmortal el domingo pasado en el C!», escribió la banda en sus redes al compartir las fotos del show. «Muchas gracias por venir y enloquecer junto a la Bestia Bebé».",
       "En la misma publicación agradeció a los invitados que subieron a tocar con ellos: @bouivilche, @floatincoffin, @ninasuarezb, @nicolandaok y @el_gran_simulador.",
       "Las fotos que acompañan esta nota son de la cuenta oficial de la banda."
