@@ -1976,6 +1976,7 @@ const AGENDA = [
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
   { dia: "26/12", artista: "Barbi Recanati", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "26/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "Pura Vida, La Plata", hora: "A confirmar · últimas entradas, por MD a la banda" },
+  { dia: "26/12", artista: "Los Peligros + Japón + Christian Vaca (musicaliza La Amistad Sonora)", lugar: "San Miguel (dirección por mensaje)", hora: "21 h · entrada $5.000" },
   { dia: "30/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "La Tangente, CABA", hora: "A confirmar · show 1 agotado, show 2 a la venta" },
   { dia: "07/01/2027", artista: "Camping Bariloche 2027: Dillom, Juana Rozas, Broke Carrey, Las Hermanas Trucco, Zuker y más", lugar: "Sociedad Rural de Bariloche, Bariloche", hora: "A confirmar" },
   { dia: "14/01/2027", artista: "Camping Bariloche 2027: Virus + Mesa Midi", lugar: "Cirse Club de Lago, Bariloche", hora: "A confirmar" },
