@@ -67,6 +67,28 @@ const NOTAS = [
     ]
   },
   {
+    id: "bestia-bebe-festival-lo-quiero-mucho-a-ese-muchacho-matienzo-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-23",
+    titulo: "Bestia Bebé toca este sábado en Matienzo en un festival para ayudar a Mariano Neko",
+    placa: "Lo quiero mucho a ese muchacho",
+    placaDetalle: "Bestia Bebé · Ex-Colorado · Chocrones\nSábado 26 de diciembre · 21 h\nClub Cultural Matienzo\nEntradas: $10.000",
+    bajada: "El festival «Lo quiero mucho a ese muchacho» es el sábado 26 a las 21 en Matienzo, con Ex-Colorado y Chocrones. Entradas a $10.000.",
+    imagen: "img/noticias/bestia-bebe-festival-matienzo-2026.jpg",
+    credito: "Bestia Bebé. Fotos: @charlieriobueno y @norber.ayala.",
+    encuadre: "center 25%",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Seis días después de su show en C Art Media, Bestia Bebé vuelve a tocar: el sábado 26 de diciembre a las 21 encabeza el festival «Lo quiero mucho a ese muchacho» en el Club Cultural Matienzo (Juan B. Justo 2959), para ayudar a su amigo Mariano Neko.",
+      "Completan la fecha Ex-Colorado y Chocrones.",
+      "Las entradas cuestan $10.000 y se compran en la página de Matienzo."
+    ],
+    fuentes: [
+      { nombre: "El Tesoro: Festival Lo quiero mucho a ese muchacho (Instagram)", url: "https://www.instagram.com/eltesororevista/" },
+      { nombre: "Instagram de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" }
+    ]
+  },
+  {
     id: "tobogan-andaluz-viaje-de-luz-completo-la-plata-caba-2026",
     categoria: "Noticias",
     fecha: "2026-12-16",
@@ -1973,6 +1995,7 @@ const AGENDA = [
   { dia: "19/12", artista: "Six Sex", lugar: "C Art Media, Chacarita", hora: "A confirmar" },
   { dia: "20/12", artista: "Bestia Bebé (presenta Yendo Rápido a Ningún Lugar)", lugar: "C Art Media, Chacarita", hora: "19 h" },
   { dia: "25/12", artista: "Boom Boom Kid (show de Navidad)", lugar: "Groove, Av. Santa Fe 4389, Palermo", hora: "19 h · anticipadas $20.000" },
+  { dia: "26/12", artista: "Bestia Bebé + Ex-Colorado + Chocrones (festival «Lo quiero mucho a ese muchacho»)", lugar: "CC Matienzo, Juan B. Justo 2959", hora: "21 h · $10.000" },
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
   { dia: "26/12", artista: "Barbi Recanati", lugar: "Niceto Club, Palermo", hora: "20 h" },
   { dia: "26/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "Pura Vida, La Plata", hora: "A confirmar · últimas entradas, por MD a la banda" },
