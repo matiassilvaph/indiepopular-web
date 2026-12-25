@@ -167,6 +167,53 @@ const NOTAS = [
     ]
   },
   {
+    id: "agenda-fin-de-semana-25-26-27-diciembre-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-25",
+    titulo: "Agenda del fin de semana: Bestia Bebé en Matienzo, Tobogán Andaluz, Las Ligas Menores y Boom Boom Kid",
+    placa: "Agenda del finde",
+    placaDetalle: "Viernes 25: Boom Boom Kid en Groove\nSábado 26: Bestia Bebé en Matienzo\nSábado 26: Tobogán Andaluz en La Plata\nDomingo 27: Estelares en La Trastienda",
+    bajada: "Del viernes 25 al domingo 27: Boom Boom Kid en Groove, el festival de Bestia Bebé en Matienzo, Tobogán Andaluz en La Plata y una fecha en San Miguel.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Viernes 25. Boom Boom Kid toca su show de Navidad en Groove (Av. Santa Fe 4389, Palermo), a las 19 según el afiche de la sala. A la misma hora, Devanea estrena IVISCERAL, su cuarto disco, en su canal de YouTube.",
+      "Sábado 26. Bestia Bebé encabeza el festival «Lo quiero mucho a ese muchacho» en el Club Cultural Matienzo (Juan B. Justo 2959), a las 21, para ayudar a su amigo Mariano Neko; tocan también Ex-Colorado y Chocrones. En La Plata, Tobogán Andaluz toca entero Viaje de Luz en Pura Vida, con Rara como invitada.",
+      "Sábado 26, también. Las Ligas Menores tocan en el Festival Pardo, en Humboldt (Niceto Vega 5510), y Barbi Recanati comparte fecha con Paula Trama en Niceto Club, las dos a las 21. A las 19, Cursi No Muere, Portland y Losa Radiante se presentan en La Cultura del Barrio, en Villa Crespo, y a las 20 Juan Carlos Baglietto y Lito Vitale tocan en el Auditorio Belgrano.",
+      "Domingo 27. Estelares toca a las 21 en La Trastienda (Balcarce 460).",
+      "En San Miguel y alrededores. El sábado 26 a las 21 tocan Los Peligros, Japón y Christian Vaca, y musicaliza La Amistad Sonora. La entrada cuesta $5.000 y la dirección se pide por mensaje."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: agenda de recitales del fin de semana (23/12/2026)", url: "https://indiehoy.com/recitales/agenda-recitales-este-fin-de-semana-buenos-aires/" },
+      { nombre: "Instagram de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" },
+      { nombre: "Instagram de Tobogán Andaluz", url: "https://www.instagram.com/tobogan_andaluz/" }
+    ]
+  },
+  {
+    id: "107-faunos-discografia-ordenada-segun-indie-popular",
+    categoria: "Descubrir",
+    fecha: "2026-12-25",
+    titulo: "107 Faunos: sus seis discos ordenados, según Indie Popular",
+    placa: "Discografía",
+    placaDetalle: "107 Faunos\nSeis discos de estudio, de 2008 a 2024\nDe Laptra a Primavera Labels\nEl orden, según Indie Popular",
+    bajada: "De 107 Faunos (2008) a Vandalismo comparado (2024): los seis discos de estudio de la banda platense, ordenados según Indie Popular.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "107 Faunos se formó en La Plata en 2006 y hoy la integran Javier y Félix Sisti Ripoll, Mora Sánchez Viamonte, Juan Pablo Bava y Felipe Quintans. Este es nuestro orden de sus seis discos de estudio: es una elección de Indie Popular, no un ranking de ventas ni de reproducciones.",
+      "1. Últimos días del tren fantasma (2014). Salió por Discos Laptra y tiene «Por ir a comprar», la canción que después versionaron Los Planetas.",
+      "2. El ataque suave (2020). Se publicó primero en digital; la edición europea y el vinilo los sacó Primavera Labels.",
+      "3. Madura el dulce fruto (2018). El CD lo editó Laptra.",
+      "4. 107 Faunos (2008). El debut, también por Discos Laptra, el sello que la banda comparte con Él Mató a un Policía Motorizado y Bestia Bebé.",
+      "5. Creo que te amo (2010). El disco se adaptó como musical y se proyectó en el BAFICI de 2011.",
+      "6. Vandalismo comparado (2024). El más reciente, con la participación de J, de Los Planetas. Ese mismo año, 107 Faunos abrió los shows de Pavement en Argentina."
+    ],
+    fuentes: [
+      { nombre: "Wikipedia: 107 Faunos", url: "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/107_Faunos" },
+      { nombre: "Rock.com.ar: 107 Faunos", url: "https://rock.com.ar/artistas/107-faunos" }
+    ]
+  },
+  {
     id: "rolling-stone-argentina-10-mejores-discos-argentinos-2026",
     categoria: "Noticias",
     fecha: "2026-12-23",
@@ -1997,9 +2044,12 @@ const AGENDA = [
   { dia: "25/12", artista: "Boom Boom Kid (show de Navidad)", lugar: "Groove, Av. Santa Fe 4389, Palermo", hora: "19 h · anticipadas $20.000" },
   { dia: "26/12", artista: "Bestia Bebé + Ex-Colorado + Chocrones (festival «Lo quiero mucho a ese muchacho»)", lugar: "CC Matienzo, Juan B. Justo 2959", hora: "21 h · $10.000" },
   { dia: "26/12", artista: "Festival Pardo: Las Ligas Menores", lugar: "Niceto Humboldt, Palermo", hora: "21 h · +18" },
-  { dia: "26/12", artista: "Barbi Recanati", lugar: "Niceto Club, Palermo", hora: "20 h" },
+  { dia: "26/12", artista: "Barbi Recanati + Paula Trama", lugar: "Niceto Club, Palermo", hora: "21 h" },
+  { dia: "26/12", artista: "Cursi No Muere + Portland + Losa Radiante", lugar: "La Cultura del Barrio, Villa Crespo", hora: "19 h" },
+  { dia: "26/12", artista: "Juan Carlos Baglietto y Lito Vitale", lugar: "Auditorio Belgrano, Virrey Loreto 2348", hora: "20 h" },
   { dia: "26/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "Pura Vida, La Plata", hora: "A confirmar · últimas entradas, por MD a la banda" },
   { dia: "26/12", artista: "Los Peligros + Japón + Christian Vaca (musicaliza La Amistad Sonora)", lugar: "San Miguel (dirección por mensaje)", hora: "21 h · entrada $5.000" },
+  { dia: "27/12", artista: "Estelares", lugar: "La Trastienda, Balcarce 460", hora: "21 h" },
   { dia: "30/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "La Tangente, CABA", hora: "A confirmar · show 1 agotado, show 2 a la venta" },
   { dia: "07/01/2027", artista: "Camping Bariloche 2027: Dillom, Juana Rozas, Broke Carrey, Las Hermanas Trucco, Zuker y más", lugar: "Sociedad Rural de Bariloche, Bariloche", hora: "A confirmar" },
   { dia: "14/01/2027", artista: "Camping Bariloche 2027: Virus + Mesa Midi", lugar: "Cirse Club de Lago, Bariloche", hora: "A confirmar" },
