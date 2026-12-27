@@ -16,31 +16,27 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
-    id: "bestia-bebe-c-art-media-domingo-20-diciembre-2026-entradas",
+    id: "tobogan-andaluz-viaje-de-luz-completo-la-plata-caba-2026",
     categoria: "Noticias",
     fecha: "2026-12-16",
-    titulo: "Bestia Bebé cierra el año este domingo en C Art Media: horario, entradas y cómo llega",
-    placa: "Bestia Bebé",
-    placaDetalle: "Yendo Rápido a Ningún Lugar\nDomingo 20 de diciembre · 19 h\nC Art Media, Chacarita\nPrimeras tandas agotadas",
-    bajada: "Bestia Bebé toca el domingo 20 a las 19 en C Art Media. Las dos primeras tandas de entradas ya se agotaron y quedan las de $30.000.",
-    imagen: "img/noticias/bestia-bebe-yendo-rapido-tapa.jpg",
-    credito: "Tapa de Yendo Rápido a Ningún Lugar (Primavera Labels / Laptra, 2026). Imagen: Instagram oficial de Bestia Bebé.",
-    galeria: ["img/noticias/bestia-bebe-afiche-c-art-media-2026.jpg"],
-    creditoGaleria: "Afiche del show en C Art Media. Diseño: @juandelvalencia_.",
+    titulo: "Tobogán Andaluz toca Viaje de Luz completo: 26/12 en La Plata y 30/12 en CABA",
+    placa: "Viaje de Luz",
+    placaDetalle: "Tobogán Andaluz toca Viaje de Luz completo\nSábado 26/12 · Pura Vida, La Plata\nMiércoles 30/12 · La Tangente, CABA\nInvitados: Rara",
+    bajada: "Tobogán Andaluz toca entero Viaje de Luz, su disco de 2012, el 26/12 en Pura Vida (La Plata) y el 30/12 en La Tangente. Hay 200 entradas por show.",
+    imagen: "img/noticias/tobogan-andaluz-nosoyhoax.jpg",
+    credito: "Tobogán Andaluz. Foto: @nosoyhoax.",
+    encuadre: "center 25%",
+    galeria: ["img/noticias/tobogan-andaluz-viaje-de-luz-afiche.jpg", "img/noticias/tobogan-andaluz-viaje-de-luz-tapa.jpg"],
+    creditoGaleria: "Afiche oficial de los dos conciertos y tapa de Viaje de Luz (2012).",
     autor: "Indie Popular",
     cuerpo: [
-      "Bestia Bebé toca este domingo 20 de diciembre a las 19 en el Complejo C Art Media (Av. Corrientes 6271, Chacarita). Es la última fecha del año de la banda de Tom Quintans y la presentación porteña de Yendo Rápido a Ningún Lugar, su sexto disco de estudio, que salió el 15 de mayo por Primavera Labels y Discos Laptra. Según la banda, el show es apto para todo público.",
-      "Las entradas se venden por Passline. Según la boletería, al miércoles 16 ya estaban agotadas las dos primeras tandas (la general de $25.000 y la promoción de dos entradas por $40.000); quedan la general a $30.000 y la promoción de dos por $50.000, más cargos de servicio. La página no anuncia bandas invitadas.",
-      "El disco tiene diez canciones y lo produjo Felipe Quintans, hermano de Tom, en el estudio Resto del Mundo. En una entrevista con DOD Magazine, Tom contó que hasta este disco grababa las maquetas con el teléfono, y que con una computadora nueva empezó a sumar samples, baterías y teclados. También dijo que el título funciona como una invitación a disfrutar el día a día. En una de las canciones canta Diego Ibáñez, de Carolina Durante, que grabó sus voces en un solo día.",
-      "La banda llega después de un año con mucho movimiento afuera: entre mayo y junio hizo una gira por España que incluyó el Primavera Sound de Barcelona y el de Oporto, y ya está confirmada en el SanSan Festival 2027 de Benicàssim, del 25 al 27 de marzo, junto a Él Mató a un Policía Motorizado."
+      "Tobogán Andaluz va a tocar íntegramente Viaje de Luz, su disco de 2012, de principio a fin y en vivo. Son dos conciertos: el sábado 26 de diciembre en Pura Vida (@puravidalaplata2008), en La Plata, y el miércoles 30 de diciembre en La Tangente (@la.tangente), en la Ciudad de Buenos Aires.",
+      "«Un álbum que forma parte de nuestra historia y que merece una celebración a la altura», escribió la banda al anunciarlos. Además del disco completo, el show incluye algunas de las canciones de siempre, como un recorrido por distintos momentos del grupo.",
+      "Las dos noches tienen como invitados a Rara (@rar__a), grupo de La Plata.",
+      "Hay solo 200 entradas por show. Para La Plata quedan las últimas y se piden por mensaje privado a la banda. Para CABA se compran desde el link de la biografía de @tobogan_andaluz: el show 1 está agotado y el show 2 está a la venta."
     ],
     fuentes: [
-      { nombre: "Instagram oficial de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" },
-      { nombre: "Passline: Bestia Bebé presenta Yendo Rápido a Ningún Lugar", url: "https://passline.com/eventos/bestia-bebe-presenta-yendo-rapido-a-ningun-lugar-569793" },
-      { nombre: "Discos Laptra: Bestia Bebé despide el año en C Art Media", url: "https://laptra.substack.com/p/bestia-bebe-despide-el-ano-en-el" },
-      { nombre: "No Son Horas: Bestia Bebé lleva Yendo Rápido a Ningún Lugar a C Art Media", url: "https://nosonhoras.com.ar/bestia-bebe-c-art-media-diciembre-2026/" },
-      { nombre: "DOD Magazine: entrevista a Bestia Bebé (18/05/2026)", url: "https://www.dodmagazine.es/entrevista-bestia-bebe-2026/" },
-      { nombre: "Indie Popular: Él Mató y Bestia Bebé en el SanSan Festival 2027", url: "https://indiepopular.com/notas/el-mato-bestia-bebe-sansan-festival-benicassim-2027/" }
+      { nombre: "Instagram de Tobogán Andaluz: anuncio de los conciertos de Viaje de Luz", url: "https://www.instagram.com/tobogan_andaluz/" }
     ]
   },
   {
@@ -89,52 +85,6 @@ const NOTAS = [
     ]
   },
   {
-    id: "tobogan-andaluz-viaje-de-luz-completo-la-plata-caba-2026",
-    categoria: "Noticias",
-    fecha: "2026-12-16",
-    titulo: "Tobogán Andaluz toca Viaje de Luz completo: 26/12 en La Plata y 30/12 en CABA",
-    placa: "Viaje de Luz",
-    placaDetalle: "Tobogán Andaluz toca Viaje de Luz completo\nSábado 26/12 · Pura Vida, La Plata\nMiércoles 30/12 · La Tangente, CABA\nInvitados: Rara",
-    bajada: "Tobogán Andaluz toca entero Viaje de Luz, su disco de 2012, el 26/12 en Pura Vida (La Plata) y el 30/12 en La Tangente. Hay 200 entradas por show.",
-    imagen: "img/noticias/tobogan-andaluz-nosoyhoax.jpg",
-    credito: "Tobogán Andaluz. Foto: @nosoyhoax.",
-    encuadre: "center 25%",
-    galeria: ["img/noticias/tobogan-andaluz-viaje-de-luz-afiche.jpg", "img/noticias/tobogan-andaluz-viaje-de-luz-tapa.jpg"],
-    creditoGaleria: "Afiche oficial de los dos conciertos y tapa de Viaje de Luz (2012).",
-    autor: "Indie Popular",
-    cuerpo: [
-      "Tobogán Andaluz va a tocar íntegramente Viaje de Luz, su disco de 2012, de principio a fin y en vivo. Son dos conciertos: el sábado 26 de diciembre en Pura Vida (@puravidalaplata2008), en La Plata, y el miércoles 30 de diciembre en La Tangente (@la.tangente), en la Ciudad de Buenos Aires.",
-      "«Un álbum que forma parte de nuestra historia y que merece una celebración a la altura», escribió la banda al anunciarlos. Además del disco completo, el show incluye algunas de las canciones de siempre, como un recorrido por distintos momentos del grupo.",
-      "Las dos noches tienen como invitados a Rara (@rar__a), grupo de La Plata.",
-      "Hay solo 200 entradas por show. Para La Plata quedan las últimas y se piden por mensaje privado a la banda. Para CABA se compran desde el link de la biografía de @tobogan_andaluz: el show 1 está agotado y el show 2 está a la venta."
-    ],
-    fuentes: [
-      { nombre: "Instagram de Tobogán Andaluz: anuncio de los conciertos de Viaje de Luz", url: "https://www.instagram.com/tobogan_andaluz/" }
-    ]
-  },
-  {
-    id: "el-mato-hipodromo-la-plata-show-95-2026",
-    categoria: "Noticias",
-    fecha: "2026-12-10",
-    titulo: "Él Mató a un Policía Motorizado toca por 95.ª vez en La Plata: el sábado 19 en el Hipódromo",
-    placa: "Él Mató en La Plata",
-    placaDetalle: "Sábado 19 de diciembre, 21 h\nHipódromo de La Plata\nCiclo Noches Capitales\nSu show 95 en la ciudad",
-    bajada: "La banda repasó sus 94 shows en La Plata, desde el CC Estación Provincial en 2003 hasta el cumpleaños de la ciudad, antes de tocar el 19 en el Hipódromo.",
-    imagen: "img/noticias/el-mato-la-plata-2026.jpg",
-    encuadre: "center 35%",
-    credito: "Él Mató a un Policía Motorizado. Foto: Instagram oficial de la banda.",
-    autor: "Indie Popular",
-    cuerpo: [
-      "Él Mató a un Policía Motorizado toca el sábado 19 de diciembre a las 21 en el Hipódromo de La Plata, dentro del ciclo Noches Capitales. Según contó la propia banda en sus redes, va a ser su show número 95 en la ciudad.",
-      "La primera vez fue el 21 de noviembre de 2003 en el Centro Cultural Estación Provincial. Ocho días después, el 29 de noviembre, tocaron en el playón de la parte de atrás de la Municipalidad, junto a Telephone y Sin Futuro.",
-      "El año pasado volvieron a ese edificio, pero del otro lado: tocaron frente a la Municipalidad en el cumpleaños de La Plata, para más de 100 mil personas, según la banda.",
-      "Antes de La Plata, Él Mató tiene dos fechas en C Art Media, en Chacarita, el martes 15 y el miércoles 16 de diciembre."
-    ],
-    fuentes: [
-      { nombre: "Instagram oficial de Él Mató a un Policía Motorizado", url: "https://www.instagram.com/elmatoaunpoliciamotorizado/" }
-    ]
-  },
-  {
     id: "primavera-sound-buenos-aires-2026-cobertura",
     categoria: "Noticias",
     fecha: "2026-12-10",
@@ -164,6 +114,56 @@ const NOTAS = [
       { nombre: "La Gaceta", url: "https://www.lagaceta.com.ar/nota/1164827/espectaculos/gorillaz-sorprendio-primavera-sound-mezcla-inesperada-junto-bizarrap-trueno.html" },
       { nombre: "La Nación", url: "https://www.lanacion.com.ar/espectaculos/personajes/primavera-sound-2026-una-tarde-de-calor-protagonismo-femenino-y-la-expectativa-por-the-strokes-nid29112026/" },
       { nombre: "Rolling Stone en Español", url: "https://es.rollingstone.com/arg-primavera-sound-buenos-aires-dia-ii-algo-nuevo-bajo-el-sol-esperando-a-the-strokes/" }
+    ]
+  },
+  {
+    id: "bestia-bebe-c-art-media-domingo-20-diciembre-2026-entradas",
+    categoria: "Noticias",
+    fecha: "2026-12-16",
+    titulo: "Bestia Bebé cierra el año este domingo en C Art Media: horario, entradas y cómo llega",
+    placa: "Bestia Bebé",
+    placaDetalle: "Yendo Rápido a Ningún Lugar\nDomingo 20 de diciembre · 19 h\nC Art Media, Chacarita\nPrimeras tandas agotadas",
+    bajada: "Bestia Bebé toca el domingo 20 a las 19 en C Art Media. Las dos primeras tandas de entradas ya se agotaron y quedan las de $30.000.",
+    imagen: "img/noticias/bestia-bebe-yendo-rapido-tapa.jpg",
+    credito: "Tapa de Yendo Rápido a Ningún Lugar (Primavera Labels / Laptra, 2026). Imagen: Instagram oficial de Bestia Bebé.",
+    galeria: ["img/noticias/bestia-bebe-afiche-c-art-media-2026.jpg"],
+    creditoGaleria: "Afiche del show en C Art Media. Diseño: @juandelvalencia_.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Bestia Bebé toca este domingo 20 de diciembre a las 19 en el Complejo C Art Media (Av. Corrientes 6271, Chacarita). Es la última fecha del año de la banda de Tom Quintans y la presentación porteña de Yendo Rápido a Ningún Lugar, su sexto disco de estudio, que salió el 15 de mayo por Primavera Labels y Discos Laptra. Según la banda, el show es apto para todo público.",
+      "Las entradas se venden por Passline. Según la boletería, al miércoles 16 ya estaban agotadas las dos primeras tandas (la general de $25.000 y la promoción de dos entradas por $40.000); quedan la general a $30.000 y la promoción de dos por $50.000, más cargos de servicio. La página no anuncia bandas invitadas.",
+      "El disco tiene diez canciones y lo produjo Felipe Quintans, hermano de Tom, en el estudio Resto del Mundo. En una entrevista con DOD Magazine, Tom contó que hasta este disco grababa las maquetas con el teléfono, y que con una computadora nueva empezó a sumar samples, baterías y teclados. También dijo que el título funciona como una invitación a disfrutar el día a día. En una de las canciones canta Diego Ibáñez, de Carolina Durante, que grabó sus voces en un solo día.",
+      "La banda llega después de un año con mucho movimiento afuera: entre mayo y junio hizo una gira por España que incluyó el Primavera Sound de Barcelona y el de Oporto, y ya está confirmada en el SanSan Festival 2027 de Benicàssim, del 25 al 27 de marzo, junto a Él Mató a un Policía Motorizado."
+    ],
+    fuentes: [
+      { nombre: "Instagram oficial de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" },
+      { nombre: "Passline: Bestia Bebé presenta Yendo Rápido a Ningún Lugar", url: "https://passline.com/eventos/bestia-bebe-presenta-yendo-rapido-a-ningun-lugar-569793" },
+      { nombre: "Discos Laptra: Bestia Bebé despide el año en C Art Media", url: "https://laptra.substack.com/p/bestia-bebe-despide-el-ano-en-el" },
+      { nombre: "No Son Horas: Bestia Bebé lleva Yendo Rápido a Ningún Lugar a C Art Media", url: "https://nosonhoras.com.ar/bestia-bebe-c-art-media-diciembre-2026/" },
+      { nombre: "DOD Magazine: entrevista a Bestia Bebé (18/05/2026)", url: "https://www.dodmagazine.es/entrevista-bestia-bebe-2026/" },
+      { nombre: "Indie Popular: Él Mató y Bestia Bebé en el SanSan Festival 2027", url: "https://indiepopular.com/notas/el-mato-bestia-bebe-sansan-festival-benicassim-2027/" }
+    ]
+  },
+  {
+    id: "el-mato-hipodromo-la-plata-show-95-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-10",
+    titulo: "Él Mató a un Policía Motorizado toca por 95.ª vez en La Plata: el sábado 19 en el Hipódromo",
+    placa: "Él Mató en La Plata",
+    placaDetalle: "Sábado 19 de diciembre, 21 h\nHipódromo de La Plata\nCiclo Noches Capitales\nSu show 95 en la ciudad",
+    bajada: "La banda repasó sus 94 shows en La Plata, desde el CC Estación Provincial en 2003 hasta el cumpleaños de la ciudad, antes de tocar el 19 en el Hipódromo.",
+    imagen: "img/noticias/el-mato-la-plata-2026.jpg",
+    encuadre: "center 35%",
+    credito: "Él Mató a un Policía Motorizado. Foto: Instagram oficial de la banda.",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Él Mató a un Policía Motorizado toca el sábado 19 de diciembre a las 21 en el Hipódromo de La Plata, dentro del ciclo Noches Capitales. Según contó la propia banda en sus redes, va a ser su show número 95 en la ciudad.",
+      "La primera vez fue el 21 de noviembre de 2003 en el Centro Cultural Estación Provincial. Ocho días después, el 29 de noviembre, tocaron en el playón de la parte de atrás de la Municipalidad, junto a Telephone y Sin Futuro.",
+      "El año pasado volvieron a ese edificio, pero del otro lado: tocaron frente a la Municipalidad en el cumpleaños de La Plata, para más de 100 mil personas, según la banda.",
+      "Antes de La Plata, Él Mató tiene dos fechas en C Art Media, en Chacarita, el martes 15 y el miércoles 16 de diciembre."
+    ],
+    fuentes: [
+      { nombre: "Instagram oficial de Él Mató a un Policía Motorizado", url: "https://www.instagram.com/elmatoaunpoliciamotorizado/" }
     ]
   },
   {
