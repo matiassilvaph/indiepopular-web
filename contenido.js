@@ -63,28 +63,6 @@ const NOTAS = [
     ]
   },
   {
-    id: "bestia-bebe-festival-lo-quiero-mucho-a-ese-muchacho-matienzo-2026",
-    categoria: "Agenda",
-    fecha: "2026-12-23",
-    titulo: "Bestia Bebé toca este sábado en Matienzo en un festival para ayudar a Mariano Neko",
-    placa: "Lo quiero mucho a ese muchacho",
-    placaDetalle: "Bestia Bebé · Ex-Colorado · Chocrones\nSábado 26 de diciembre · 21 h\nClub Cultural Matienzo\nEntradas: $10.000",
-    bajada: "El festival «Lo quiero mucho a ese muchacho» es el sábado 26 a las 21 en Matienzo, con Ex-Colorado y Chocrones. Entradas a $10.000.",
-    imagen: "img/noticias/bestia-bebe-festival-matienzo-2026.jpg",
-    credito: "Bestia Bebé. Fotos: @charlieriobueno y @norber.ayala.",
-    encuadre: "center 25%",
-    autor: "Indie Popular",
-    cuerpo: [
-      "Seis días después de su show en C Art Media, Bestia Bebé vuelve a tocar: el sábado 26 de diciembre a las 21 encabeza el festival «Lo quiero mucho a ese muchacho» en el Club Cultural Matienzo (Juan B. Justo 2959), para ayudar a su amigo Mariano Neko.",
-      "Completan la fecha Ex-Colorado y Chocrones.",
-      "Las entradas cuestan $10.000 y se compran en la página de Matienzo."
-    ],
-    fuentes: [
-      { nombre: "El Tesoro: Festival Lo quiero mucho a ese muchacho (Instagram)", url: "https://www.instagram.com/eltesororevista/" },
-      { nombre: "Instagram de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" }
-    ]
-  },
-  {
     id: "primavera-sound-buenos-aires-2026-cobertura",
     categoria: "Noticias",
     fecha: "2026-12-10",
@@ -117,10 +95,32 @@ const NOTAS = [
     ]
   },
   {
+    id: "bestia-bebe-festival-lo-quiero-mucho-a-ese-muchacho-matienzo-2026",
+    categoria: "Agenda",
+    fecha: "2026-12-23",
+    titulo: "Bestia Bebé toca este sábado en Matienzo en un festival para ayudar a Mariano Neko",
+    placa: "Lo quiero mucho a ese muchacho",
+    placaDetalle: "Bestia Bebé · Ex-Colorado · Chocrones\nSábado 26 de diciembre · 21 h\nClub Cultural Matienzo\nEntradas: $10.000",
+    bajada: "El festival «Lo quiero mucho a ese muchacho» es el sábado 26 a las 21 en Matienzo, con Ex-Colorado y Chocrones. Entradas a $10.000.",
+    imagen: "img/noticias/bestia-bebe-festival-matienzo-2026.jpg",
+    credito: "Bestia Bebé. Fotos: @charlieriobueno y @norber.ayala.",
+    encuadre: "center 25%",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Seis días después de su show en C Art Media, Bestia Bebé vuelve a tocar: el sábado 26 de diciembre a las 21 encabeza el festival «Lo quiero mucho a ese muchacho» en el Club Cultural Matienzo (Juan B. Justo 2959), para ayudar a su amigo Mariano Neko.",
+      "Completan la fecha Ex-Colorado y Chocrones.",
+      "Las entradas cuestan $10.000 y se compran en la página de Matienzo."
+    ],
+    fuentes: [
+      { nombre: "El Tesoro: Festival Lo quiero mucho a ese muchacho (Instagram)", url: "https://www.instagram.com/eltesororevista/" },
+      { nombre: "Instagram de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" }
+    ]
+  },
+  {
     id: "bestia-bebe-c-art-media-domingo-20-diciembre-2026-entradas",
     categoria: "Noticias",
     fecha: "2026-12-16",
-    titulo: "Bestia Bebé cierra el año este domingo en C Art Media: horario, entradas y cómo llega",
+    titulo: "Bestia Bebé toca este domingo en C Art Media: horario, entradas y cómo llega",
     placa: "Bestia Bebé",
     placaDetalle: "Yendo Rápido a Ningún Lugar\nDomingo 20 de diciembre · 19 h\nC Art Media, Chacarita\nPrimeras tandas agotadas",
     bajada: "Bestia Bebé toca el domingo 20 a las 19 en C Art Media. Las dos primeras tandas de entradas ya se agotaron y quedan las de $30.000.",
@@ -130,7 +130,7 @@ const NOTAS = [
     creditoGaleria: "Afiche del show en C Art Media. Diseño: @juandelvalencia_.",
     autor: "Indie Popular",
     cuerpo: [
-      "Bestia Bebé toca este domingo 20 de diciembre a las 19 en el Complejo C Art Media (Av. Corrientes 6271, Chacarita). Es la última fecha del año de la banda de Tom Quintans y la presentación porteña de Yendo Rápido a Ningún Lugar, su sexto disco de estudio, que salió el 15 de mayo por Primavera Labels y Discos Laptra. Según la banda, el show es apto para todo público.",
+      "Bestia Bebé toca este domingo 20 de diciembre a las 19 en el Complejo C Art Media (Av. Corrientes 6271, Chacarita). Es la presentación porteña de Yendo Rápido a Ningún Lugar, su sexto disco de estudio, que salió el 15 de mayo por Primavera Labels y Discos Laptra. Según la banda, el show es apto para todo público.",
       "Las entradas se venden por Passline. Según la boletería, al miércoles 16 ya estaban agotadas las dos primeras tandas (la general de $25.000 y la promoción de dos entradas por $40.000); quedan la general a $30.000 y la promoción de dos por $50.000, más cargos de servicio. La página no anuncia bandas invitadas.",
       "El disco tiene diez canciones y lo produjo Felipe Quintans, hermano de Tom, en el estudio Resto del Mundo. En una entrevista con DOD Magazine, Tom contó que hasta este disco grababa las maquetas con el teléfono, y que con una computadora nueva empezó a sumar samples, baterías y teclados. También dijo que el título funciona como una invitación a disfrutar el día a día. En una de las canciones canta Diego Ibáñez, de Carolina Durante, que grabó sus voces en un solo día.",
       "La banda llega después de un año con mucho movimiento afuera: entre mayo y junio hizo una gira por España que incluyó el Primavera Sound de Barcelona y el de Oporto, y ya está confirmada en el SanSan Festival 2027 de Benicàssim, del 25 al 27 de marzo, junto a Él Mató a un Policía Motorizado."
