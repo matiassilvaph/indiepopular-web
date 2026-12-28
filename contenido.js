@@ -40,6 +40,52 @@ const NOTAS = [
     ]
   },
   {
+    id: "patti-smith-cumple-80-anos-efemeride",
+    categoria: "Descubrir",
+    fecha: "2026-12-28",
+    titulo: "Patti Smith cumple 80 años: de Horses a Just Kids",
+    placa: "Efeméride",
+    placaDetalle: "Patti Smith cumple 80 años\nNació el 30/12/1946 en Chicago\nHorses (1975), su debut\nJust Kids, National Book Award 2010",
+    bajada: "Patti Smith nació el 30 de diciembre de 1946 en Chicago. Repasamos su debut Horses, «Because the Night» y su obra como escritora.",
+    imagen: "img/noticias/patti-smith-80-anos.jpg",
+    credito: "Patti Smith en vivo. Foto: Instagram de Patti Smith (@thisispattismith).",
+    encuadre: "center 30%",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Patti Smith cumple 80 años el miércoles 30 de diciembre. Nació en 1946 en Chicago, Illinois, y es una de las figuras que unieron la poesía con el rock de Nueva York de mediados de los setenta.",
+      "Su primer disco, Horses, salió en 1975 con producción de John Cale. En 2025 cumplió 50 años y tuvo una reedición con temas inéditos y remasterizaciones.",
+      "Su canción más conocida, «Because the Night», la escribió junto a Bruce Springsteen y fue el single de Easter, de 1978.",
+      "Su obra como escritora pesa tanto como sus discos. Just Kids (2010), sus memorias sobre su juventud y su relación con el fotógrafo Robert Mapplethorpe, ganó el National Book Award de no ficción ese año. Después publicó M Train (2015), Year of the Monkey (2019) y Bread of Angels (2025).",
+      "En 2007 entró al Salón de la Fama del Rock and Roll."
+    ],
+    fuentes: [
+      { nombre: "Biography.com: Patti Smith", url: "https://www.biography.com/musicians/patti-smith" },
+      { nombre: "Wikipedia: Patti Smith", url: "https://en.wikipedia.org/wiki/Patti_Smith" },
+      { nombre: "NBC Bay Area: Patti Smith gana el National Book Award (2010)", url: "https://www.nbcbayarea.com/entertainment/music/NATL-Rocker-Patti-Smith-Wins-National-Book-Award-108906609.html" }
+    ]
+  },
+  {
+    id: "bandalos-chinos-origen-del-nombre-curiosidad",
+    categoria: "Descubrir",
+    fecha: "2026-12-28",
+    titulo: "Bandalos Chinos: el nombre que salió de un error en un cartel",
+    placa: "Curiosidad",
+    placaDetalle: "Bandalos Chinos\nBéccar, 2009\nUn sonidista los presentó como «los chicos»\nY en el cartel quedó «Banda Los Chinos»",
+    bajada: "En 2009, un sonidista los llamó «los chicos» y en el cartel salieron como «Banda Los Chinos». De ese error viene el nombre de Bandalos Chinos.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Bandalos Chinos se formó en 2009 en Béccar, en la zona norte del Gran Buenos Aires. Goyo Degano e Iñaki Colombo se conocían del colegio en San Fernando y tocaban juntos desde los 14 años.",
+      "El nombre salió de un error en uno de sus primeros shows ese mismo año. El sonidista los presentó como «los chicos», alguien escuchó «los chinos» y en el cartel del evento quedaron anunciados como «Banda Los Chinos». Con el tiempo, las palabras se juntaron y quedó Bandalos Chinos.",
+      "Hoy la banda la forman Goyo Degano, Iñaki y Salvador Colombo, Tomás y Matías Verduga y Nicolás Rodríguez del Pozo.",
+      "Su discografía de estudio va de Bandalos Chinos (2012) a Vándalos (2025), pasando por BACH (2018), Paranoia Pop (2020) y El Big Blue (2022). BACH tuvo dos nominaciones en los Latin Grammy de 2019, una de ellas a Mejor Álbum de Música Alternativa."
+    ],
+    fuentes: [
+      { nombre: "Ámbito: el curioso origen del nombre de Bandalos Chinos (19/2/2025)", url: "https://www.ambito.com/espectaculos/bandalos-chinos-el-curioso-origen-del-nombre-la-banda-que-marca-al-festival-buena-vibra-2025-n6114375" },
+      { nombre: "Wikipedia: Bandalos Chinos", url: "https://en.wikipedia.org/wiki/Bandalos_Chinos" }
+    ]
+  },
+  {
     id: "bestia-bebe-c-art-media-diciembre-2026-como-estuvo",
     categoria: "Noticias",
     fecha: "2026-12-23",
