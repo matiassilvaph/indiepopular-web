@@ -40,6 +40,52 @@ const NOTAS = [
     ]
   },
   {
+    id: "recitales-2027-argentina-calendario-mes-por-mes-indie-alternativo",
+    categoria: "Agenda",
+    fecha: "2026-12-30",
+    titulo: "Recitales 2027 en Argentina: el calendario indie y alternativo, mes por mes",
+    placa: "Agenda 2027",
+    placaDetalle: "Recitales 2027\nEnero a mayo, mes por mes\nFestivales, sideshows y visitas\nTodo en nuestra agenda",
+    bajada: "De Levitation en enero a Beth Gibbons en mayo: los recitales y festivales de la escena indie y alternativa ya confirmados para 2027.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Para arrancar el año, reunimos los recitales y festivales de la escena indie y alternativa que ya están confirmados para la primera mitad de 2027. Cada fecha está en nuestra agenda, que se va actualizando.",
+      "Enero. El Camping Bariloche empieza el 7 y tiene a Santiago Motorizado con Javiera Mena el 21. En Buenos Aires, el Festival Levitation llega el 20 a Ciudad Cultural Konex con Melvins, Osees, Boris, Frankie and the Witch Fingers y Winona Riders.",
+      "Febrero. Cosquín Rock el 6 y 7 en Santa María de Punilla. Wild Nothing toca en Niceto el 11, con Boy With Apple y Este Verano No Fui A La Playa, y al otro día arranca Mar del Pop en Mar del Plata. Chelsea Wolfe va a Vorterix el 19 y Foo Fighters a River el 25.",
+      "Marzo. Placebo toca en el Malvinas Argentinas el 3, y Cabaret Voltaire y Juana Molina el 4. Lollapalooza es del 12 al 14 en el Hipódromo de San Isidro, con sideshows de Geese, The Avalanches, Lola Young y Boy Harsher. Peter Hook & The Light (13), Gang of Four (16) y Kasabian (23) completan el mes, junto con U2 y Beck en River desde el 23.",
+      "Abril. Jungle (1), Pixies (4), Patrick Watson (6) y Rodrigo Amarante con banda completa en Deseo (8). Del 16 al 18 es el Quilmes Rock, con Viva Elástico, Él Mató a un Policía Motorizado y Bandalos Chinos, y el 22 toca Bratty en Niceto.",
+      "Mayo. Ed Maverick abre el mes en C Art Media el 2. En el mismo lugar tocan Tove Lo el 26 y Beth Gibbons el 27."
+    ],
+    fuentes: [
+      { nombre: "El Destape: recitales internacionales en Argentina 2027, mes por mes (28/12/2026)", url: "https://www.eldestapeweb.com/cultura/recitales-internacionales-argentina-2027-fechas-confirmadas-artista-artista-mes-mes-20261228080025" },
+      { nombre: "Agenda de Indie Popular", url: "https://indiepopular.com/#agenda" }
+    ]
+  },
+  {
+    id: "discos-argentinos-que-cumplen-10-anos-en-2027",
+    categoria: "Descubrir",
+    fecha: "2026-12-30",
+    titulo: "Seis discos argentinos que cumplen 10 años en 2027",
+    placa: "Aniversarios",
+    placaDetalle: "Discos argentinos de 2017\nÉl Mató · Juana Molina\nLos Espíritus · Usted Señálemelo\nAcorazado Potemkin · Los Besos",
+    bajada: "De La síntesis O'Konor a Halo: seis discos argentinos de 2017 que cumplen diez años en 2027.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "2027 marca diez años de una tanda de discos argentinos que quedaron entre lo más destacado de 2017. Estos son seis de ellos.",
+      "Él Mató a un Policía Motorizado, La síntesis O'Konor. Salió por Discos Laptra y quedó primero en la lista de los mejores discos de 2017 de Indie Hoy. Fue un giro hacia un sonido más pop en la banda de La Plata.",
+      "Juana Molina, Halo. Lo editó el sello belga Crammed Discs y quedó segundo en esa misma lista.",
+      "Los Espíritus, Agua ardiente. Fue su tercer disco y los llevó a un público más grande, con giras por España y Centroamérica.",
+      "Usted Señálemelo, II. Su segundo disco, en el puesto 9 de la lista de Indie Hoy.",
+      "Acorazado Potemkin y Los Besos. Labios de río, del trío Acorazado Potemkin, sucedió a Remolino (2014) y se grabó con Manza. Helados verdes, de Los Besos, también entró en el top 15 de Indie Hoy."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: los 50 mejores discos del 2017 (25/12/2017)", url: "https://indiehoy.com/listas/los-50-mejores-discos-del-2017" },
+      { nombre: "Río Negro: lo mejor del rock argentino de 2017 (22/12/2017)", url: "https://www.rionegro.com.ar/?p=825216" }
+    ]
+  },
+  {
     id: "patti-smith-cumple-80-anos-efemeride",
     categoria: "Descubrir",
     fecha: "2026-12-28",
