@@ -16,27 +16,28 @@ const CONFIG = {
 /* categoria: "Noticias" | "Descubrir" | "Entrevistas" | "Cobertura" | "Agenda" */
 const NOTAS = [
   {
-    id: "tobogan-andaluz-viaje-de-luz-completo-la-plata-caba-2026",
-    categoria: "Noticias",
-    fecha: "2026-12-16",
-    titulo: "Tobogán Andaluz toca Viaje de Luz completo: 26/12 en La Plata y 30/12 en CABA",
-    placa: "Viaje de Luz",
-    placaDetalle: "Tobogán Andaluz toca Viaje de Luz completo\nSábado 26/12 · Pura Vida, La Plata\nMiércoles 30/12 · La Tangente, CABA\nInvitados: Rara",
-    bajada: "Tobogán Andaluz toca entero Viaje de Luz, su disco de 2012, el 26/12 en Pura Vida (La Plata) y el 30/12 en La Tangente. Hay 200 entradas por show.",
-    imagen: "img/noticias/tobogan-andaluz-nosoyhoax.jpg",
-    credito: "Tobogán Andaluz. Foto: @nosoyhoax.",
-    encuadre: "center 25%",
-    galeria: ["img/noticias/tobogan-andaluz-viaje-de-luz-afiche.jpg", "img/noticias/tobogan-andaluz-viaje-de-luz-tapa.jpg"],
-    creditoGaleria: "Afiche oficial de los dos conciertos y tapa de Viaje de Luz (2012).",
+    id: "nico-rojas-raye-ep-2026",
+    categoria: "Descubrir",
+    fecha: "2026-12-31",
+    titulo: "Nico Rojas y Raye, su EP de 2026 producido por Santi Vanic",
+    placa: "EP",
+    placaDetalle: "Nico Rojas · Raye\nEP de cuatro canciones\nSalió el 21 de mayo de 2026\nProducción: Santi Vanic",
+    bajada: "Raye, el EP de cuatro canciones de Nico Rojas, salió el 21 de mayo. Lo grabó, mezcló y produjo Santi Vanic, tecladista de Los Síntomas y Los Peligros.",
+    imagen: "img/noticias/nico-rojas-raye-tapa.jpg",
+    credito: "Tapa de Raye. Arte: @angelpadula1.",
+    encuadre: "center 40%",
     autor: "Indie Popular",
     cuerpo: [
-      "Tobogán Andaluz va a tocar íntegramente Viaje de Luz, su disco de 2012, de principio a fin y en vivo. Son dos conciertos: el sábado 26 de diciembre en Pura Vida (@puravidalaplata2008), en La Plata, y el miércoles 30 de diciembre en La Tangente (@la.tangente), en la Ciudad de Buenos Aires.",
-      "«Un álbum que forma parte de nuestra historia y que merece una celebración a la altura», escribió la banda al anunciarlos. Además del disco completo, el show incluye algunas de las canciones de siempre, como un recorrido por distintos momentos del grupo.",
-      "Las dos noches tienen como invitados a Rara (@rar__a), grupo de La Plata.",
-      "Hay solo 200 entradas por show. Para La Plata quedan las últimas y se piden por mensaje privado a la banda. Para CABA se compran desde el link de la biografía de @tobogan_andaluz: el show 1 está agotado y el show 2 está a la venta."
+      "Nico Rojas (@nicorrojas) publicó en 2026 Raye, un EP de cuatro canciones que salió en todas las plataformas el 21 de mayo.",
+      "El título juega con el sentido rioplatense de «raye»: una manía, un berretín, una pasión. Al presentarlo, Nico lo definió así: «Todos tenemos (o sería bueno que tengamos) alguno».",
+      "Las canciones son «Laberinto», «Una temporada», «Camellos» y «Sin escalas». Ninguna llega a los cuatro minutos, y el EP entero dura menos de un cuarto de hora.",
+      "Lo grabó, mezcló y produjo Santi Vanic (@santivanic), tecladista de Los Síntomas y de Los Peligros, en su estudio Link Studio (@linkstudio.ar). El mastering volvió a estar a cargo de Lucho Molina (@luchovietman) en Vietman Producciones (@vietmanproducciones).",
+      "La tapa es obra de Ángel Padula (@angelpadula1): un retrato hecho con puntos, con un sombrero rodeado por un anillo como el de Saturno y el nombre del disco escrito con el cordón.",
+      "Raye se puede escuchar en Spotify y en las demás plataformas."
     ],
     fuentes: [
-      { nombre: "Instagram de Tobogán Andaluz: anuncio de los conciertos de Viaje de Luz", url: "https://www.instagram.com/tobogan_andaluz/" }
+      { nombre: "Spotify: Raye, de Nico Rojas", url: "https://open.spotify.com/album/6UjGdHRsNdlyvz17HIhFGp" },
+      { nombre: "Instagram de Nico Rojas", url: "https://www.instagram.com/nicorrojas/" }
     ]
   },
   {
@@ -152,6 +153,30 @@ const NOTAS = [
     fuentes: [
       { nombre: "Instagram de Bestia Bebé", url: "https://www.instagram.com/bestiabebe/" },
       { nombre: "No Son Horas: Bestia Bebé lleva Yendo Rápido a Ningún Lugar a C Art Media", url: "https://nosonhoras.com.ar/bestia-bebe-c-art-media-diciembre-2026/" }
+    ]
+  },
+  {
+    id: "tobogan-andaluz-viaje-de-luz-completo-la-plata-caba-2026",
+    categoria: "Noticias",
+    fecha: "2026-12-16",
+    titulo: "Tobogán Andaluz toca Viaje de Luz completo: 26/12 en La Plata y 30/12 en CABA",
+    placa: "Viaje de Luz",
+    placaDetalle: "Tobogán Andaluz toca Viaje de Luz completo\nSábado 26/12 · Pura Vida, La Plata\nMiércoles 30/12 · La Tangente, CABA\nInvitados: Rara",
+    bajada: "Tobogán Andaluz toca entero Viaje de Luz, su disco de 2012, el 26/12 en Pura Vida (La Plata) y el 30/12 en La Tangente. Hay 200 entradas por show.",
+    imagen: "img/noticias/tobogan-andaluz-nosoyhoax.jpg",
+    credito: "Tobogán Andaluz. Foto: @nosoyhoax.",
+    encuadre: "center 25%",
+    galeria: ["img/noticias/tobogan-andaluz-viaje-de-luz-afiche.jpg", "img/noticias/tobogan-andaluz-viaje-de-luz-tapa.jpg"],
+    creditoGaleria: "Afiche oficial de los dos conciertos y tapa de Viaje de Luz (2012).",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Tobogán Andaluz va a tocar íntegramente Viaje de Luz, su disco de 2012, de principio a fin y en vivo. Son dos conciertos: el sábado 26 de diciembre en Pura Vida (@puravidalaplata2008), en La Plata, y el miércoles 30 de diciembre en La Tangente (@la.tangente), en la Ciudad de Buenos Aires.",
+      "«Un álbum que forma parte de nuestra historia y que merece una celebración a la altura», escribió la banda al anunciarlos. Además del disco completo, el show incluye algunas de las canciones de siempre, como un recorrido por distintos momentos del grupo.",
+      "Las dos noches tienen como invitados a Rara (@rar__a), grupo de La Plata.",
+      "Hay solo 200 entradas por show. Para La Plata quedan las últimas y se piden por mensaje privado a la banda. Para CABA se compran desde el link de la biografía de @tobogan_andaluz: el show 1 está agotado y el show 2 está a la venta."
+    ],
+    fuentes: [
+      { nombre: "Instagram de Tobogán Andaluz: anuncio de los conciertos de Viaje de Luz", url: "https://www.instagram.com/tobogan_andaluz/" }
     ]
   },
   {
