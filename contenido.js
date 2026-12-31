@@ -29,7 +29,7 @@ const NOTAS = [
     autor: "Indie Popular",
     cuerpo: [
       "Nico Rojas (@nicorrojas) publicó en 2026 Raye, un EP de cuatro canciones que salió en todas las plataformas el 21 de mayo.",
-      "Raye se arma entre guitarras, melodías y armonías que construyen una atmósfera propia. Las cuatro canciones funcionan como un recorrido corto y continuo, de «Laberinto» a «Sin escalas», y los títulos acompañan esa idea de movimiento. Es un EP para escuchar de principio a fin, sin cortes.",
+      "Raye se arma entre guitarras, melodías y armonías que construyen una atmósfera propia, con un pulso rítmico que remite a las canciones más electrónicas de Gustavo Cerati. Las cuatro canciones funcionan como un recorrido corto y continuo, de «Laberinto» a «Sin escalas», y los títulos acompañan esa idea de movimiento. Es un EP para escuchar de principio a fin, sin cortes.",
       "El título juega con el sentido rioplatense de «raye»: una manía, un berretín, una pasión. Al presentarlo, Nico lo definió así: «Todos tenemos (o sería bueno que tengamos) alguno».",
       "Las canciones son «Laberinto», «Una temporada», «Camellos» y «Sin escalas». Ninguna llega a los cuatro minutos, y el EP entero dura menos de un cuarto de hora.",
       "Lo grabó, mezcló y produjo Santi Vanic (@santivanic), tecladista de Los Síntomas y de Los Peligros, en su estudio Link Studio (@linkstudio.ar). El mastering volvió a estar a cargo de Lucho Molina (@luchovietman) en Vietman Producciones (@vietmanproducciones).",
