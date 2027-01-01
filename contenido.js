@@ -42,6 +42,28 @@ const NOTAS = [
     ]
   },
   {
+    id: "las-ligas-menores-el-disco-suplente-grabado-en-un-dia-curiosidad",
+    categoria: "Descubrir",
+    fecha: "2027-01-01",
+    titulo: "Las Ligas Menores: el EP debut que grabaron en un solo día en la casa de Tom Quintans",
+    placa: "Curiosidad",
+    placaDetalle: "Las Ligas Menores\n30/12/2011: grabaron su primer EP\nEn el estudio casero de Tom Quintans\nEl nombre, por una canción de Pavement",
+    bajada: "El 30 de diciembre de 2011, Las Ligas Menores grabó en la casa de Tom Quintans las seis canciones de El disco suplente. Salió gratis por Laptra.",
+    imagen: "",
+    autor: "Indie Popular",
+    cuerpo: [
+      "Hace quince años, el 30 de diciembre de 2011, Las Ligas Menores grabó en un solo día su primer EP, El disco suplente. Lo hicieron en el estudio casero de Tom Quintans, de Bestia Bebé, y salieron seis canciones.",
+      "La banda tocaba en bares de Buenos Aires desde agosto de ese año. La formación original era María «Luli» Zamtlejfer, Pablo Kemper, Micaela García, Anabella Cartolano y Nina Carrara. El nombre se inspiró en una canción de Pavement y, según contaron a Indie Hoy, le ganó a una larga lista de opciones.",
+      "Las canciones quedaron como salieron ese día, sin retoques posteriores, y las masterizó José María D'Agostino. El título del EP alude a lo repentino de todo el proceso. La tapa es una foto del sobrino de Anabella frente a edificios de Mar del Plata, sacada con una cámara Diana de Lomography.",
+      "El disco suplente salió el 1 de febrero de 2012 como descarga gratuita en la web de Discos Laptra, el sello platense que había sumado a la banda a comienzos de ese año. Dura poco más de quince minutos e incluye «Accidente», «El baile de Elvis», «Buscando», «De la mano», «Movimiento» y «Crecer».",
+      "Después llegaron Las Ligas Menores (2014), el EP Ni una canción (2016) y Fuego artificial (2018). En 2017 tocaron en Coachella y en 2019 ganaron un Premio Gardel al mejor diseño de portada."
+    ],
+    fuentes: [
+      { nombre: "Indie Hoy: Las Ligas Menores y los 10 años de El disco suplente (7/2/2022)", url: "https://indiehoy.com/noticias/las-ligas-menores-y-los-10-anos-de-el-disco-suplente-su-primer-ep" },
+      { nombre: "Indie Hoy: entrevista a Las Ligas Menores (5/5/2015)", url: "https://indiehoy.com/entrevistas/entrevista-a-las-ligas-menores/" }
+    ]
+  },
+  {
     id: "recitales-2027-argentina-calendario-mes-por-mes-indie-alternativo",
     categoria: "Agenda",
     fecha: "2026-12-30",
@@ -2169,6 +2191,7 @@ const AGENDA = [
   { dia: "26/12", artista: "Los Peligros + Japón + Christian Vaca (musicaliza La Amistad Sonora)", lugar: "San Miguel (dirección por mensaje)", hora: "21 h · entrada $5.000" },
   { dia: "27/12", artista: "Estelares", lugar: "La Trastienda, Balcarce 460", hora: "21 h" },
   { dia: "30/12", artista: "Tobogán Andaluz (toca Viaje de Luz completo) + Rara", lugar: "La Tangente, CABA", hora: "A confirmar · show 1 agotado, show 2 a la venta" },
+  { dia: "02/01/2027", artista: "Festival BAI BAI: Koino Yokan", lugar: "Ex Caracolas, Chapadmalal", hora: "A confirmar" },
   { dia: "07/01/2027", artista: "Camping Bariloche 2027: Dillom, Juana Rozas, Broke Carrey, Las Hermanas Trucco, Zuker y más", lugar: "Sociedad Rural de Bariloche, Bariloche", hora: "A confirmar" },
   { dia: "14/01/2027", artista: "Camping Bariloche 2027: Virus + Mesa Midi", lugar: "Cirse Club de Lago, Bariloche", hora: "A confirmar" },
   { dia: "15/01/2027", artista: "Rush", lugar: "Movistar Arena, Villa Crespo", hora: "A confirmar" },
